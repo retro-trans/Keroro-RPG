@@ -1,0 +1,80 @@
+5120|My...! You don't have any KeroCards, do you...?
+5121|In that case, you really ought not to accept a battle.
+5122|My... It seems I've lost. What a pity.
+5123|My! I've won...! Thank you very much!
+5124|Meooow.
+5125|Woof!
+5126|Haah... If only I could go to him...
+5127|But I mustn't... Father would never...
+5128|I'd at least like to get this letter to him... Oh, what should I do...?
+5129|Huh? You'll deliver it for me?
+5130|Thank you! Then here it is. I'm counting on you!
+5131|He's in {x03}Royal City{x01}. He belongs to the order of knights...
+5132|...so please look for a man in armor.
+5133|Of course... You can't go doing favors for a total stranger...
+5134|Please look for a man in armor. I'm counting on you!
+5135|You delivered my letter, didn't you? Huh? A letter for me...?
+5136|It's from him...?!
+5137|......He told me to forget him, and yet... But...... Hee hee!
+5138|Thank you, all of you.
+5139|I'm going to wait right here until he comes for me.
+5140|Even if I have to wait for years and years.
+5141|Please, take this! It's to thank you.
+5142|I'm going to wait right here until he comes for me.
+5143|Even if it takes years and years! Father can object all he likes!
+5144|Welcome! Please, take your time and have a look around.
+5145|Yo, you guys. Care to buy {x06}you-know-what{x01} for 30 gold?
+5146|Whoa, I'm not telling you what {x06}you-know-what{x01} is. You'll find out once you buy it.
+5147|Well? Are you buying?
+5148|Hey, hey, you don't have enough gold for you-know-what.
+5149|Pleasure doing business!
+5150|What's this? Your bag's so full of items that you can't carry any more?
+5151|Then how about I buy it back for half price, 15 gold?
+5152|Here you go.
+5153|Got 15 gold!
+5154|Hey, hey, you'd be throwing an item away for nothing. You sure?
+5155|What a waste.
+5156|Yeah, I figured. Here you go.
+5157|I see. If you change your mind, come on back!
+5158|Getting ready to open. / ~ The Shopkeeper ~
+5159|You there, good-looking! Yeah, that's right, you!
+5160|Come on, come on, have a look! I'll throw in something extra!
+5161|I'll slash and slash the price, and this pot is yours for just 800,000 gold! How about it?!
+5162|Huh? You're not buying?
+5163|What, you're broke...? Tch...
+5164|I've got nothing to sell to paupers. Shoo, shoo, get out of here.
+5165|I've got nothing to sell to paupers. You're in the way, so get lost.
+5166|Oh, here to see the sights, pal?
+5167|Then you should pick up some souvenirs right here.
+5168|Today only, as a super special offer, I'll throw in a lucky pot for free!
+5169|Huh? You don't want any? I see... Then go on, get out of here.
+5170|If you're not a customer, I've got no use for you.
+5171|Ah, welcome. Take your time and look around.
+5172|Welcome! What are you shopping for today?
+5173|Huh? You're...just looking...?
+5174|That's perfectly fine, too! Please, look around as much as you like.
+5175|All done? Thank you very much!
+5176|Please come again!
+5177|Hmm... Lately all my customers have been drifting over to that lady's shop...
+5178|I wonder why... I've got to come up with some sort of plan... Mutter, mutter...
+5179|Welcome!
+5180|How about this for a souvenir of Vacance City?
+5181|Huh? You don't want it...? I see. Thank you very much!
+5182|Hiii, welcome... Zzz...
+5183|Zzz...
+5184|Welcome. Where are you folks from?
+5185|Wow, you've come an awfully long way.
+5186|Then how about this for a souvenir? You won't regret it.
+5187|Out for a meal. / ~ The Shopkeeper ~
+5188|Mister, would you like some dango?
+5189|Huh? Ikinari Dango...? Hmm, we don't carry that kind...
+5190|I'm sorry...
+5191|Welcooome! How about a Vacance City souvenir?
+5192|Huh? You've got no money for souvenirs?
+5193|Geez! Why didn't you come to my shop first?!
+5194|Ah... I'm sorry.
+5195|Thank you very much. Please come again!
+5196|If only you'd come to my shop first...
+5197|Hiii, welcome.
+5198|...Thing is, I'm just minding the shop, so I don't know a thing about the goods. Sorry.
+5199|Welcome. I don't know your faces. Here to see the sights?

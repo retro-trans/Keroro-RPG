@@ -1,0 +1,80 @@
+960|You guys just don't know when to quit!
+961|Right back at you. Ku ku kuuu.
+962|I can't believe I couldn't even slow you down properly...
+963|Now there's only one thing left to do! Wait for me, sis!
+964|Halt!
+965|Tch... What a pain. Guess we'll go after her...
+966|Have we lost sight of her...?
+967|Ku ku kuuu! I bet they're going to join up and attack the Captain's group.
+968|This is no time to be laughing! We too must hurry and rejoin the others!
+969|I've let you down, Master Vinter...
+970|You couldn't help it. With a treasure chest that nice, even I would've opened it.
+971|I'm glad to hear you say that, sir.
+972|Come on, Sergeant. Let's go look for everybody!
+973|Leads into the battle with Alea.
+974|Script for after the battle with Alea.
+975|Provisional map clear
+976|Grrr! Where'd she go?!
+977|They may be up to something. Let's hurry and join up with Keroro and the others!
+978|Look, Sergeant! What do you think that person's doing?
+979|Gero?! Th-That's...!
+980|My, my, only two of you? Then everything has gone according to plan.
+981|Hee hee, that's my little sisters. With troublesome foes, it's best to divide and conquer.
+982|I've gathered quite enough of the world's power from these waters, too.
+983|And so, I shall be taking my leave now...
+984|So you were gathering this world's power into legendary gear again...
+985|Could that be what brought the curse on Master Vinter's hometown...?
+986|Then she's the one who cast the curse?!
+987|A curse? My, my, so it can have that sort of effect, too.
+988|I had no intention of dragging in anyone who wasn't involved...
+989|I must be more careful from now on. And so, I shall be taking my leave now...
+990|Wait right there, sir!
+991|Give back the power you stole from the people of {x03}Port Town{x01}!
+992|My, my, it's not as if I stole it from them, exactly...
+993|But if you absolutely insist, then I have no choice.
+994|You see, I have no intention of handing over this power!
+995|Sergeant, are you okay?!
+996|The plan was always to pick you off one by one. I should have done this from the start.
+997|Run away, sir... Master Vinter...
+998|I won't let you lay a finger on the Sergeant! I'll fight you!
+999|It isn't my wish to drag in someone who isn't involved, but...
+1000|You can't scare me with threats like that!
+1001|Maybe I can't fight, but even I can at least protect the Sergeant...
+1002|Master... Vinter...
+1003|I see. Then I have no choice.
+1004|Wha...?! What is this?!
+1005|Sorry to keep you waiting, Vinter! We've seen your resolve, loud and clear!
+1006|Everybody! You're all safe!
+1007|Leave the rest to us!
+1008|Showing up at the last second, right in the nick of time! Just as I calculated. Ku ku kuuu.
+1009|The Keroro Platoon has arrived!
+1010|My, my. Mimicry and Ilinx must have failed. Honestly, those girls!
+1011|If... the leader stays down... it kills the excitement, sir!
+1012|It's the leader who lands the final blow, sir! Keroro Platoon, CHAAARGE!
+1013|Hm? What's that disc...?
+1014|I see. Looks like that's lifted the curse.
+1015|Really? Thank goodness!
+1016|Let's go back to town and make sure, sir!
+1017|I can't believe... I lost...
+1018|Hang in there, sis!
+1019|It's just them right now! Let's all three of us beat them up!
+1020|No. There is only one thing we must put first right now...
+1021|Gerooo! They stole the world's power again, sir!
+1022|Damn it! We were too late!
+1023|Are you okay, Mr. Sergeant?!
+1024|Oh, thank goodness! You're all safe!
+1025|I knew it. All by myself, I...
+1026|I'm so sorry, sis!
+1027|Sis, now we've got to join forces, all three of us, and get them!
+1028|You are about to leave the dungeon. Is that all right?
+1029|Gerooo... How many times does this make that we've fallen, sir...?
+1030|Tamaaa... I'm getting tired of falling over and over...
+1031|Kh... We can't afford to waste time in a place like this...
+1032|Tch... What a pain of a wind...
+1033|The power of nature is a menace. Yet I shall not give up.
+1034|Beyond here lie the trial grounds! None may pass without the mayor's permission!
+1035|It'd be a nuisance to us if you went and got yourselves killed!
+1036|Beyond here lie the trial grounds! ...Oh? So you have the mayor's permission.
+1037|If you want to die that badly, then I'll let you through!
+1038|Heh heh... It's a path every elf man must walk... Don't you worry.
+1039|You'll learn what the trial is when you get there. If you die, I'll at least gather your bones!

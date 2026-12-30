@@ -1,0 +1,80 @@
+6000|And here, use this if you like. It should come in handy on your journey!
+6001|When you're in the area, you come and show your faces, okay?
+6002|You guys are always welcome here.
+6003|The monster on {x03}Thunder Mountain{x01} is tough! Be careful, and don't let your guard down.
+6004|Welcome! You'd better stay a while!
+6005|Hey, how about a KeroCard battle? 3 vs 3, Knockout rules.
+6006|Oh, okay... Guess I'll go do my job for real, then...
+6007|Wait... You don't have any KeroCards. Then we can't battle...
+6008|Urgh... Why did I lose...? M-Man, that stings...!
+6009|I haven't won in ages! Thanks! Let's battle again!
+6010|To think they would carry off the princess...
+6011|Are they after that thing handed down in the royal family, after all?
+6012|Sir Rain really is amazing... He found the princess right away!
+6013|Just between you and me, that sofa and that table...
+6014|...were brought in by Sir Rain especially for the princess.
+6015|The princess is the same as ever... Please take good care of her.
+6016|Princess Summer, kidnapped... I wonder if she's all right, back home...
+6017|I hear Princess Summer was found safe and sound.
+6018|Now we can all breathe easy.
+6019|Come to think of it, I wonder how my girl's doing these days...
+6020|Ahh... I wonder how she's doing these days...
+6021|Ah...! Pardon me.
+6022|Keroro, you and your friends are the heroes of our kingdom. For rescuing Princess Summer...
+6023|...we are truly grateful.
+6024|Huh? A letter for me...? Could it be...?
+6025|This handwriting... Ah, I knew it! It's from her!
+6026|I see. So she's waiting for me... Oh... Sorry about that.
+6027|I used to live in {x03}Vacance City{x01}, you see.
+6028|But I wanted to be a knight, and went against everyone around me...
+6029|No... I left her behind and became a knight.
+6030|I told her she could forget about me, but...
+6031|She's a noble, and I'm a pauper... We were never meant to be together...
+6032|And yet she's been waiting all this time for me to come home.
+6033|Could you wait a moment? I'll write her a reply right away!
+6034|I'd like you to deliver this to her. Sorry to trouble you, but please.
+6035|Sorry to trouble you, but please deliver it to her.
+6036|To be a man worthy of her, I'm going to win glory like Sir Rain...
+6037|...and then go back for her. She's waiting for me, after all.
+6038|Hm? What am I doing, you ask?
+6039|I'm sorting documents, and while I'm at it, I'm looking for the mage's weakness.
+6040|Well, really it's the other way around. The sorting is just an excuse.
+6041|When I heard the princess had been kidnapped, I couldn't just sit around...
+6042|Hm? Me? I'm sorting documents.
+6043|Thank you for finding the princess.
+6044|I'm going to keep on looking for the mage's weakness.
+6045|Amazing! You actually beat that mage!
+6046|Sorry I couldn't be of any help.
+6047|So that we're ready whenever the mage attacks, taking care of our weapons...
+6048|...is one thing we must never neglect!
+6049|The princess may have been found, but we can't let our guard down!
+6050|That mage's strength is not to be underestimated!
+6051|You defeated that mage?! Please, you simply must teach me your technique!
+6052|I hear you're going to the {x03}Town of Learning{x01}.
+6053|The monsters around there are tough, so please be careful.
+6054|So that we're ready for anything, we must never neglect the care of our weapons!
+6055|Welcome! Please, have a look around!
+6056|Woof! Woof woof!
+6057|Hey, good to see you! Take your time and look around.
+6058|Welcome! If you're going to fight monsters, my weapons are the way to go!
+6059|Ohh! Our heroes! Good to see you! Go on, have a look around!
+6060|Hey! You there!
+6061|You look all right to me, but the shoplifting's been awful lately.
+6062|I'll say it just in case. No shoplifting, you hear?
+6063|I know, I know, sir.
+6064|Urk... M-My stomach...! Why now, of all times...? Ngh...!
+6065|Here's your chance. Steal the goods?
+6066|You bet!
+6067|I could never do that!
+6068|Do you really want to steal them?
+6069|Gerori... The shopkeeper isn't looking. Now's my chance, sir.
+6070|I could never do such a thing, sir.
+6071|I'll just take my time and look at the goods, sir.
+6072|I did warn you, didn't I? I said no shoplifting.
+6073|...Time for your punishment!
+6074|.........ro...... ...ey......... Hey...!
+6075|Hey! Keroro!
+6076|H-Huh? Didn't I just die...? Was it a dream...?
+6077|Good grief... You're daydreaming because you're always slacking off.
+6078|Pull yourself together a little.
+6079|R-Roger that, sir...

@@ -1,0 +1,80 @@
+7520|Why, you little...!
+7521|Gaaah! SHUT UUUP! You will obey your captain's orders, sir!
+7522|I shall be the judge of whether I obey an order.
+7523|I shall search in my own way.
+7524|Me, too! I'm going on ahead!
+7525|Hey, hey! What's gotten into you all? You're acting weird!
+7526|The unity of my platoon was never any better than this...
+7527|...............So, what are you going to do now?
+7528|Keep searching for the legendary gear, of course!
+7529|Now then, time to ask the townsfolk! Ask, ask, ask away!
+7530|......Hmph. Oh, it's you, Keroro. Go back to the inn and sleep!
+7531|Leave the search for the legendary gear to me. You go sleep at the inn!
+7532|If we left it to you, Giroro, we'd be here till sundown!
+7533|You will hand that {v1} over to me, sir!
+7534|Hmph! If you want it that badly, beat me and take it!
+7535|We'll settle this by popping balloons!
+7536|In balloon popping, you pop the balloons placed around the field...
+7537|...and compete for the best time when every balloon is popped.
+7538|To win, finish within 13 seconds.
+7539|Start the balloon popping match with Giroro?
+7540|Do you want the {v1} that badly?
+7541|Fine! Come at me as many times as you like!
+7542|Accept the challenge
+7543|I'm not ready yet...
+7544|Bring it on, sir!
+7545|Hmph! Don't think you've won just because of that!
+7546|Now I'll have to stick around and see you to your bitter end!
+7547|Giroro joined the party!
+7548|You... You call yourself a captain, and this is the best you can do?!
+7549|I'll show you how fighting is done!
+7550|What, all talk? Come back when you're ready.
+7551|I'll work out a strategy first, sir.
+7552|......Hmph! I'm not talking to you! I don't care about you anymore, Mr. Sergeant!
+7553|I know you, Mr. Sergeant. You didn't come here to see me...
+7554|You're just after the {v1}! I know it!
+7555|If you really want it, you'll have to take it by force!
+7556|Start the battle with Tamama?
+7557|You're just after the {v1} anyway! I know it!
+7558|If you really want it, try and beat me!
+7559|What is it? Did you come back to lose again...?
+7560|I'll win no matter how many times we do this!
+7561|I accept your challenge! Prepare yourself, Private Tamama!
+7562|You really are the Mr. Sergeant I've always looked up to...
+7563|Private Tamama! I'll thank you not to underestimate me, sir!
+7564|Okay... I'll come with you.
+7565|Tamama joined the party!
+7566|You're way too weak, Mr. Sergeant! Gasp! Don't tell me you went easy on me...
+7567|No! You can pretend to be nice, but you won't fool me!
+7568|I'm coming with you, so I can rip that mask right off!
+7569|You're way too weak, Mr. Sergeant! Come at me anytime!
+7570|...No, no. I'm not prepared just now, sir.
+7571|......What? I've got no business with you.
+7572|So you need me after all, huh? Bow your head, and maybe I'll help you out.
+7573|Oh, come on... Stop it. You're supposed to be friends...
+7574|Well, if the princess says so, guess I've got no choice. But if you want my help...
+7575|Beat me in a quiz. Not that you've got a chance. Ku ku kuuu.
+7576|Start the quiz match with Kururu?
+7577|You want the {v1} that badly?
+7578|Then try beating me in a quiz. Not that you've got a chance. Ku ku kuuu.
+7579|Ku ku kuuu. Do it as often as you like, it won't change a thing. Just give up already.
+7580|Kururu! Let the match begin, sir!
+7581|Tch! Did the answer system go on the fritz?
+7582|This is no Zaku, Kururu my boy! No Zaku!
+7583|Oh, fine... Give me a break. ......A promise is a promise. I'll come back.
+7584|Kururu joined the party!
+7585|Ku ku ku... I'm getting bored of this. Let's drop the contest.
+7586|Guess I've got no choice. It's a pain, but I'll tag along.
+7587|Aww, man... This isn't even a contest.
+7588|Hold on just a moment, sir!
+7589|True or false: Relaxed Slimes drop Monster Gummies.
+7590|True
+7591|False
+7592|True or false: Rock Muscles drop Lucky Pants.
+7593|True or false: Lizard Marines drop Cursed Axes.
+7594|What is the name of the Mois look-alike you met in the {x03}Town of Joy{x01}?
+7595|Moanne
+7596|Moano
+7597|Moana
+7598|What is the name of the Fuyuki look-alike?
+7599|Winter

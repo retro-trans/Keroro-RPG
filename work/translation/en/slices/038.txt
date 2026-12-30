@@ -1,0 +1,80 @@
+3040|I'm sure it'll come in handy on your journey!
+3041|Hand over the items?
+3042|Did you forget what you're supposed to collect?
+3043|It's kind of a lot, but I'm counting on you! And... don't do anything reckless, okay?
+3044|We'll all work together to rebuild the village, so come back when we're done!
+3045|I'm going to stay here and help out for a while longer.
+3046|So if you have some free time, please come and see me!
+3047|Everyone, you came!
+3048|Look! We finished rebuilding the village!
+3049|Indeed, it is splendid. This, too, is the result of everyone joining forces.
+3050|What one cannot do alone becomes possible when we unite our strength...
+3051|You're right. That's so very true.
+3052|Then will you be returning to your own village, Lady Oyuki?
+3053|I don't plan to go back just yet.
+3054|I want to be of help to this village for a little longer.
+3055|I see. In that case, you have my support.
+3056|Thank you! You do your best too, Dororo!
+3057|Oh, that's right! About those materials I asked you for before...
+3058|Please keep collecting those for me, too!
+3059|We may have finished rebuilding, but there are still lots of places that need repairs.
+3060|So I'm counting on you!
+3061|Thanks to little Moano, the wife and I both made it through all right.
+3062|Things are finally settling down in the village.
+3063|Snow bunny lost upon the hill♪ / Look {x06}right{x01}, look {x06}up{x01}, there's snow there still♪
+3064|Snow bunny lost upon the hill♪ / Look {x06}left{x01}, look {x06}up{x01}, but all is still♪
+3065|Mother is nowhere to be found♪
+3066|Dash to the {x06}right{x01}, then dash back {x06}down{x01}♪ / Looking for home, all round and round♪
+3067|Facing {x06}right{x01} it cries, then {x06}down{x01} below♪ / hears Mother call, and off it scampers♪
+3068|Cluck!
+3069|Cluck! Cluck-cluck!
+3070|Oh, I'm so busy, so busy! Getting ready for a festival is no picnic!
+3071|...Hold on, I don't know your faces. Where'd you folks come from?
+3072|Never mind that, how did you get into this village...?
+3073|Ah, you came with little Moano, did you?
+3074|We're getting ready for the festival, so things may be a bit hectic here...
+3075|...but you take it easy.
+3076|Well, I've got things to get ready, so I'll be off. See you.
+3077|(You be strong, Oyuki, dear...)
+3078|Woof woof!
+3079|Hm? You guys aren't from this village.
+3080|Huh? Moano did? Wow... There's a first time for everything.
+3081|Oh, the shrine? It's just up ahead. See ya.
+3082|The shrine's just up ahead. Brrr... It's cold, so cold...!!
+3083|You guys look like you don't know your way around here.
+3084|Whatever you do, don't go to the {x03}No-Return Snow Path{x01}, northwest of here, okay?
+3085|You're guaranteed to get lost.
+3086|Hm? Who are you? I haven't seen you around here before...
+3087|...Wait, are you with the ones who attacked us?
+3088|Good grief... You don't even know who I am, and now you spout such drivel...
+3089|...Bah, it's a pain to explain every little thing. You there, green one! You tell him.
+3090|Gero? Why do I have to...?
+3091|Sergeant, I think things will go more smoothly if you just do as he says.
+3092|Oh, fine, if I must...
+3093|Stand back! Staaand back! Do you not know in whose presence you stand?!
+3094|This is none other than the great Mountain God, protector of this village!
+3095|You hold your heads too hiiigh! Bow dooown!
+3096|Th-The Mountain God...?! My looord!!
+3097|...Like I'd ever fall for that. I mean, anyone can see he's just a kid.
+3098|The village is in big trouble, so quit it with the jokes, will you? Sheesh...
+3099|Don't go making jokes when the village is in trouble. It's in bad taste. Sheesh...
+3100|I never thought this place would end up like this...
+3101|Phew... Rebuilding's no picnic, but it goes by in a flash when we all pitch in.
+3102|The Mountain God's helping us, too. All right, time to get to work!
+3103|Brrr... It's freezing again today...!!
+3104|If there's a character you want to control, put them at the very top on the left.
+3105|Hey, did you know that {x06}when your HP hits 0, you're KO'd{x01}?
+3106|Well, did you?
+3107|I bet you do, since any traveler would, but I'll tell you just in case.
+3108|When your HP hits 0, you're KO'd...
+3109|...and you can't take any actions at all.
+3110|But you can fix it by ending the battle, or with magic or items.
+3111|So be extra careful in battle.
+3112|Hey, hey, mister!
+3113|Hold the B Button while you press the +Control Pad, and guess what? You can WALK!
+3114|Did you know that? Pretty amazing, huh?
+3115|Hello there! I travel the world, collecting rare things and studying them.
+3116|Why, hello there! What a coincidence!
+3117|Hm? Who am I? It's me! Me, me! You know, me!
+3118|The one who travels the world, collecting rare things and studying them...
+3119|That's right! It's me!

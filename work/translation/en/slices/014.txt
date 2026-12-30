@@ -1,0 +1,80 @@
+1120|Four exits and four elves! ♪ Who's in front of the right exit?
+1121|Only one of them is honest, and the right exit is behind that elf! ♪
+1122|I'm the Honest Elf.
+1123|The elf on the far right is the Honest Elf.
+1124|The elves on both sides of me are liars.
+1125|The elf next to me is a liar.
+1126|Gerooooo! We'll get the next one right too, sir!
+1127|If Kururu had told us sooner that he'd seen those three, we'd have hurried.
+1128|Oh? So you're pinning this on me, are ya?
+1129|Pinning, nothing! It's a plain fact!
+1130|Now, now... All five of you are together again. Let's all get along, shall we?
+1131|You there! Pipe down! You don't even show your face!
+1132|What?! Oh, er... I-I do beg your pardon...
+1133|Oh, come on! Quit bickering and get a move on!
+1134|Point it "↑"
+1135|Point it "→"
+1136|Point it "↓"
+1137|Point it "←"
+1138|Leave it alone
+1139|Aaargh! Mr. Sergeant, Giroro, just stay away from each other!
+1140|I quite agree. Green and red side by side make my eyes swim.
+1141|What did you say?!
+1142|That's enough! What is with you? Always fighting over stupid stuff...
+1143|Gero... Now that you mention it, something does feel a bit off.
+1144|Yeah... Seems like our control's not working right.
+1145|What do you mean, Kururu?
+1146|Haaah?! If you wanna know, look it up yourself.
+1147|I said knock it off! Come on, let's keep moving.
+1148|Everyone... I'm so sorry! I'm your leader, and yet...
+1149|All I could do was stand and watch as you fell, one by one...
+1150|I'm a failure as a leader, sir!
+1151|I'd lost sight of what really matters!
+1152|It takes all five of us to make the Keroro Platoon! And yet...
+1153|No... We're the ones who let our egos get the better of us...
+1154|I'm sorry, Mr. Sergeant... I was being way too selfish, too!
+1155|Keroro... Everybody...! I wasn't myself, either!
+1156|Right, none of you were yourselves... You were all flying off the handle...
+1157|Our emotions... I get it. This is those three's doing again.
+1158|So those three were the cause of our quarrels!
+1159|Yeah... Looks like they threw our emotional control outta whack.
+1160|...Then we'd better pay them back in full. Let's go, everyone!
+1161|At that moment, the five members of the Keroro Platoon regained their faith in one another!
+1162|The Keroro Platoon got the {v1} Code Name!
+1163|Keroro Platoon, moving out again, sir!
+1164|Hey! Those three are up to something!
+1165|I did expect you to come, but not quite so soon...
+1166|We won't let you get in our way! Let's go, Mimicry!
+1167|Roger, sis!
+1168|Show them, you two! Show them just how mighty we three sisters are!
+1169|I can handle this bunch on my own! The rest of you, stay out of it!
+1170|Kuuu ku ku! Useless old geezers can step aside!
+1171|Gimme the glory! If I take 'em down, I get to be the leader!!
+1172|How ugly... In the end, I can trust nothing but my own strength!
+1173|G-Gero!! Everyoooooone!!
+1174|Ohhh ho ho ho! We can win! This time, we can really win!
+1175|Ha ha, they can't even keep up!
+1176|Giroro! Kururu! Tamama! Dororo! On your feeeeet!!
+1177|Ugh! I should have kept us together, but I got swept up in petty emotions...
+1178|And now my whole unit's been wiped out! What a disgrace!
+1179|Yes... To trust and support one another. That is what it means for us to be sisters.
+1180|And all who would do us harm shall be eliminated!
+1181|Th-The Keroro Platoon... It's all my fault...
+1182|Run for it!
+1183|G-Gero!
+1184|Tch! Back already?
+1185|I knew it. We ought to have finished you off earlier...
+1186|No doubt about it... They were using that thing to amp up our emotions.
+1187|Hmph! Guess you found us out! Doesn't change a thing, though.
+1188|Oh, but it does! The five of us are of one heart! You won't fool us again, sir!
+1189|It cannot be... The grimoire's power has vanished?!
+1190|Amazing! Your feelings for each other beat their magic!
+1191|No way! How come?! O-One more time...!
+1192|Wh-What is this?!
+1193|The legendary gear that Keroro and the others carry can now be equipped!
+1194|Kururu equipped the {v1}! Dororo equipped the {v2}!
+1195|Tamama equipped the {v1}! Giroro equipped the {v2}!
+1196|Keroro equipped the {v1}!
+1197|No... The legendary gear has unleashed its power?!
+1198|I can feel the strength surging through my whole body, sir!
+1199|Good...! Now we can fight at full power!

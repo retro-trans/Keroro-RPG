@@ -1,0 +1,80 @@
+4000|*Sigh*... What do I do...?
+4001|Oh, man... I've run out of the {v1} the Captain told me to get...
+4002|What do I do...?
+4003|I know! Do you guys have 5 {v1}?
+4004|If you do, let me have 'em! Please! I'm begging you!
+4005|Handed over 5 {v1}.
+4006|Ohh! Thank you!! Here, take this with you, if you like!
+4007|Man, you really saved me! Thanks! See ya!
+4008|Oh... Sorry. I guess you guys need yours, too.
+4009|Forget I said anything. See ya.
+4010|Yo, comrade! Having KeroCard battles again today?!
+4011|Tee-hee♪ The Captain is as d-r-e-a-m-y as ever♪
+4012|Oh? You there! What do you think you're staring at?!
+4013|Such naughty eyes... Just because I'm so beautiful... Honestly!
+4014|Oh, stop it! Beautiful? Me...?! Eeek! But the Captain is the only one for me...!
+4015|Oops, I mustn't get carried away.
+4016|Now listen here, you! Don't you dare get in the way of my love life!
+4017|If you understand, then hurry up and shoo!
+4018|*Sigh*... Won't the Captain ever look my way...?
+4019|(......Is it just me, or did I feel a chill down my spine?)
+4020|Hey, once you've used a skill a certain number of times, it gets more powerful.
+4021|So the more you use it, the stronger it gets!
+4022|How's that? My little tidbits are worth remembering, huh?
+4023|Vinter!
+4024|Oh! Tamama! And the Sergeant and everyone, too! What's up? Did something happen?
+4025|Vinter, the truth is......
+4026|......And that's why we'd like you to go and see Miss Momoel, sir.
+4027|She's not feeling cheerful? I'm worried about her...
+4028|Okay, sure! I was just thinking I'd like to see her, too.
+4029|Yaaay! Thank you, Vinter!
+4030|I just have to get a few things ready first, so you go on ahead, Tamama!
+4031|Okaaay!
+4032|Then let's go back to Momocchi!
+4033|Vinter! It's been a while, sir! How have you been?
+4034|Sergeant... Perfect timing! Please! I need your help!
+4035|Gero? What's the matter, sir?
+4036|If there's anything I can do, I'll be glad to help!
+4037|Well... The Captain sent me on an errand...
+4038|...but on the way, some pirates stole the package from me...
+4039|Gero?! That's terrible...! We'll go and get it back right away, sir!
+4040|I'd love to go and get it back this very minute, but...
+4041|...they told me that if I want it back, I have to bring them the Captain.
+4042|And the Captain told me not to lose it, because it's important...
+4043|What should I do, Sergeant...?
+4044|Don't worry, Vinter! We're right here with you, sir!
+4045|With me and Mr. Sergeant on the job, we'll beat 'em black and blue AND to a pulp!
+4046|Such cowardly knaves must be taught a stern lesson.
+4047|Come to think of it, I've been wanting some test subjects.
+4048|Everyone... Thank you!
+4049|Hey, Vinter.
+4050|Why don't you tell the Captain about this and ask for his help?
+4051|I think that'd be the best way to go...
+4052|I can't do that! If I did...
+4053|...I wouldn't be able to stay on the Captain's ship anymore...
+4054|Besides, I can't cause the Captain any trouble...
+4055|Even so......
+4056|Giroro, we'll settle this one ourselves, sir!
+4057|Keroro Platoon, roll out!
+4058|But Mr. Sergeant, where are we supposed to go?
+4059|Gero?! V-Vinter, help...
+4060|The pirates said they'd be waiting at the {x03}Ghost Manor{x01}.
+4061|Then, once more with feeling... Keroro Platoon, roll out!
+4062|A curse, huh...? I wonder what's causing it.
+4063|The {x03}Cursed Sea{x01} is a really scary place...
+4064|We'll be all right as long as we have the {v1}, won't we?
+4065|Momoel's lending us the mermaids' treasure? She's a really good person, isn't she?
+4066|Oh, but maybe I should call her a good mermaid, not a good person.
+4067|We've got to hurry and find out what's causing the curse.
+4068|I just have to get a few things ready first...
+4069|...so you all go on ahead to Momoel!
+4070|I'm sorry for dragging you into this, Sergeant...
+4071|Oh, hi, everyone! What's up today? Are you off on another adventure?
+4072|Ohh! A cannon, sir!
+4073|This is...! They've taken good care of it.
+4074|You can tell, Corporal?
+4075|Of course. Look at that shine. It's seen plenty of use, yet it's as good as new.
+4076|It sure is pretty, but I don't get it at all.
+4077|That's a weapons nut for you, huh? Kuuu ku ku ku.
+4078|C-Captain! That is dangerous!
+4079|Mega particle cannon... Take aim! Fiiiiire!!

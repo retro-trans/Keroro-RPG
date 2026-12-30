@@ -1,0 +1,80 @@
+320|I'll go straight and do honest work! So please, let me off!
+321|You will not go back on those words, will you?
+322|No, no! I swear, never! I'll give back everything we stole, too!
+323|If you've had that much of a change of heart, then we'll let you off, sir.
+324|That village should be at peace now.
+325|Then let's go back to the {x03}Fishing Village{x01} and get our ship!
+326|There is an aqueduct like this running beneath the town.
+327|They lead to the harbor, so if we come out at the harbor from here...
+328|...we can hit the pirates from the harbor side, right in the back! Good plan.
+329|That's our Miss Moana! We can always count on you, sir!
+330|That girl keeps showing off in front of Mr. Sergeant! I can't stand her!
+331|There are four floodgates, so close all the valves and head for the harbor exit.
+332|But the valves have to be closed in the right order, so please be careful.
+333|Well, now that we've got a plan, I'll leave the rest to you, Uncle!
+334|...Or should I say, operation go?
+335|There are pirates up above. It might be best not to go out right now.
+336|You can turn the valve. What will you do?
+337|Close the floodgate
+338|Open the floodgate
+339|Don't turn it
+340|The floodgate seems to be open already.
+341|The floodgate seems to be closed already.
+342|Gero? We closed the floodgate, but the water isn't going down, sir.
+343|Kuuu ku ku ku.
+344|Looks like closing just this one valve won't do any good.
+345|I bet it's rigged so the water won't drain all the way unless you close the others, too.
+346|Then let's go look for those valves, sir!
+347|Uncle, we're almost at the exit to the harbor. Look!
+348|Hm...? What's this presence...? ...!! Look out!
+349|Grrraaaaaaaaaaaaah!!
+350|The Keroro Platoon will protect you, Miss Moana! Keroro Platoon, chaaarge!
+351|Damn, it got away...!
+352|That waterway leads to the harbor. Let's go after it!
+353|Or should I say, the chase is on?
+354|I bet there's a pirate hideout or a secret passage somewhere in this cave.
+355|Then if we spot a pirate, we'll sneak along behind them, sir.
+356|Gero! A pirate, sir! Let's tail them right away!
+357|Ah... Mr. Sergeant! Look at that!
+358|A hidden passage, way out here...
+359|No wonder pirates kept showing up in spite of Momoel's song.
+360|Let's storm the pirates' hideout!
+361|Yo, ya awake, Sergeant? ...Sheesh, that was one rough ride.
+362|Gero... Where are we, sir?
+363|Looks like we washed up in a cave somewhere.
+364|What happened to the ship and Mr. Captain's crew?
+365|Looks like we're the only ones who made it.
+366|There is no sign of the ship or of anyone else.
+367|Don't ya worry. Men of the sea are no pushovers. They're alive somewhere, I'm sure of it.
+368|For now, let's look for a way out of this cave!
+369|......Wanna buy something?
+370|It looks like they're refitting ships here. It's just like a secret pirate base!
+371|The head pirate, that woman with the bracelet, must be hiding in here somewhere.
+372|Let's start searching at once, sir!
+373|Ohhh ho ho ho!! Ohhh ho ho ho!!
+374|Who's there?!
+375|So you're the ones who've been playing rough with my pet!
+376|You are the pirate woman who attacked the {x03}City of Water{x01}!
+377|I knew it was you, Ilinx! Rumor has it you've been raking it in lately.
+378|Give back the legendary gun you stole from Momocchi and her friends!
+379|The legendary gun? If you want it back, come and take it by force! Hah!
+380|Gblub! Glub... Koff, koff! H-Help... me... Glub...
+381|Gero... Don't tell me she's a pirate who can't swim?
+382|A pirate who sinks like a stone? That's so lame!
+383|Koff, koff...! Haah, haah... Sh-Shut your mouths!
+384|Now that you know my secret, I can't let you live! Prepare yourselves!
+385|Took back the {v1}, one of the three pieces of legendary gear, from Ilinx!
+386|Ohhh ho ho ho! Oh, fine. I'll let you off with that much for today.
+387|You lost! What are you acting so high and mighty for, sir?
+388|Sh-Shut your mouth! I'll make you pay for this!
+389|Come on, we're leaving!
+390|Gblub! Glub... Koff, koff! H-Hey! I can't swi... Gblub!
+391|Haah, haah... Are you trying to kill me?! ...Honestly, what are you doing?!
+392|Yeah, what ARE you doing? What on earth are you trying to do...?
+393|Sh-Shut your mouth! Come on, we're getting out of here!
+394|Gero... She got away while we were standing here gawking, sir.
+395|Who cares? She's learned her lesson. I doubt she'll show her face for a while.
+396|We got the legendary gun back, too, so let's go back to Momocchi!
+397|Honestly, the Captain is completely nuts, sir!
+398|We may be good swimmers, but this is just too much, sir!
+399|Now, now, Captain. We did reach the {x03}Undersea Volcano{x01} this way, did we not?

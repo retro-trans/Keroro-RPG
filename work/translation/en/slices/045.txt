@@ -1,0 +1,80 @@
+3600|Got {v1} x6? I'll buy the lot for 3,000 gold.
+3601|Choose what to hand over.
+3602|6 Masks
+3603|6 Shinobi Garb
+3604|Don't hand anything over
+3605|Got 600 gold!
+3606|Got 3,000 gold!
+3607|Welcome! Travelers, eh? That's a rare sight. Go on, take a good look around.
+3608|Did you know that some attacks have an {x06}Element{x01}?
+3609|Attack with an Element your enemy is weak to, and the damage number...
+3610|...turns red, and you'll deal a lot of damage.
+3611|Also, when you check an enemy's parameters with the R Button...
+3612|...you can see the effect of any Element you've hit them with at least once.
+3613|Welcome. Hm? I don't believe we've met. It's 30 gold for one night.
+3614|Did you sleep well last night? Take care on your travels, then.
+3615|You don't seem to have enough gold. I'm sorry, but I must ask you to leave.
+3616|Oh? Are you sure you'll be all right? Well, if you say so...
+3617|I should get all sorts of things ready, just in case...
+3618|But what should I buy...?
+3619|Welcome. These weapons are our pride and joy. Take a good long look.
+3620|Welcome. I hope you find something you like.
+3621|Welcome. How about some items? No traveler should be without them.
+3622|Setting error (search flag
+3623|Oho... You found this place? You are quite skilled, travelers.
+3624|I'm sorry, but there is nothing here. Please be on your way... Hm?
+3625|Could that be you, Oyuki?
+3626|It's me, Grandpa!
+3627|Say, where's the chief? Anyone who's hurt should be in here, right?
+3628|Indeed he is.
+3629|But we can't take any chances, so the chief's staying hidden until those wounds heal.
+3630|I see. If the chief's somewhere safe, that's a relief. Well, we'll be going, then.
+3631|Mm.
+3632|By the way, I heard a little while ago...
+3633|...that you mean to go and see the new chief. Do be careful, Oyuki.
+3634|I will!
+3635|Be very, very careful of that chief.
+3636|Ohh, to think you drove off that chief...! Well done. Now I can rest easy.
+3637|You're the ones who...!
+3638|Oyuki and the villagers have told me all about it. Thank you for what you did.
+3639|And I hear you've been looking after Oyuki, too. I am truly grateful.
+3640|It's rather gloomy in here, but please rest and recover from your journey.
+3641|You will always be welcome here.
+3642|My, I'm impressed you found this underground passage.
+3643|Here's a little something as a reward.
+3644|And while I'm at it, you can have this, too.
+3645|How's it going? Have you been making Miso Soup?
+3646|You just can't have breakfast without miso soup, can you?
+3647|Gerooo. So this is the {x03}Shinobi Village{x01}, sir!
+3648|It kind of looks like a fishing village, sir.
+3649|Oh, come on! This isn't the {x03}Shinobi Village{x01}!
+3650|{x03}Shinobi Village{x01} is in the forest right near the {x03}Eternal Valley{x01}.
+3651|Oh, come on! I told you, this isn't the {x03}Shinobi Village{x01}!
+3652|Let's hurry!
+3653|Gerooo. So this is the Ninja Chief's manor, sir!
+3654|...Wait, we're obviously outdoors!
+3655|Huh? What am I... How did I end up in a place like this?
+3656|Get a hold of yourself, Mr. Sergeant!
+3657|Good grief. What the heck are you doing?
+3658|Get it together, Captaaain.
+3659|Captain......
+3660|The Ninja Chief's manor is right in the middle of the {x03}Shinobi Village{x01}.
+3661|Mr. Sergeant, this bit's starting to get old...
+3662|Hey, Keroro! How long are you gonna keep playing around?!
+3663|Kuuu ku ku ku. You sure don't get tired of this, do you, Captain?
+3664|We have no time for games, Captain!
+3665|So this is a village of fishermen? Mmm, the sea breeze feels great, sir!
+3666|Mr. Sergeant, I bet we can get a ship to cross the sea here!
+3667|I'll go and ask! Um, excuse meee!
+3668|Huuuh? You want a ship? We've got enough on our plate right now!
+3669|You're in the way! Go on, scram!
+3670|I ask all nice and polite, and THAT'S what I get?! You wanna die, PUNK?!
+3671|Now, now, Tamama. Calm down...
+3672|No helping it. Let's try somewhere else.
+3673|Will you be boarding the ship?
+3674|Then let's go aboard right away, sir!
+3675|To the open sea! Move ouuut!
+3676|Gero?! Wh-Why is this thing here, sir?
+3677|Wow, it really is! Do you think it lives here?
+3678|That doesn't add up. This is supposed to be the world of a game.
+3679|Maybe it got mixed in by accident when we were teleported here.

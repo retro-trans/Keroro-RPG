@@ -1,0 +1,80 @@
+1680|Then why don't you have a bite to eat and rest in my tent nearby?
+1681|...Or should I say, bed and board?
+1682|Gero! That would be a lifesaver! We'll gladly take you up on that, sir!
+1683|I'm one of the wandering folk who roam this area. My name is Moanne.
+1684|Miss Moanne, is it? We're in your hands, sir!
+1685|DANGER / No entry without permission!!
+1686|By the Demon King's curse, the thunder on this mountain never ceases.
+1687|When the lightning flashes, it shall strike all who move.
+1688|This is Thunder Mountain. Lightning strikes are common here, and many have died.
+1689|No one is allowed up the mountain... Sir Rain?! What brings you here?
+1690|I'd like to pass, to search for Princess Summer.
+1691|These people are my attendants. You needn't worry.
+1692|But sir, the lightning up ahead is...
+1693|I'm well aware of that. Now, let us pass.
+1694|Sir! As you wish!
+1695|I can't let anyone up the mountain. I'm sorry, but please turn back.
+1696|Sir Rain, please be careful!
+1697|Oh, it's you people. Please, go on through.
+1698|Gerooo... It's so hot, sir...
+1699|Is Miss Summer somewhere up ahead?
+1700|It's possible, but first, let's gather information in {x03}Roughneck Town{x01}.
+1701|{x03}Roughneck Town{x01} is very close to {x03}Thunder Mountain{x01}. Let's go.
+1702|First, let's ask about Princess Summer in {x03}Roughneck Town{x01}.
+1703|The blazing sun! Sand dancing on the wind! Merciless heat assaults the Sergeant and co.!!
+1704|Gerooo... It's sooo hot, sir...
+1705|Tama?!
+1706|I got sand in my mouth...
+1707|Is {x03}Sun Mountain{x01} just past here...?
+1708|No... {x03}Sun Mountain{x01} is southeast of {x03}Roughneck Town{x01}.
+1709|Right now, getting the Sacred Bird's egg comes first.
+1710|We have no time to dawdle. Let's go.
+1711|{x03}Sun Mountain{x01} is southeast of {x03}Roughneck Town{x01}.
+1712|Our first task is to go to {x03}Sun Mountain{x01} and get the Sacred Bird's egg.
+1713|Oh, come on! What IS this?!
+1714|I know it's a sandstorm, but does it have to be THIS bad?!
+1715|I can't see a thing in front of me! What do we do?
+1716|Better to wait for the storm to die down than to push on and get lost.
+1717|Nah, no point waiting. This isn't just any old sandstorm.
+1718|Somebody's using some kind of power to whip it up artificially.
+1719|So it's the mage in the {x03}Mage's Tower{x01}?!
+1720|Looks that way. Guess they don't want anyone coming any closer.
+1721|A sandstorm that never ends, however long we wait... We are completely stuck.
+1722|That cry...
+1723|Gero!! Don't tell me it's here to pay us back for last time?!
+1724|If it attacks us out here, we won't stand a chance!
+1725|You... I see! You're thanking us for not taking your egg...
+1726|Keroro, it says it'll carry us across the desert.
+1727|Really?! That'd be a huge help, sir!
+1728|It's telling us to hop on! All aboard, everybody!
+1729|Head for the {x03}Mage's Tower{x01}?
+1730|One good turn deserves another.
+1731|The kindness you show others goes round and round and comes back to you, you see.
+1732|We beat the mage, so the sandstorm's stopped!
+1733|Oh...? That cry...
+1734|Gero! The Sacred Bird came to pick us up!
+1735|So this is goodbye. Here, the legendary sword, just as I promised.
+1736|Now all three pieces of legendary gear have been gathered!
+1737|Goodbye? Here? But we can't just leave the two of you out here...
+1738|Then let's all ride the birdie together!
+1739|We can make a little stop at {x03}Royal City{x01}, and...
+1740|No, we can't trouble you any further.
+1741|Besides, without the sandstorm, crossing a desert like this is no trouble at all.
+1742|Right. You keep going on your own journey.
+1743|Thank you, everyone. You know, to be honest, I was a little nervous.
+1744|I'd put together a volunteer army and all, but could we really beat the mage?
+1745|But then you came with me, and it made me so happy... Thank you.
+1746|Princess Summer...
+1747|Okay! That's enough of the weepy stuff!
+1748|If you're ever in trouble, come and see me anytime.
+1749|We'll welcome you as the heroes who saved my country!
+1750|Heroes?! We'll come for sure! For sure, for sure!
+1751|Take care, everyone!
+1752|Miss Summer! Sir Rain! I'm so glad we got to meet you both, sir!
+1753|I'll never, ever forget you guys!
+1754|And off they go... Well, looks like it's just the two of us for a while.
+1755|Huh..................?
+1756|Guarding the princess day and night... What more could a royal knight ask for?
+1757|So keep me safe, okay? Come on, let's go!
+1758|Yes, Your Highness! As you command!
+1759|Grrr...... ..................

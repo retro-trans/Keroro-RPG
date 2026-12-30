@@ -1,0 +1,80 @@
+4880|But do watch out for the mermaids' singing, Vinter.
+4881|Oh, Tama-chan! It's been a while.
+4882|Yaaay, Momocchi! Long time no see!
+4883|U-Um... Wh-Who might this be...?
+4884|Whoa, it's a real mermaid! Amazing! Amazing!
+4885|Miss Momoel, we need something called {v1}...
+4886|...and we were hoping you'd lend us a hand, sir...
+4887|...Gero? Miss Momoel?
+4888|Huh? What's wrong, Momocchi? You're staring at Vinter.
+4889|..................Huh?
+4890|Dear, dear. Same face, same weakness for the same type of boy, it would seem.
+4891|Vinter? OK! Nice one, Tama! Got his name already!
+4892|Listen up, Momoel! Keep it casual, and lure Vinter into your room!
+4893|Like, "Let's not stand around here talking. Please, come to my room"... Got it?!
+4894|Be brave! Now go get 'im!
+4895|U-Um... V-V-V... Vinter... M...
+4896|Let's not go to my room! Please, come stand around here talking!
+4897|...Hey, that's backwards!
+4898|Huh? A mermaid's room?! Yeah, I wanna see it, I wanna see it!
+4899|Ah... Really? Th-Then...I'll show you the way...
+4900|I'm keeping watch so that the pirates don't get in.
+4901|Please don't get in my way.
+4902|Lady Momoel keeps singing her song, so how can the pirates still get close...?
+4903|They shouldn't be able to come near us at all. How strange...
+4904|A hidden passage in the cave... So that's how. We'll have to be careful from now on.
+4905|Welcome to the temple, guests of Lady Momoel ♪
+4906|Miss Momoel was acting a little strange, sir.
+4907|The Momocchi I know is way more full of energy...
+4908|Might she be feeling unwell?
+4909|Kururu, please take a look at her!
+4910|No way.
+4911|Just bring Vinter to her, and that'll be cured in one shot.
+4912|Tama? Really?
+4913|Then let's go and bring Vinter here!
+4914|Kururu, why would bringing Vinter here solve it?
+4915|Would it not be better to examine her before that?
+4916|Uhhh... Explaining's a pain, so let's just get going.
+4917|Ah! Wait for me!
+4918|Lady Momoel is further in.
+4919|If you value your lives, take great care not to be rude to her.
+4920|Ah, welcome, welcome. Lady Momoel is further in.
+4921|Oh myyy? Are you Lady Momoel's gueeests?
+4922|Lady Momoel is further iiin.
+4923|I see. So you've driven off the pirates for us.
+4924|Thank you so much, everyone!
+4925|It isn't much of a thank-you, but please, keep the legendary gun.
+4926|Huh? But isn't this a precious treasure, handed down by you mermaids?
+4927|Yes, but please, do keep the legendary gun.
+4928|Huuuh? But we really shouldn't...
+4929|I said take the damn thing, already!
+4930|As long as it's here, this town's gonna get attacked again!
+4931|S-So Momoka and Momoel don't just share a face. Their personalities are the same, too...
+4932|Also, all of us mermaids went looking, and we found the Captain's ship.
+4933|Gero! That's a huge help, sir! Isn't that great, Captain?
+4934|I've made it so that you alone can pass through the cove.
+4935|Everyone on the ship is safe, too. Please go and see them on the beach at the cove.
+4936|Let's go look for the next piece of legendary gear right away!
+4937|Ku ku kuuu... But there's no way we're sailing up that giant waterfall.
+4938|Up the waterfall...?
+4939|If you want to reach the world above, I know a way.
+4940|Is that true, Lady Momoel?!
+4941|In the sea to the east of this town, there's the {x03}Undersea Volcano{x01}...
+4942|They say that if you climb all the way up its caverns, you'll reach the world above.
+4943|You've done so much for us, Momocchi! You're a real lifesaver!
+4944|Mr. Sergeant, let's go to the cove first!
+4945|Wow, the mermaid's blessing is amazing! I can breathe just fine underwater!
+4946|Even a guy like me who can't swim is okay with this!
+4947|I'm honored that it makes you so happy...
+4948|By the way, Miss Momoel, about {v1}, sir...
+4949|Aah.................. Vinter's profile is so dreamy...
+4950|Momocchi! Momocchiii!!
+4951|Huh? Ah, yes... You mean {v1}, right?
+4952|To make {v1}, you need something that grows only on the {x03}Mystic Island{x01}...
+4953|You need {v1}. But the {x03}Mystic Island{x01} is sacred ground.
+4954|To set foot there, you need {v1}, the proof that the mermaids have accepted you...
+4955|Gero... Could we borrow it for just a little while?
+4956|This is a mermaid treasure, handed down for generations. I can't lend it out so easily...
+4957|Please, can't you make an exception, sir?!
+4958|But...
+4959|Please, Momoel, I'm asking you, too...!

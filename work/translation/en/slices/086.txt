@@ -1,0 +1,80 @@
+6880|Cho!! (even)
+6881|Han!! (odd)
+6882|Here I go... Hah!!
+6883|1 and 1. Cho!!
+6884|1 and 2. Han!!
+6885|1 and 3. Cho!!
+6886|1 and 4. Han!!
+6887|1 and 5. Cho!!
+6888|1 and 6. Han!!
+6889|2 and 1. Han!!
+6890|2 and 2. Cho!!
+6891|2 and 3. Han!!
+6892|2 and 4. Cho!!
+6893|2 and 5. Han!!
+6894|2 and 6. Cho!!
+6895|3 and 1. Cho!!
+6896|3 and 2. Han!!
+6897|3 and 3. Cho!!
+6898|3 and 4. Han!!
+6899|3 and 5. Cho!!
+6900|3 and 6. Han!!
+6901|4 and 1. Han!!
+6902|4 and 2. Cho!!
+6903|4 and 3. Han!!
+6904|4 and 4. Cho!!
+6905|4 and 5. Han!!
+6906|4 and 6. Cho!!
+6907|5 and 1. Cho!!
+6908|5 and 2. Han!!
+6909|5 and 3. Cho!!
+6910|5 and 4. Han!!
+6911|5 and 5. Cho!!
+6912|5 and 6. Han!!
+6913|6 and 1. Han!!
+6914|6 and 2. Cho!!
+6915|6 and 3. Han!!
+6916|6 and 4. Cho!!
+6917|6 and 5. Han!!
+6918|6 and 6. Cho!!
+6919|Congratulations. The win is yours, my dears.
+6920|Got 1 GP!
+6921|Got 5 GP!
+6922|Got 10 GP!
+6923|Oh my, oh my. It seems you've lost, my dears.
+6924|Will you play some more?
+6925|Do you have some business with me?
+6926|The master is so handsome today, too. I'm so happy I get to serve him...
+6927|So... who sent you after me? My old man, I take it?
+6928|Gero? What are you talking about, sir?
+6929|Ahaha. I'd rather you didn't play dumb.
+6930|The carefree artist who loves rigging dice games is just a disguise.
+6931|You came to me because you know who I really am, didn't you?
+6932|Ku ku ku... So you did rig that match. Still...
+6933|Using a trick even I couldn't see through... You're good. Ku ku kuuu...
+6934|Er... Sir Sannojo, we have not the faintest idea what you are talking about...
+6935|I told you, stop playing dumb. My old man's got you in his pocket...
+6936|No, these people have nothing to do with it. Young lord, please do not underestimate us.
+6937|We tracked down your whereabouts a long, long time ago.
+6938|Come, young lord. Today of all days, you are coming home!
+6939|...Good grief. All right, all right.
+6940|I suppose I should drop in and see how my old man's doing once in a while...
+6941|It's packed full of poems and pictures someone made.
+6942|It's packed full of poems and pictures Sannojo made.
+6943|Whoops! You can't go opening other people's drawers without asking, you know?
+6944|It's packed full of Sannojo's poems and pictures, a little faded with age.
+6945|I wish I could draw as well as Sannojo...
+6946|Have you ever seen his pictures? They're unbelievable!
+6947|How do I put it... They hit you deep in the heart. If you've never seen one...
+6948|...you ought to take a look sometime. You'll be moved, guaranteed!
+6949|S-Sannojo?! I-If you don't mind, please teach me to draw sometime!
+6950|I can't wait to see Sannojo's new work.
+6951|Oh my, oh my... You there, you're the spitting image of my late husband.
+6952|Looking at you brings back memories of my old man...
+6953|I know. Let me give you this.
+6954|When we were young and he went off to war, I wanted him to come home alive...
+6955|...so I fed him this dish. Here's the recipe.
+6956|A recipe alone won't do, will it? Take the ingredients with you, too.
+6957|I can't make it for my old man anymore...
+6958|...but if you'll eat it, that would make me happy. Goodbye now.
+6959|Well? Have you been making your Candied Meat?

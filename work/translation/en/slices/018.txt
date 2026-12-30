@@ -1,0 +1,80 @@
+1440|Or so I thought, but you do not seem to have it...
+1441|Come back when you have both of the bells...
+1442|Which do you prefer...?
+1443|Light
+1444|Darkness
+1445|Which of these do you think you do not need?
+1446|Attack
+1447|Defense
+1448|Speed
+1449|Then learn how much you need it!
+1450|Which do you think you need to defeat a foe?
+1451|Weapons
+1452|Muscle
+1453|Which king shall you become...?
+1454|King of the Sky
+1455|King of the Land
+1456|King of the Sea
+1457|Stay the night?
+1458|Stay
+1459|Don't stay
+1460|Inn process
+1461|Shop event canceled
+1462|Event end
+1463|Second playthrough
+1464|All treasures obtained
+1465|All dishes cooked
+1466|Monster Book completed
+1467|Card collection completed
+1468|Got the {v1}. Got the text {v2}.
+1469|The map name is {x03}Demon Castle{x01}. Color tag test.
+1470|Support slot unlocked
+1471|Stay
+1472|Would you like to rest here?
+1473|
+1474|We're surrounded... Looks like we'll have to fight.
+1475|But Captain, looks like the weapons from our world don't work here.
+1476|Gero?! Then what are we supposed to do?!
+1477|I thought this might happen, so I have found weapons to suit each of you.
+1478|Keroro and the others each equipped the weapons Dororo had brought!
+1479|You can check your equipment by pressing X to open the menu.
+1480|Hey! Why do I get a stick?! Wasn't there anything better?!
+1481|Quit whining and make do! Focus on the enemy in front of you!
+1482|Gyoeeeh! That hurts!! Now I don't even feel like fighting anymore!
+1483|Gero? It doesn't hurt anymore. What just happened?
+1484|Mr. Sergeant! Your HP's going back up!
+1485|Uncle! Are you all right?
+1486|Ooh, Miss Mois! You came to my rescue!
+1487|Yes! For you, Uncle, I would even follow you into another world.
+1488|I knew I could count on you, Miss Mois!
+1489|Grrr! Butting in even in another world, and stealing my Mr. Sergeant...
+1490|Oh, by the way, Uncle, do you know about the power of feelings?
+1491|If you unleash it in the middle of a battle, you can fight in all sorts of ways.
+1492|Let me explain it to you a little.
+1493|Well then, please excuse me. Do your best, Uncle!
+1494|...Or should I say, best of luck in battle?
+1495|It's sealed by a mysterious power.
+1496|Hold on a moment, Sergeant! You've come all this way, you know.
+1497|Wouldn't it be better to go a bit further in?
+1498|You have a point there.
+1499|It's too early to head home, sir.
+1500|By the way... Aren't you curious about that magic circle?
+1501|You can actually save your game with it! And others restore your HP...
+1502|...or warp you out of the dungeon.
+1503|Whenever you find a magic circle, do give it a try.
+1504|Oops! I very nearly forgot to tell you.
+1505|Sergeant, if you ever get lost, or don't know where to go next...
+1506|...just press SELECT.
+1507|And I, your humble narrator, will tell you.
+1508|Hm? A cushy job, you say? Oh no, not in the least!
+1509|I'll have you know it's quite hard work in its own way.
+1510|I'll be cheering you on from the shadows, so do your best!
+1511|The castle gate is shut tight.
+1512|Gero? We can't get in.
+1513|I find no hidden door or anything of the kind.
+1514|What do we do, Mr. Sergeant?
+1515|This is a problem. I was sure we'd find a clue if we came here...
+1516|Haaa ha ha ha! Haaa ha ha ha!
+1517|Gero! What? Whose voice is that?!
+1518|I am King Agon! Well done on making it this far, heroes!
+1519|To open that gate, you must gather the three pieces of legendary gear!

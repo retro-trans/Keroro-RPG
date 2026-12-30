@@ -1,0 +1,80 @@
+2000|Next, let's keep on heading west.
+2001|Next, let's head further west from the {x03}Secret Passage{x01}.
+2002|Ooh! What a view! What a magnificent view!
+2003|Isn't {x03}Shirayuki Village{x01} simply marvelous?!
+2004|Oh, to soak in a hot spring and gaze at scenery like this...
+2005|Oops! I've gone off on a tangent, haven't I?
+2006|First, let's go to the shrine and see whether that Sacred Treasure is legendary gear.
+2007|It seems the shrine is at the far end of {x03}Shirayuki Village{x01}.
+2008|............................................. / .............................................
+2009|.........Oops! I'm so sorry! I was captivated by the view for a moment.
+2010|You must be chilled to the bone from all that snow. Let's stay at the inn tonight...
+2011|...and have a good, long rest. You might even come up with a good idea.
+2012|Let's stay at the inn tonight and have a good, long rest.
+2013|Let's make our way to the shrine carefully...
+2014|...so that the villagers don't spot us.
+2015|If you're sneaking around, move when their backs are turned!
+2016|Yes, yes, it's my turn, isn't it? I've been waiting for you, Sergeant!!
+2017|As for Oyuki, it seems she left {x03}Shirayuki Village{x01}...
+2018|...and headed northwest. Come on, let's hurry after her!
+2019|Everywhere on the {x03}No-Return Snow Path{x01} looks the same.
+2020|It would be all too easy to get lost.
+2021|Sergeant, did you hear the song from the girl in {x03}Shirayuki Village{x01}?
+2022|I'm told it has something very important in it.
+2023|Ummm... If I remember right...
+2024|Snow bunny lost upon the hill / Look {x06}right{x01}, look {x06}up{x01}, there's snow there still
+2025|Snow bunny lost upon the hill / Look {x06}left{x01}, look {x06}up{x01}, but all is still
+2026|Mother is nowhere to be found
+2027|Dash to the {x06}right{x01}, then dash back {x06}down{x01} / Looking for home, all round and round
+2028|Something, something, hears a call, and off it scampers in a rush
+2029|Hm? I'm no help at all, you say? Now that's just mean, Sergeant.
+2030|Even I forget things every now and then.
+2031|Well then, good luck. If you don't hurry, you'll freeze, you know.
+2032|Well then, good luck. If you don't hurry, you'll freeeeze, you know.
+2033|It seems {x03}Shirayuki Village{x01} is in big trouble.
+2034|No more detours. Let's hurry back.
+2035|No more detours. Let's hurry back to {x03}Shirayuki Village{x01}.
+2036|Hmm, I don't much like the look of where this is going.
+2037|They say the {x03}Shinobi Village{x01} lies beyond the {x03}Eternal Valley{x01}.
+2038|First, let's head for the {x03}Eternal Valley{x01}, south of {x03}Shirayuki Village{x01}.
+2039|Sergeant? Sergeaaant! ...Oh, there you are.
+2040|It's so gloomy in here, I couldn't tell where you were.
+2041|It's dark enough to get lost in, so you'd better be very careful.
+2042|Well then, if you'll excuse me.
+2043|............Huh? Wait. Where am I?
+2044|You've made it out of the {x03}Eternal Valley{x01} at last.
+2045|They say the {x03}Shinobi Village{x01} is south of the {x03}Eternal Valley{x01}.
+2046|You get to go into the {x03}Shinobi Village{x01}! Sergeant, I'm so jealous!
+2047|I dreamed of being a ninja when I was little, too.
+2048|Now, the {x06}Ninja Chief's manor{x01} is right near the entrance to the {x03}Shinobi Village{x01}.
+2049|Well then, do your best!
+2050|The {x06}Ninja Chief's manor{x01} is right near the entrance to the {x03}Shinobi Village{x01}.
+2051|It seems the {x03}Trick Mansion{x01} is full of hidden passages and contraptions...
+2052|...rigged up all over the place.
+2053|Ooh, doesn't that sound like a fun place to be!
+2054|Hm? Will I join you?
+2055|Oh no, no! I couldn't possibly spoil your fun, Sergeant!
+2056|Now, Sergeant, if you find something or somewhere curious, do check it out.
+2057|Near a suspicious spot, a mark appears at the lower right of the upper screen.
+2058|If anything seems even a little suspicious, go up close to it.
+2059|You'd like me to explain the {x03}Trick Mansion{x01} again?
+2060|I don't mind at all. It's my job, after all!
+2061|...or so it seems, rigged up all over the place.
+2062|You need a ship to cross the sea! And so, Sergeant...
+2063|If you go to the village on the coast, southeast of the {x03}Shinobi Village{x01}...
+2064|...it seems you might be able to work something out.
+2065|It's juuust a bit far, but do your best! It's the only way forward.
+2066|Let's see... First, let's find someone in the {x03}Fishing Village{x01} who'll hear us out.
+2067|You've found a way to get a ship! Isn't that wonderful?
+2068|Then let's head to the {x03}Bandit Fort{x01}, northeast of the {x03}Fishing Village{x01}...
+2069|...and get rid of those bandits.
+2070|Head for the {x03}Bandit Fort{x01}, northeast of the {x03}Fishing Village{x01}...
+2071|You seem to have your hands full, Sergeant. But the usual thing in these cases...
+2072|...is to go for the boss! So let's go and find him.
+2073|He should be somewhere in the {x03}Bandit Fort{x01}.
+2074|First, let's find their boss. He should be somewhere in the {x03}Bandit Fort{x01}.
+2075|I'm so glad you managed to deal with the bandits safely.
+2076|Now let's go back to the {x03}Fishing Village{x01} and get that ship.
+2077|Let's go back to the {x03}Fishing Village{x01} and get that ship.
+2078|So this is the {x03}Secret Passage{x01}.
+2079|My, my... They certainly tucked it away in a hard spot to find.

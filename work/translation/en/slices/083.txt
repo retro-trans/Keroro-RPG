@@ -1,0 +1,80 @@
+6640|Huh? Hey, isn't this the spot where the radar picked up the legendary gear?
+6641|Then if we go there, we can obtain the legendary gear along the way.
+6642|Find the legendary gear and help Sannojo! That's two birds with one stone, sir!
+6643|It's just like you said, Mr. Sergeant! Something good happened right away!
+6644|Oh, and before the coming-of-age rite, past the {x03}Marsh of Grudges{x01}...
+6645|...it's the custom to stop at the {x03}Mountain Temple{x01}. Don't forget that.
+6646|All right, to the {x03}Dragon Vein Grotto{x01}! Keroro Platoon, move out, sir!
+6647|His Lordship is away. If you have no business here, kindly leave.
+6648|Ah, Lord Sannojo. Please take great care when you go out.
+6649|Did something happen to Lord Sannojo? He suddenly said he would take over...
+6650|Well, whatever the reason, His Lordship can rest easy now.
+6651|This is His Lordship's castle. Mind how you conduct yourselves.
+6652|Lord Sannojo, if you seek His Lordship, he is in the audience chamber.
+6653|I hear Lord Sannojo is finally going to succeed His Lordship.
+6654|Ahh, what joyous news.
+6655|Wh... What do you want?
+6656|We're not suspicious or anything, got it?
+6657|We're just two guys passing by who're, y'know, skipping out on work a liiittle.
+6658|I-I-I-It's not like we're suspicious or anything!
+6659|Huh? That makes us even more suspicious? Well, what do you want me to do about it...?
+6660|They're suspicious. Report them
+6661|They're suspicious. Steer clear
+6662|Come on, step lively!
+6663|Damn it...! You'll pay for this!
+6664|You'll paaay!
+6665|Well done reporting them to us. This is your reward. Take it.
+6666|Got 765 gold!
+6667|Now, if you will excuse me.
+6668|Well, you're just imagining things. We're good, upstanding citizens, after all.
+6669|Now then, where could the treasure be? ♪ ...Wha-?! N-Nothing! It's nothing!
+6670|A castle this big has gotta have piles of treasure somewhere... Heh heh!
+6671|You there! Would you care for a 3 vs 3 KeroCard battle?
+6672|Hmm... It cannot be helped. Then I shall await the next opportunity.
+6673|Hm...? Why, you do not have any KeroCards.
+6674|It is rash to accept when you have no means to fight.
+6675|Kh... So I, too, am still a novice...
+6676|That was a good match. You have my thanks.
+6677|I look forward to the day we can battle again.
+6678|Gero!? Then Sannojo is the son and heir of this castle?!
+6679|Wait, wait, what is this sudden plot twist?! Is that even allowed?
+6680|You are in the presence of His Lordship! On your knees, all of you!
+6681|Ahh, at ease, at ease. Any friend of Sannojo's is Our guest as well.
+6682|Still, that Sannojo... What an undutiful son he is.
+6683|He shows Us his face for but a moment, then shuts himself up in his room.
+6684|He left this castle to "learn about the world," and has hardly been back since.
+6685|He even keeps running from the coming-of-age rite he must take to inherit this castle.
+6686|Umm, "coming of age" means becoming an adult, a proper grown-up.
+6687|So the rite is something like the coming-of-age ceremonies we have today.
+6688|Could you not say something to Sannojo on Our behalf?
+6689|Gero, but forcing someone who doesn't want to is a bit...
+6690|No, if he truly did not wish to succeed Us, he would have left this town by now.
+6691|It may be odd for his own father to say so, but Sannojo is a clever boy.
+6692|He must have some reason for not wanting to inherit this castle now. However...
+6693|Could you not persuade him to at least go through the coming-of-age rite?
+6694|If that's all, it's no trouble at all, sir! We'll go and have a talk with Sannojo!
+6695|My, Sergeant, you're awfully eager.
+6696|Well, it IS a favor for a lord, after all... Gero gero gero...
+6697|Hey, long time no see. You're as lively as ever, I see.
+6698|And it's wonderful to see you looking well too, Sannojo, sir!
+6699|Not as well as you lot, though.
+6700|By the way, there's something I'd like to ask you all.
+6701|What do you give people for their birthdays?
+6702|Gero? Hmm, let me see...
+6703|Obviously, you give them something you'd be happy to get yourself.
+6704|So for me, it's Gunpla, sir!
+6705|Something you'd be happy to get yourself, huh... How about the rest of you?
+6706|For me, it'd be a whooole roomful of sweets!
+6707|As for me......
+6708|I would want a weapon. It has practical uses, too.
+6709|I see. And how about you, Kururu?
+6710|Th... That's so mean, everybody...
+6711|I dunno what you're hoping I'll say... but what's this really about?
+6712|Really about? Oh, come on. I was curious, so I asked. That's all.
+6713|Quit joking around. Knowing you, you're up to something, right?
+6714|Haha, you really are fun. Correct.
+6715|...So what are you after?
+6716|My father's birthday is coming up.
+6717|Hey, hey, don't tell me you're worrying about what to get him for a present...
+6718|...when that's not like you at all?
+6719|Ahaha, that's exactly it. That's why I asked you all.

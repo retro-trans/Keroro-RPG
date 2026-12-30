@@ -1,0 +1,80 @@
+1280|Heroes... Go on. Finish me off...
+1281|Brother!
+1282|I knew it! We can't just stand here and watch!
+1283|If you're gonna do it, do us first!
+1284|Y-You three...
+1285|Gero... We never had any intention of doing that.
+1286|Th-Then why did you come here...?
+1287|We merely wish to solve this problem and return to our own world.
+1288|But there is no way to do that...
+1289|Nah, looks like there is.
+1290|On one absolute condition, though: Gemumu has to stay in this world.
+1291|Do it this way, and Gemumu can never go back to the other world again.
+1292|Kururu, why can't Gemumu go home?
+1293|If it was just us going home, we could use this teleporter and be back in no time.
+1294|But to wipe out the monsters that showed up, we gotta shut the teleporter off...
+1295|And cut the link between the worlds. From both sides, at the same time.
+1296|Shutting off the teleporters at the same time, and Gemumu staying in this world...
+1297|What does one have to do with the other?
+1298|Gemumu created this world, right? Without him, it disappears.
+1299|If you want this world to go on, Gemumu's gotta stay here. No other way.
+1300|N-No way...
+1301|Either this world perishes... Or our brother remains here...
+1302|How could we ever choose between those...?
+1303|You wanna go back to your own world, don't you, big brother...?
+1304|No... It is all right... I shall live out my days here.
+1305|I have you, my adorable little sisters. That is enough for me.
+1306|Brother...
+1307|Are you really all right with that, Gemumu...?
+1308|Do not worry about me! In this world, I am the Demon King, with eternal life and infinite power!
+1309|I shall play this game called the world to its very fullest! Haaa ha ha ha!
+1310|Now then, it is settled. Go home, back to your own world.
+1311|The teleporter's all set.
+1312|Then we're off to the Hinata House on Earth! Teleporter, switch on, sir!
+1313|Click!
+1314|Gwaaaaaaaaaaahhh!!
+1315|You will now move to the desert.
+1316|You will now move to the snowy mountain.
+1317|You will now move to the volcano.
+1318|It's sealed by some kind of power.
+1319|~ Remains of Mo'iya Tunnel ~
+1320|No entry without permission from the Merchants' Guild.
+1321|There's a lever. Pull it?
+1322|Pull it
+1323|Don't pull it
+1324|Something made a noise in the distance.
+1325|Hey, you can't come in here without permission.
+1326|Go on, off you go.
+1327|We have permission from the Merchants' Guild, sir.
+1328|The Merchants' Guild gave us permission!
+1329|We've got permission from the Merchants' Guild.
+1330|We got the Merchants' Guild's permission. Ku ku kuuu...
+1331|We have obtained the permission of the Merchants' Guild.
+1332|Oh, pardon me. Please, go right on through.
+1333|A few years back, they found some dwarven ruins here.
+1334|The entrance is on basement level nine.
+1335|The stairs to basement level three are down the passage on the right.
+1336|Up, up, down, down, left, right, left, right
+1337|The lever is rusted stuck. It won't budge.
+1338|There's a rusty lever. Force it?
+1339|The lever seems to have broken.
+1340|The lever is broken.
+1341|These two switches won't work unless they're pressed at the same time.
+1342|Could you press the switch across from me?
+1343|Thanks! I really, really wanted this treasure chest.
+1344|It's not much of a thank-you, but I'll teach you my special move!
+1345|Keroro learned {v1}!
+1346|See ya!
+1347|It was empty.
+1348|If you desire it, move away from it.
+1349|There's a candlestick. Light it?
+1350|Light it
+1351|Don't light it
+1352|The candlestick is lit.
+1353|It's too damp to light.
+1354|Dead end
+1355|In the north, let red power dwell. In the west, let blue power dwell.
+1356|Fire stands opposite earth, and water opposite wind. There let them dwell.
+1357|Wise adventurer, I shall grant you a reward.
+1358|Giroro learned {v1}!
+1359|Farewell...

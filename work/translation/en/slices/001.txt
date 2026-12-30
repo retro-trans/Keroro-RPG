@@ -1,0 +1,80 @@
+80|...decades went by without a single person so much as touching it!
+81|So I gave up on any Hero coming. To break my own seal, I told those three...
+82|...to gather the legendary gear. And that is when you lot appeared!
+83|Then why'd you go and send monsters to Earth, HUH, PUNK?!
+84|Send monsters... to Earth...?
+85|That device is for sending a Hero to this world. It has no such function...
+86|Then the thing's so old it broke down. Or it's just a bug.
+87|Could be that's why the two worlds are messing with each other.
+88|This world and Earth... The two worlds are affecting each other...?
+89|Heh... Heh ha ha ha ha!! Interesting! Most interesting!!
+90|Then perhaps I can create a whole new world!
+91|A new world, this one and Earth merged! Now that the castle's seal is broken, it can be done!
+92|Whoa, whoa, merging worlds...? You sure it's safe to pull something like that?
+93|Hmph... True, merging the two worlds carries a risk that this one will be erased.
+94|But nothing can be gained without sacrifice!
+95|Brother!!
+96|Brother, did you mean that...? Erase this world...? You can't...
+97|You're fibbing, right, big brother? I don't believe a word of it!
+98|It is no lie... To me, you three are nothing more than things I created.
+99|I shall create a new world and reign as its Demon King! You will be sacrificed for it!
+100|Tch! This is bad... That thing's...
+101|Gero? What is that?
+102|Once I start this device, the merging of the worlds begins!
+103|I shall transfer this entire world to Earth and fuse the two into one!
+104|I see... I understand.
+105|You would betray us, who have always loved you as our brother...
+106|Ilinx, dear! Mimicry, dear! Protect the world!
+107|You are no longer our brother! Demon King! To protect this world...
+108|What?! Th-That's...!
+109|If we three join forces, even the Demon King is...!
+110|We can seal you up one more time! Take THIIIIIIIIIS!!
+111|Grrgh... You three... When did you gain such power...? Gwaaaaaaaaaah!!
+112|Do you know about your party?
+113|In the Party menu, you can choose which characters take part in battle.
+114|The three you put on the left are the ones who fight.
+115|The two you put on the right can't take part in battle...
+116|...so be careful when you change your party around.
+117|Also, the character at the very top of the left side is the one...
+118|...you'll control when a battle starts.
+119|If there's somebody you want to control, put 'em at the top left.
+120|Try swapping everybody around...
+121|...and find the party that works best for you!
+122|You folks look like you're in a bind. I could sell you some items, if you like.
+123|Captaaain, weren't we supposed to be going to that castle?
+124|G-Gero... It wasn't this way, was it, sir?
+125|A pine tree has been planted here.
+126|What a magnificent pine tree...
+127|Got the {v1}!
+128|So this is the buried gold! It's so shiny it's blinding!
+129|Gero? This buried gold must be worth an incredible amount in this world...
+130|If we sold it around here, couldn't we live the good life in this world?
+131|Hold on, Sergeant! Why are you letting a bit of gold blind you?!
+132|If you don't do something about the monsters on Earth, you'll be scrubbing the bath forever.
+133|Gerooo! That would be terrible, sir! Keroro Platoon!
+134|We're taking this buried gold straight back to the {x03}Checkpoint{x01}, sir!
+135|The Jizo statue is facing north.
+136|Haaah... We're finally here, sir.
+137|It took this long because you kept stopping to rest!
+138|Please calm yourself, Sir Giroro...
+139|More importantly, Captain! Is this truly the shortcut?
+140|There's a Jizo statue right there, so it has to be the place, sir.
+141|What a creepy forest! If we got lost, we might never get out! (said in a narrator voice)
+142|No need to worry about that, sir. We were given a hint, after all.
+143|I believe it was "Go the way the Jizo statue faces"... Probably, sir.
+144|What do you mean, "probably"?! And you call yourself a soldier?!
+145|Ahhh, it'll all work out... Anyway, let's get going, sir!
+146|A Jizo's a Jizo, but it's the ones in the straw hats you want... Ku ku.
+147|Uncle, it's not this way! My house is east of here.
+148|Come on, let's hurry back. Or should I say, about face?
+149|Uncle, it's here!
+150|We can go on ahead from here.
+151|There are lots of Jizo statues up ahead, so...
+152|...please go in the direction that the Jizo wearing a straw hat is facing.
+153|Got it? The Jizo wearing a straw hat!
+154|Now, let's be off, Uncle! ...Or should I say, eyes on the road?
+155|The Jizo statue is facing west.
+156|The Jizo statue is facing south.
+157|Whoa there, Captain! ...This is as far as we go this time.
+158|What?! What do you mean by that, sir?
+159|Let's just call it grown-up business... Kuuu ku ku ku.

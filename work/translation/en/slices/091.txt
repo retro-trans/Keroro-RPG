@@ -1,0 +1,80 @@
+7280|Hope you had a nice, relaxing st-ITCH! Itchy!
+7281|Looks like you're short on money. Ngh... M-My feet... My feet... They itch!
+7282|All right, see ya. Gah...! Th-This athlete's foot... It itches...!
+7283|Welcome. It's 100 gold a night.
+7284|Hey, how'd you sleep? Feeling rested? Take care out there.
+7285|Yikes... Looks like you're short on money. Come back another time, okay?
+7286|I see. Well, come again.
+7287|Haah... These stiff shoulders are getting me down...
+7288|Ah... Welcome. Make yourselves at home.
+7289|Oh? Is that you, Vinter, sweetie? It's been a while.
+7290|Will you have the usual?
+7291|Gero?! The usual?
+7292|Unlike Master Fuyuki, Vinter seems so grown-up...
+7293|No, not today. I'm only stopping by.
+7294|And Sergeant, I'm not grown-up at all...
+7295|That's right. Even when Vinter comes in here...
+7296|...all he ever drinks is orange juice.
+7297|M-Ma'am!
+7298|Ha ha, what's the harm? So, what brings you here today?
+7299|Um, well, you see...
+7300|A curse, eh...? To think there are still such things in this day and age...
+7301|More importantly, do you know of any place where something strange has happened?
+7302|Let's see... Nothing's happened there, exactly, but I know a place that's always strange.
+7303|Huh? Where?!
+7304|You know, that {x03}Ghost Manor{x01}.
+7305|You mean the one just a little way from here...?
+7306|That's the one. It's old and dangerous, and I've warned you kids over and over...
+7307|...but you're all still dying to go there.
+7308|Come to think of it, there's been a rumor lately that anyone who goes there gets hurt.
+7309|Getting hurt is one thing, but that time you went there and didn't come back...
+7310|...the whole town turned out to search for you.
+7311|People said the spirits had whisked you away. It was a terrible fuss, you know?
+7312|Y-You don't have to bring that up!
+7313|The {x03}Ghost Manor{x01}, right? Thank you, ma'am!
+7314|Sure thing. Come by again if you need anything.
+7315|I wonder what happened? My stiff shoulders just suddenly got better...
+7316|Ah, welcome. Make yourselves at home.
+7317|Welcome. Make yourselves at home.
+7318|My shoulders and back ache so... Am I finally getting old...?
+7319|And here I thought I still had plenty of good years left in me...
+7320|Everyone else in town is getting over their athlete's foot and their sleepless nights...
+7321|So why am I the only one whose shoulders and back won't stop hurting?
+7322|Found a {x06}secret stash{x01} of money!
+7323|Ah...!
+7324|What is it?
+7325|N-No! It's nothing! Say, could I have a quick word with you all?
+7326|A secret stash, hm...? And you kept it from me for five whole years.
+7327|I'm sorry I kept quiet about it, but I-I didn't mean any harm!
+7328|I know. Or rather, I knew and said nothing, so I'm to blame, too.
+7329|Huh? You'd noticed?
+7330|Of course. I know you. I can see right through you.
+7331|You worked hard to save that money. So spend it on yourself.
+7332|Oh, honey... Thank you.
+7333|Thank you all for letting me know.
+7334|Here, take this with you, if you like. I went and bought a bit too much.
+7335|Sorry it's only leftovers.
+7336|What is it? Haah... I feel so sluggish, I can't even be bothered to make dinner...
+7337|What should I make for dinner tonight...? Decisions, decisions...
+7338|That man really is hopeless at keeping secrets.
+7339|H-Hey... My neck hurts so much I can hardly move it.
+7340|Maybe I slept on it wrong... Ow, ow, ow...
+7341|My neck feels better. Yeah, I must've just slept on it wrong.
+7342|So my wife knew all along... I can't hide a thing from her.
+7343|Ah...! Listen, you all, please keep that business a secret.
+7344|Lately I keep stubbing my little toe on the corner of the dresser...
+7345|What in the world is going on...? And I've been so careful, too...
+7346|Say, youngster, I've stopped stubbing my little toe on the corner of the dresser.
+7347|What do you make of it? Strange things do happen, don't they?
+7348|What shall I make today? I just can't decide.
+7349|My back's been hurting lately. Maybe I'm done for...
+7350|Say, if you'd like, would you take this off my hands?
+7351|At my age, this sort of thing is a bit much, you see...
+7352|A recipe alone won't do you much good, so take these along, too.
+7353|You young folk seem to like this kind of thing.
+7354|Make plenty, and eat plenty.
+7355|How are the hamburgers? Are you eating them?
+7356|Aah... I feel so sluggish...
+7357|I've gotta hurry up and make that thing, so why am I so sluggish...?
+7358|All right! I'm feeling better, so I'd better hurry up and make that thing!
+7359|Hm? You look like you're wondering what I'm doing in a place like this.

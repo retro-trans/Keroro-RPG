@@ -1,0 +1,80 @@
+1360|There's a {v1} set here.
+1361|Take it back
+1362|Leave it there
+1363|Got the {v1}.
+1364|There's an orb pedestal.
+1365|Set the Fire Orb
+1366|Never mind
+1367|Set the Water Orb
+1368|Set the Wind Orb
+1369|Set the Earth Orb
+1370|Set the {v1}.
+1371|The {v1} is shining.
+1372|Wise adventurer, I await you at the place where the hint is written.
+1373|The {v1} broke!
+1374|Well, well! A warrior tough enough to make it all the way down here...
+1375|There's still a long way to go! I'll teach you a move to keep you safe!
+1376|Tamama learned {v1}!
+1377|Pretty cool move, huh? Use it as much as you like!
+1378|The way shall open to the one who holds down every keystone.
+1379|Emergency Escape Magic Circle
+1380|Gero...? What's that?
+1381|KYEEEAAAAAAHH!!
+1382|GRAAAAAAARRGH!!
+1383|The {x06}Unknown{x01} difficulty level has been added.
+1384|That seriously scared the life out of me...
+1385|That may well have been the lord of this tunnel.
+1386|And we took it on and won. That's how strong we've become.
+1387|I feel like we could never lose to anyone again!
+1388|Kuuu ku ku. I wonder about that...
+1389|Gero...? Did you say something, Kururu?
+1390|Nah, nothing. C'mon, Captain, let's get outta here.
+1391|..................
+1392|...WHERE THERE IS LIGHT, THERE IS DARKNESS. AS LONG AS YOU EXIST...
+1393|I SHALL RISE AGAIN, AND AGAIN, AND AGAIN...
+1394|I AM THE DEMON KING... THE ALL-KNOWING, ALL-POWERFUL DEMON KING...
+1395|Wh-What's the Demon King doing in a place like this...?
+1396|Hold on a sec. This thing's...
+1397|..................
+1398|Looks like it's a clone the Demon King made.
+1399|A clone, you say?!
+1400|What's something like that doing down here?!
+1401|Seems he powered it up in all sorts of ways...
+1402|Then it went outta control, so he sealed it in here.
+1403|A failed experiment, then.
+1404|We cannot allow such a creature to run loose.
+1405|YOU FOOLS...
+1406|I SHALL K-KIWW YOU...
+1407|It fumbled its line?! Gero... Is this thing really dangerous?
+1408|Well, there goes all the tension.
+1409|Kuuu ku ku. Don't get cocky, Captain. It can fight, I guarantee you that.
+1410|Here it comes! Stay sharp!!
+1411|SO YOU HAVE COME AGAIN... HEROES...
+1412|THIS TIME, IT IS I WHO SHALL STRIKE YOU DOWN...
+1413|I AM THE DEMON KING... ALL-KNOWING, ALL-POWER...FUL...
+1414|DE...MON... KI...NG......
+1415|Got the {v1}, proof of defeating the Gemumu Clones!
+1416|How do you like that?! That's the true power of the Keroro Platoon!
+1417|Let's keep this up and beat the real Demon King, too!
+1418|By my calculations, if you can beat this thing, the real one's a pushover.
+1419|We must not let down our guard.
+1420|Anyway, enough detours. Let's go and beat the real Demon King!
+1421|...Though if we're here, it means we've already beaten him once...
+1422|Did you say something, Sergeant Major Kururu?
+1423|Nah, nothing, Captain. Kuuu ku ku kuuu...
+1424|WHY... WH...Y......
+1425|No matter how many times you come back, we, the Keroro Platoon...
+1426|...will take you down every single time, sir!!
+1427|My word. To think that any adventurer could make it all the way here...
+1428|Since you have come so far, allow me to teach you a powerful spell of mine.
+1429|Kururu learned {v1}!
+1430|Well? How do you like my magic?
+1431|I am the one who guards the hidden treasure of this land for all eternity.
+1432|Do you wish to defeat me and claim the treasure?
+1433|If you have no such desire, then leave this place.
+1434|I shall grant you the treasure I have guarded...
+1435|Your strength is no match for mine. Leave this place at once.
+1436|Hand over the bell...
+1437|Hand over the Angel Bell
+1438|Hand over the Devil Bell
+1439|Then these ones shall be your opponents...

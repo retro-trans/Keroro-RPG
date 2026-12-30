@@ -1,0 +1,80 @@
+7600|Vinter
+7601|Bender
+7602|What is the name of the Saburo look-alike you met in {x03}Castle Town{x01}?
+7603|Yukinojo
+7604|Sannojo
+7605|Sanojo
+7606|What is the Demon King's name?
+7607|Geemu
+7608|Gemumu
+7609|Gegemu
+7610|What is the currency of this world?
+7611|Gald
+7612|Gold
+7613|Gil
+7614|The gatekeeper at the {x03}Checkpoint{x01} gives you a map. Whose map is it?
+7615|Keparou's
+7616|Geparou's
+7617|Gebaro's
+7618|Do you forfeit the match?
+7619|...I have nothing to say to you, Captain. Please leave me!
+7620|Have you come to take the item from me?
+7621|Nobody said anything like that. Come on, you should all work together!
+7622|...Very well.
+7623|However, only if you can defeat me... Let us have a fair and honest match!
+7624|Find every one of my doubles hidden in this town, and victory is yours, Captain.
+7625|There are three doubles in all! If you simply cannot find them...
+7626|...speak to me, and I shall accept your surrender.
+7627|Start the match with Dororo?
+7628|As I thought, Captain, you are no match for me.
+7629|With skills like that, there is no way I could work with you.
+7630|I won't lose, sir!
+7631|Understood! Nin!
+7632|Now, Captain! Let the match begin!
+7633|...I have lost, then. As promised, I shall accompany you.
+7634|However, that does not mean I have opened my heart to you.
+7635|W-Wait just a moment, sir!
+7636|Now we can finally get into the {x03}Ruins of the Gods{x01}!
+7637|...Then you'd better hurry. I spotted that trio a little while ago.
+7638|That trio? Do you mean THOSE three?!
+7639|Why didn't you say so sooner?!
+7640|Tch. Don't blame me. You guys never asked.
+7641|Oh, come on! This is no time to fight! Let's get a move on!
+7642|It is still too soon for you to challenge me.
+7643|Speak to me after you have found the other two.
+7644|We're twin brothers, and the best of friends. The blue guy told us what's going on.
+7645|Guess which one of us three is the blue guy.
+7646|All right, here we go! Music, START!!
+7647|Now then! Where do you think I am?!
+7648|Left!
+7649|Middle!
+7650|Right!
+7651|Just what I would expect of you, Captain! You saw right through it.
+7652|Four remain. Search carefully.
+7653|Three remain. Search carefully.
+7654|Two remain. Search carefully.
+7655|One remains. Search carefully.
+7656|I am no match for you, Captain.
+7657|Now, come and speak to the real me.
+7658|To get into the {x03}Ruins of the Gods{x01}, you need four {v1}s.
+7659|I had one, but I just gave it to that red fellow over there.
+7660|You could look for the three others who have them, but it's no use without all four.
+7661|If you want to get into the {x03}Ruins of the Gods{x01}, you need four {v1}s.
+7662|I just gave mine to a cute little tadpole...
+7663|The other three are held by three people somewhere in town.
+7664|So you want a {v1} to get into the {x03}Ruins of the Gods{x01}?
+7665|Yeah, some yellow guy was saying the same thing a while ago, while looking at a map.
+7666|Something about picking up a signal from the legendary gear.
+7667|I already gave my {v1} to that yellow guy.
+7668|There are four {v1}s, and you need them to get into the {x03}Ruins of the Gods{x01}.
+7669|Mine? I gave it to a blue mister.
+7670|If you really want them, you should look for the other three people.
+7671|Welcome. This is the {x03}Town of Learning{x01}.
+7672|Huh? Have I seen a red one, a yellow one or a navy blue one?
+7673|I saw the yellow one down at the end of that street.
+7674|Northeast of here, they say some really powerful monsters appear...
+7675|...so you'd better stay away from the {x03}Ruins of the Gods{x01}.
+7676|A little while ago, something red went rushing by...
+7677|...toward the research lab. I wonder what it was?
+7678|I have to study when I get home... It's way more fun to play outside...
+7679|I, too, once spent day and night on my research in that place.

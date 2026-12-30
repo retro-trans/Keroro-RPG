@@ -1,0 +1,80 @@
+3520|Well then, shall we be on our way, sir?
+3521|Looks like this is as far as we go by land. Next, we'll have to cross the sea.
+3522|There's a village on the coast to the southeast. Maybe we can borrow a ship there.
+3523|The sea? That sounds like fun! Let's hurry up and go, Mr. Sergeant!
+3524|What's the matter, Mr. Sergeant? It's dangerous to get too close!
+3525|Something about this well feels kind of suspicious, sir.
+3526|Really? It doesn't look weird at all to me...
+3527|Gero? I thought I saw something shining at the bottom just now...
+3528|*Slip!*
+3529|GYEEEAAAAAAAAGH!!
+3530|MR. SERGEAAANT!!
+3531|And so, the world was swallowed by darkness...
+3532|What became of the Sergeant after that, no one knows...
+3533|Game over...
+3534|Hold it riiight there, sir!
+3535|I'm still alive! Don't go ending the game without asking me, sir!
+3536|Oh? You are unharmed, Sergeant?
+3537|I was on pins and needles, wondering what would become of this adventure.
+3538|My, what a relief. Now I can rest easy, too.
+3539|Well then, Sergeant, do please keep up the good work.
+3540|That's Mr. Sergeant for you! When it comes to sheer luck, you're number one in space!
+3541|Looks like there's a hidden passage down there.
+3542|No helping it. We'll climb down, too.
+3543|Oyuki, if you're going to see the chief, please be very careful, okay?
+3544|And here, use this if the worst happens. Just in case... okay?
+3545|Thank you for everything. The village is back to normal, all because of you.
+3546|Until the chief's wounds heal, we're all going to help each other out!
+3547|We're also going to help rebuild {x03}Shirayuki Village{x01}.
+3548|So please don't worry!
+3549|Just leave the rebuilding to us!
+3550|{x03}Shirayuki Village{x01} has been safely rebuilt, too.
+3551|From now on, we hope to keep on helping each other.
+3552|Travelers? We don't get many of those.
+3553|This is {x03}Shinobi Village{x01}. Make yourselves at home.
+3554|Honestly... What's gotten into that chief of ours lately?!
+3555|Doing things that way, folks won't just get hurt, somebody'll end up dead!
+3556|What on earth is going on in that head? The old chief was much better.
+3557|Ahh, it's so good to have our old chief back. Now I can really throw myself into my missions!
+3558|It's thanks to all of you that we've got our old lives back.
+3559|Thank you.
+3560|Hey! You! Quit slacking off and do some work!
+3561|Eeek...! Gimme a break...
+3562|Honestly... I take my eyes off him for one second, and he's slacking off again...
+3563|..............................
+3564|Oh, for...! All right, already! Here, take this and go away!
+3565|And don't bother me while I'm training!
+3566|Hey, misters! Wanna have a 3 vs 3 KeroCard battle with me?
+3567|Oh, but no using items, okay?
+3568|What do you say?
+3569|Hmm, okay. Let's play some other time!
+3570|Misters, you don't... Uh, never mind. See ya.
+3571|Hmm, you're pretty good, misters. Play with me again sometime, okay?
+3572|I win! Wow, you're really weak, misters. I'm shocked!
+3573|Cluck, cluck... Bawk...!
+3574|We're going to borrow the Mountain God's power and help {x03}Shirayuki Village{x01}...
+3575|...get safely back on its feet!
+3576|I expect it'll be fine, but don't you go misusing that Sacred Treasure.
+3577|Cluck, cluck, cluck... Bawk!
+3578|Why do I have to do this kind of thing...?
+3579|Hm? By the looks of you, you're not too used to traveling.
+3580|Since you're here, I'll teach you about stats.
+3581|There are four stats: {x06}Attack{x01}, {x06}Defense{x01}, {x06}Speed{x01} and {x06}Luck{x01}.
+3582|The higher your Attack, the more damage you do to enemies.
+3583|The higher your Defense, the less damage you take from enemies.
+3584|With high Speed, enemies have a harder time guarding against you.
+3585|And with good Luck, all kinds of nice things happen.
+3586|Well, that's about all I know.
+3587|Good luck on the road!
+3588|Say, about allies who act on Auto: in the Strategy menu, you can set {x06}Basic Action{x01}...
+3589|...and {x06}Priority Action{x01} to make them act...
+3590|...just the way you want. Did you know that?
+3591|By the way, you can get more strategies...
+3592|...by trading for them at the Grade Shop.
+3593|If you're interested, why not trade for a few?
+3594|Say, you haven't been getting {x06}Stunned{x01} in battle, have you?
+3595|When you're Stunned, you can't act at all.
+3596|It wears off after a while, or when the battle ends...
+3597|...but not being able to act is kind of a pain, isn't it?
+3598|Mash the +Control Pad, though, and you'll recover faster.
+3599|Got {v1} x6? I'll give you 600 gold for the lot.

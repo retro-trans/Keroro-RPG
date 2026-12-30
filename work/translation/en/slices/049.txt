@@ -1,0 +1,80 @@
+3920|I bet he'll be a help to ya, Sergeant. Take him along as your guide.
+3921|{x03}Port Town{x01}, where this ship's headed, is my hometown, too.
+3922|If you need a guide, just leave it to me!
+3923|Gerooo. He's even kind, just like Master Fuyuki, sir.
+3924|I'm counting on you, Vinter!
+3925|That's the {v1} for ya. The waves have calmed right down.
+3926|Most days, a place like this is too dangerous to even get close to.
+3927|We should be right above where the legendary gear's reacting.
+3928|All right, Sergeant, off ya go! We'll be waitin' for ya right here.
+3929|When ya wanna head back to town, just say the word.
+3930|Then come along with us, Vinter!
+3931|Okay!
+3932|Yo, Sergeant. The pirates' turf is southeast of the {x03}Town of Joy{x01}. Settin' sail?
+3933|That oughta keep these waters peaceful for a while.
+3934|But that woman... She seems like bad news. Watch yourself, Sergeant.
+3935|By the way, Sergeant, are ya settin' sail?
+3936|Yo, you've come at a good time.
+3937|This is kinda sudden, Sergeant, but I'm gonna teach ya to cook! Like a man of the sea!
+3938|With this, there's no voyage ya need to be afraid of!
+3939|After all, it's a sailor's dish I improved myself. It brings good luck!
+3940|Here, Sergeant, take it!
+3941|While I'm at it, have this, too!
+3942|That's my own secret recipe. Take your time and savor every bite!
+3943|A curse, eh...? Sounds like trouble... Be real careful, Sergeant, ya hear?
+3944|By the way, are ya settin' sail?
+3945|Yo, Sergeant. If you're ever in a bind, ya let me know, all right?
+3946|I'll give ya all the help I can.
+3947|Aye! All right, boys! Set sail!!
+3948|I didn't know what was gonna become of us for a while there...
+3949|...so thanks for getting this ship back. We really are grateful.
+3950|Hey there. Adventure's great and all, but don't overdo it.
+3951|This here is the ship of our very own Captain Frog!
+3952|Thanks for getting the Captain's ship back!
+3953|Urp... N-Nothing... to... re...port... s-sir...!
+3954|...You there, are you a sailor who gets seasick, sir?
+3955|Ohh... It's embarrassing, but... you got me... Urp...!
+3956|That sounds rough, sir...
+3957|But if it's that bad, shouldn't you just get off the ship?
+3958|Th-That's the one thing I won't do!
+3959|I came here because... I look up to the Captain... Urp...
+3960|Someday... I want to be a cool captain... just like him...!
+3961|So... if that's what it takes... I'll endure it...!
+3962|So that's how it is! Then I'll be cheering you on, sir!
+3963|Thanks... But... it looks like... I'm at my limit... Urrrp...!!
+3964|GEROOOOOOOOH?!
+3965|*Pant*... *Pant*...
+3966|That was a horrible experience, sir...
+3967|I'm so sorry...
+3968|But from now on, I'll do my best to live up to your support!
+3969|Urp... Nothing to... re...port... sir...!
+3970|Ah! It's you...!!
+3971|Long time no see! Thanks to you, I don't get seasick anymore!
+3972|...Which means you're that sailor from back then, sir?
+3973|That's right!
+3974|Having you cheer me on gave me strength, and I beat it!
+3975|Is that so? I'm glad I could be of help, sir!
+3976|Thank you so much! See you around!
+3977|Nothing to report, sir!
+3978|Gahahahaha! Nothing to report! Rest easy!
+3979|...Hey, wait, you wouldn't be...!!
+3980|You're the ones who got this ship back for us, right?
+3981|You have my thanks! Man, I really didn't know what we were gonna do back then.
+3982|Ohh?! You're the ones the Captain rescued, ain't ya?
+3983|No, guess we're the ones who got rescued. Thanks for gettin' our ship back!
+3984|Yo, Sergeant and crew! So? Ain't the Captain somethin'?
+3985|He'll rescue total strangers and take 'em in, no questions asked...
+3986|...and if one of his crew's in a pinch, he'll go all out to save 'em...
+3987|Oooh! I'm a man, and even I could fall for him!!
+3988|So? Ain't the Captain a heck of a guy?
+3989|Whoa, there...! You don't have any? Sorry for just assuming you did.
+3990|Yo! You've got KeroCards too, right? Then let's trade!
+3991|How about I give you 1 of my Normal {v1}...
+3992|...for 3 of your {v1}?
+3993|Oh, nice! I didn't know what I'd do if you turned me down.
+3994|1 {v1} and 3 {v2}...
+3995|...were traded.
+3996|Thanks!
+3997|Oh. Too bad. If you change your mind, let's trade!
+3998|Huh? You don't have any? Oh... Yeah, I guess not.
+3999|What're the odds you'd just happen to have some on you, right?

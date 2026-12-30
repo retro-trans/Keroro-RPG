@@ -1,0 +1,80 @@
+2800|Well, take care on the road.
+2801|Eeeeeeeeeek!!
+2802|Ah! That's...!
+2803|Somebody, heeelp!! ...Or should I say, certain doom?
+2804|It IS Miss Mois! Hang on, I'm coming to save you, sir!
+2805|Thank you so much for saving me from danger, everyone!
+2806|Miss Mois, you're not hurt, are you?!
+2807|Oh? Have we met somewhere before, Uncle?
+2808|I'm a traveling merchant who works around here. My name is Moano.
+2809|Moano? You're not Miss Mois? But no matter how I look at you...
+2810|She's the spitting image of that woman!
+2811|They say that everyone has at least three lookalikes in this world.
+2812|Say, Uncle?
+2813|My house is just up ahead.
+2814|I'd like to thank you for saving me, so won't you please stop by?
+2815|Come on, let's go! ...Or should I say, all in the same boat?
+2816|This is my house. Don't be shy, come in, come in!
+2817|It isn't much, Uncle, but please take this.
+2818|Got {v1} and {v2}!
+2819|Got {v1} and {v2}!
+2820|Tamama got the Code Name {v1}!
+2821|Kururu got the Code Name {v1}!
+2822|Dororo got the Code Name {v1}!
+2823|If you have an outfit, you can learn its Cosplay Skills.
+2824|As your level goes up, you'll be able to use more and more Cosplay Skills.
+2825|And if a Code Name has a cosplay effect, you can stay in costume while you walk around, too.
+2826|As for the recipe, you use it to cook.
+2827|Once you have all the ingredients in the recipe, you can make the dish, but...
+2828|...you have to eat it right there and then.
+2829|And once you've cooked, you can't cook again until you've been in a battle...
+2830|...so please keep that in mind, Uncle.
+2831|Understood, Miss Moano!
+2832|Miss Moano is just like Miss Mois, right down to how kind she is!
+2833|She's just like that woman, right down to how she makes eyes at Mr. Sergeant!
+2834|Keroro, we don't have time to stand around chatting.
+2835|Indeed. Lady Moano, if I may ask you something out of the blue...
+2836|Have you ever heard of the three pieces of legendary gear?
+2837|The three pieces of legendary gear?
+2838|I hear there's a shrine in {x03}Shirayuki Village{x01} where a Sacred Treasure is kept.
+2839|Maybe that's the legendary gear you're looking for.
+2840|All riiight, we've got a lead! Let's head there at once, sir!
+2841|Please wait, Uncle. Actually, {x03}Shirayuki Village{x01}...
+2842|...can only be reached through the {x03}Secret Passage{x01}.
+2843|The only ones who know about it are the villagers and us traveling merchants.
+2844|So please let me show you the way.
+2845|Come on, no time like the present! Let's go, everyone!
+2846|...Or should I say, all aboard?
+2847|We've got a mountain to cross after this, so...
+2848|I'll borrow Miss Moano's futon and rest a little before we go, sir.
+2849|Nufuuu! That womaaan! First she steals Mr. Sergeant's eyes away from me...
+2850|And now he's gonna sleep in her futon...?!
+2851|I won't let that happen!
+2852|Mr. Sergeant!!
+2853|Gero? What is it, Private Tamama?
+2854|Don't sleep in this ratty old futon! It's probably crawling with ticks and fleas!
+2855|Rest on my lap instead! It's nice and clean!
+2856|I just aired out the futon, so it's warm and cozy.
+2857|...Or should I say, perfect laundry weather?
+2858|Ooh! In that case, I'm hitting the hay right now!
+2859|Good night, sir!
+2860|This womaaan! How dare you do that to MY Mr. Sergeant...!
+2861|Hey, Tamama, what are you doing? Hurry up and get some rest.
+2862|Okaaay...
+2863|Ah... Uncle, you mustn't open that.
+2864|...Or should I say, trade secret?
+2865|Uncle, you mustn't open that.
+2866|Gero? Not even a little peek?
+2867|No!
+2868|...Or should I say, keep out?
+2869|Uncle, you mustn't open that. ...Or should I say, final warning?
+2870|Gero...!? U-Understood, sir! I'm terribly sorry, Miss Moano!
+2871|Uncle, they say the Sacred Treasure is kept in this village's shrine.
+2872|That Sacred Treasure might be a piece of the legendary gear.
+2873|You've been a great help, Miss Moano!
+2874|I'm honored that I could be of use to you, Uncle.
+2875|Well then, I have my merchant work to do, so I'll be going now.
+2876|...Or should I say, booming business?
+2877|I know she's not Miss Mois, but I'm still a little sad to see her go...
+2878|That woman's finally gone! Now Mr. Sergeant is mine, all mine!
+2879|But they say everyone has three lookalikes in the world, you know, Tamama.

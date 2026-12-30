@@ -1,0 +1,80 @@
+7760|Got 15,000 gold!
+7761|Got 20,000 gold!
+7762|Now that's what I'm talking about! That was some gorgeous popping!
+7763|Aw, so close! Just a little more, and you'd have had first place.
+7764|Tough luck. Come try again, okay?
+7765|Not bad, not bad. Don't give up. Come and try again!
+7766|Got {v1} x6? I'll give you 3,200 gold for the lot.
+7767|Got {v1} x4? I'll buy the lot for 3,600 gold.
+7768|6 Fairy Treasures
+7769|4 Mage's Cloaks
+7770|Got 3,200 gold!
+7771|Got 3,600 gold!
+7772|The path of training is long and steep. Keep on striving.
+7773|There's a half-written sign.
+7774|Welcome. So, what'll you trade for today?
+7775|Welcome! Come on, come on, take a look!
+7776|Welcome. Everything here is our pride and joy.
+7777|Welcome. What are you looking for today?
+7778|Hey there. It's 150 gold a night.
+7779|You could've stayed and rested a bit longer... Well, take care.
+7780|Hm? Looks like you're short on cash. Ha ha, how careless of you!
+7781|If you get tired, come by anytime.
+7782|Yes? At this time of day, everyone's gone to the research lab...
+7783|...so there aren't many people here.
+7784|If you're curious, why not go and visit the lab?
+7785|Yes? Do you need something from me?
+7786|Welcome.
+7787|This is a facility where we research anything and everything in the world.
+7788|If you are interested, please take your time and look around.
+7789|Nothing's more of a pain than a question with no answer.
+7790|Oh? What an unusual body you have. Would you let me dissect you a little?
+7791|Oh, I see... What a pity.
+7792|Have you decided to let me dissect you?
+7793|Oh... You haven't. What a pity.
+7794|After that experiment, next I do this one... Argh... I'm getting all mixed up...
+7795|If you want to get past here, battle me one-on-one!
+7796|Yeah, that's the smart choice.
+7797|What? You want another KeroCard battle with me?
+7798|All right, if it's one-on-one, I'll battle you.
+7799|Heh, back again, huh?
+7800|I see. Well, let's have a KeroCard battle some other time.
+7801|If you ever want to get past here, give me a shout.
+7802|Oh, come on. You beat me once, and now you've got no KeroCards? That makes no sense...
+7803|What are you doing...? Sheesh...
+7804|Huh? You don't have any KeroCards? Man... What a waste of my time...
+7805|Go on, get out of here. You're in the way...
+7806|I... I lost...?! Ngh...! Guess I've got no choice... Go on through.
+7807|You've earned the right to pass.
+7808|The {x06}Elite Four{x01} are waiting in this KeroCard Tower. Beat all four of them, and...
+7809|Whoops. That's all you're getting out of me.
+7810|...The opponents from here on are tough. Go in prepared.
+7811|I... I lost...?! Ngh...! I'll be a good sport and admit defeat...
+7812|That was fun. Let's battle again.
+7813|I win. You've got a long way to go. Come back when you're better!
+7814|What is it? It's authorized personnel only past here.
+7815|Of course, it's a different story if you've got {x06}KeroCards{x01}.
+7816|Ugh... I-I have to finish this report by tomorrow...
+7817|Don't you underestimate me just because I'm a child, okay?
+7818|I'm more capable than most people around here.
+7819|Now, I'm busy, so if you'll excuse me.
+7820|Hey, you there with nothing to do. Yes, you. I mean you.
+7821|I'm short on materials, and it's a problem. Would you go and gather them for me?
+7822|7 {v1} and 8 {v2}.
+7823|3 {v1} and 5 {v2}.
+7824|You've got nothing to do anyway, right?
+7825|Then you can at least help with my research a little.
+7826|If you understand, hurry up and go.
+7827|Oh? Did you gather them already? ......No, you didn't. What are you doing?
+7828|3 {v1} and 5 {v2}. Hurry it up, will you?
+7829|Oh? Did you gather them already? Not bad at all.
+7830|{v1} x7 / {v2} x8
+7831|{v1} x3 / {v2} x5
+7832|Here's your reward. Hurry up and take it.
+7833|If you've got nothing to do again, come and help with my research.
+7834|Thanks for your help this time. Bye.
+7835|If you've got nothing to do again, I'll let you help with my research.
+7836|I've run short on materials again. Will you go and gather some?
+7837|4 {v1} and 3 {v2}...
+7838|...and 12 {v1}.
+7839|If you want my experiment to succeed, hurry up and go get them.

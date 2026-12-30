@@ -1,0 +1,80 @@
+7040|Hmm... Oh, well. We'll battle some other time, then.
+7041|What's this? You lot haven't got any KeroCards?
+7042|That's a rare thing in this day and age.
+7043|Hmm... To think that I would lose... I won't lose next time!
+7044|I win! You lot still have a long way to go.
+7045|These KeroCard battles my wife's been so wild about lately...
+7046|Are they really that much fun? Won't you let me give it a try?
+7047|How about 1 vs 1?
+7048|Ohh, it's you folks. Care for another KeroCard battle?
+7049|Then we'll battle next time you come.
+7050|Hm...? You folks didn't have any KeroCards?
+7051|I'd heard they were all the rage, but maybe that's not so...?
+7052|Hoho, I may have lost, but I think I see why my wife's so hooked.
+7053|Thank you for the match, youngsters.
+7054|I see, I see. This really is good fun!
+7055|No wonder my wife's so hooked. Thank you, youngsters.
+7056|I can't believe I'm all out of {v1}... What am I gonna do...?
+7057|If I don't get dinner started soon, the missus is gonna let me have it...
+7058|Hm...? Haven't seen your faces around here.
+7059|You folks travelers, by any chance?
+7060|Then you wouldn't happen to have {v1}? {v2}!
+7061|Without that, I can't make today's dinner.
+7062|And if that happens, the missus is gonna chew me out!
+7063|So please! If you've got {v1}, let me have it!
+7064|Oh, could it be you're ready to give me {v1}?
+7065|Well, it was pretty sudden... Sorry. Forget I asked...
+7066|Looks like you don't have {v1}.
+7067|Sorry, but come talk to me again when you've got it, okay?
+7068|Ohh! Thank you! That's a load off my mind!
+7069|Here, take this as my thanks.
+7070|I've got ingredients to spare, too, so go ahead and take them with you.
+7071|All riiight, better hurry up and get dinner started!
+7072|Thanks to you folks, looks like I'll get by without the missus chewing me out.
+7073|By the way, have you been making any Pork Soup? It's really tasty stuff.
+7074|If you haven't yet, give it a try sometime.
+7075|People heading for the {x03}Dragon Vein Grotto{x01}, before the coming-of-age rite...
+7076|...always stop here to rest. It's the custom. Why don't we do the same?
+7077|I'm all for it, sir! It's no good to overdo it! Let's take a break here!
+7078|What, can't sleep?
+7079|Yeah... Oh, no, I was just thinking of doing my next painting something like this.
+7080|It'll probably be the last work of Sannojo the carefree artist, after all.
+7081|And here I thought my old man would live forever. Life as a townsman was so easy...
+7082|Hmph. Quit playing the playboy. You really mixed with the common folk to see how they live...
+7083|...so you could put it to use once you became lord. Didn't you?
+7084|Ahaha. Now, I wonder about that. Well, let's just say that's how it was.
+7085|My people sensor's picked something up! And it's not one of us... Sannojo, hide.
+7086|That's... the way to the {x03}Dragon Vein Grotto{x01}, isn't it?
+7087|What's that one plotting...? Guess I'd better go wake up the Captain and the others.
+7088|Gero, that little shrimp went to the {x03}Dragon Vein Grotto{x01}?!
+7089|I don't know what they're plotting, but we can't afford to dawdle.
+7090|Let us depart at once!
+7091|I was just taking a little rest myself. Will you lot rest a while, too?
+7092|Well? Did you get a good rest? Then be careful on your way.
+7093|Young folks have such stamina. I envy you.
+7094|My grandpa gave me this, but...
+7095|I hate vegetables, so you can have it, mister.
+7096|And I'll give you this too, so eat it for me, okay?
+7097|Mister, are you eating your Stir-Fried Veg?
+7098|Me? I hate it, so I'm not eating any.
+7099|Got {v1} x6? I'll buy the lot for 1,000 gold.
+7100|6 Amida Stones
+7101|6 Demon Passports
+7102|Got 1,000 gold!
+7103|So this is your hometown, Vinter?
+7104|Gero? ...Something seems off around here, sir.
+7105|This is a port town that thrives on trade. It's got no business bein' this quiet...
+7106|It's so gloomy... The whole town's covered in an ominous aura...
+7107|Could it be that the old gentleman there is unwell...?
+7108|Grandpa...! Hang in there! What happened to you?!
+7109|It... It hurts... Is it some curse...? It hurts so much... my back... And my shoulders are so heavy...
+7110|Hold on. Isn't that just stiff shoulders and a bad back...?
+7111|Whaaat?! Stiff shoulders, you say?!
+7112|You tryin' to pick a fight, punk?! Slap a pain patch on it already!
+7113|No, I thought I was just tired at first, too... ...But don't scoff at stiff shoulders and a bad back.
+7114|Now all I do is lie in bed all day... I no longer have the will to work...
+7115|I'm so tired now... I'm just so very sleepy... *slump*...
+7116|This town is very obviously under a curse, wouldn't you say?
+7117|G... Grandpaaa!!
+7118|G-Geroo...!? It was just... stiff shoulders, right?
+7119|Mumble, mumble... SNOOORE! ZzzZzz... SNOOOOORE!

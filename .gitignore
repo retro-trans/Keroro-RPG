@@ -1,0 +1,18 @@
+# Japanese script and game data must never be committed (AGENTS.md)
+*.nds
+*.sav
+*.ml[0-9]
+work/source/
+
+work/translation/en/*.json
+!work/translation/en/*.en.json
+work/emulator/
+incoming/
+__pycache__/
+# built files and game screenshots stay local
+work/output/
+work/ui/*.png
+*.xdelta
+work/playtests/
+# internal notes and playtest-only helpers
+docs/working_notes.md

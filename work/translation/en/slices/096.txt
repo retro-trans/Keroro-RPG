@@ -1,0 +1,80 @@
+7680|I'm retired now, but I'd love to do research once more.
+7681|To get into the {x03}Ruins of the Gods{x01}, where they say a legendary grimoire once lay...
+7682|...you need four {v1}s.
+7683|I had one, but I just gave it to that red one over there.
+7684|You could look for the three others who have them, but it's no use without all four.
+7685|They say the legendary grimoire is in the {x03}Ruins of the Gods{x01}...
+7686|...but it's really dangerous there, so if you go, be ready for anything, okay?
+7687|Mine? I gave it to a blue mister.
+7688|Mommy's going to buy me a book today!
+7689|So you want a {v1} to get into the {x03}Ruins of the Gods{x01}?
+7690|I gave mine to a yellow guy. But there should be three more out there.
+7691|This thing I got from the yellow guy... It's going to be well worth researching.
+7692|If you want to get into the {x03}Ruins of the Gods{x01}, you need four {v1}s.
+7693|I just gave mine to a cute frog...
+7694|The other three are held by three people somewhere in town.
+7695|Oh, hello there, cute little frog.
+7696|A little while ago, I saw a frog with a tail...
+7697|...running off that way. Is there a festival or something today?
+7698|Hey, mister, is there a festival or something? That's a costume, right?
+7699|I have to work hard so I can get a job at the research lab soon!
+7700|And for that, first I've got to study, study, study♪
+7701|Ah, this town really is wonderful. It's a treasure house of knowledge.
+7702|Mumble, mumble... This formula goes like so... so this becomes that... Mumble, mumble...
+7703|Oh? What is it? If you want the research lab, it's at the end of this street.
+7704|What's this? You're not from around here. How'd you get all the way out here?
+7705|Aaah!!
+7706|And I was just about to come up with a good idea!
+7707|Why'd you have to talk to me? Honestly!
+7708|Quiet. I'm concentrating.
+7709|Aah, I'm bored... Maybe I'll go borrow a book from the research lab...
+7710|My, how did you folks get all the way out here?
+7711|Goodness... The Sacred Bird, you say...?
+7712|You're a lot more impressive than you look.
+7713|Oh, sorry for keeping you. Bye now.
+7714|This town is full of researchers, so it may look a little stuffy...
+7715|...but it's not like that at all, so feel free to look around.
+7716|I'm sorry! I'm not slacking off or anything!
+7717|...Oh, wait... You're not who I thought you were... I panicked for nothing.
+7718|I'm not slacking off.
+7719|I'm just taking a walk to help me come up with a good idea.
+7720|Sorry, I'm still setting up.
+7721|Hey, fellas! Care to try some balloon popping?
+7722|...Oh, is this your first time balloon popping?
+7723|First, before you start popping, you choose which rank to enter.
+7724|The layout and number of balloons depend on the rank you choose...
+7725|...so watch out for that.
+7726|By the way, only one of you can enter, as your representative. Let's see...
+7727|Oh, you there, the green fella! Now that I look closer, you've got a good eye.
+7728|All right, you're the representative! Do your best, now!
+7729|Now, as for the balloon popping itself...
+7730|You pop the balloons placed around the field...
+7731|...and it's a game to see how fast you can pop every last one.
+7732|Looks easy, right? But let me tell you, it's really not.
+7733|Like I said, it's a game where you race for the best time.
+7734|If your time takes first place...
+7735|...not only do you get to take on the next rank up...
+7736|...you'll also get prize money based on the rank you entered.
+7737|But it's harder than you'd think. Well, good luck!
+7738|If you want to give up partway through, move toward the edge of the top screen...
+7739|...and keep on moving, right off the top screen.
+7740|An escape gauge will appear over your character's head...
+7741|...and once it's full, you can give up.
+7742|Whoa, I almost forgot to tell you.
+7743|I'll post the rankings on the sign next to me...
+7744|...so if you want to know where you rank, go take a look.
+7745|Oh, sorry about that. So, what'll it be today?
+7746|Then which rank will you try?
+7747|What'll it be?
+7748|So you're going for Rank 1?
+7749|So you're going for Rank 2?
+7750|So you're going for Rank 3?
+7751|So you're going for Rank 4?
+7752|So you're going for Rank 5?
+7753|Which rank will you try?
+7754|All right, let's START!
+7755|Okay, give me a shout when you feel like playing.
+7756|Didn't go so well? Don't give up. Come and try again!
+7757|I knew I'd picked the right man! Here's your prize money. Take it!
+7758|Got 8,000 gold!
+7759|Got 10,000 gold!

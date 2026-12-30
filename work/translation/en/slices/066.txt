@@ -1,0 +1,80 @@
+5280|Is this your first time at the arena, by any chance? Would you like to hear how it works?
+5281|Welcome to the arena. What can I do for you today?
+5282|First, you choose one person to enter the arena.
+5283|Then you choose the class you wish to challenge.
+5284|You must win five battles in a row. One loss and you're out.
+5285|During these battles, you cannot run away, use items, or call on Support characters.
+5286|Please take great care.
+5287|The effects of any cooking are also canceled, so please keep that in mind.
+5288|Even if you should lose, it won't be Game Over...
+5289|...so please fight without worry.
+5290|You also won't gain any experience or items for winning a battle.
+5291|But if you win your way to the very end, you will have conquered that class...
+5292|...and you'll be given a prize to match it.
+5293|You will also be able to challenge the next rank up.
+5294|Now then, please aim for the top, and do your best!
+5295|Oh, pardon me. You've done this before. What can I do for you today?
+5296|Enter
+5297|Hear the rules
+5298|Never mind
+5299|Thank you for entering. Who will be taking part?
+5300|Keroro
+5301|Tamama
+5302|Giroro
+5303|Kururu
+5304|Dororo
+5305|Go back
+5306|What can I do for you today?
+5307|Keroro will be taking part, then. Which class would you like to enter?
+5308|Which class would you like to enter?
+5309|Normal
+5310|Extra
+5311|Normal it is. Which rank would you like to enter?
+5312|Keroro will be taking part, then. Which rank would you like to enter?
+5313|Tamama will be taking part, then. Which class would you like to enter?
+5314|Tamama will be taking part, then. Which rank would you like to enter?
+5315|Giroro will be taking part, then. Which class would you like to enter?
+5316|Giroro will be taking part, then. Which rank would you like to enter?
+5317|Kururu will be taking part, then. Which class would you like to enter?
+5318|Kururu will be taking part, then. Which rank would you like to enter?
+5319|Dororo will be taking part, then. Which class would you like to enter?
+5320|Dororo will be taking part, then. Which rank would you like to enter?
+5321|Rank 1
+5322|Rank 2
+5323|Rank 3
+5324|Rank 4
+5325|Rank 5
+5326|Who will be taking part?
+5327|Keroro will be entering Rank 1. Is that correct?
+5328|Keroro will be entering Rank 2. Is that correct?
+5329|Keroro will be entering Rank 3. Is that correct?
+5330|Keroro will be entering Rank 4. Is that correct?
+5331|Keroro will be entering Rank 5. Is that correct?
+5332|Keroro will be entering the Extra Rank. Is that correct?
+5333|Tamama will be entering Rank 1. Is that correct?
+5334|Tamama will be entering Rank 2. Is that correct?
+5335|Tamama will be entering Rank 3. Is that correct?
+5336|Tamama will be entering Rank 4. Is that correct?
+5337|Tamama will be entering Rank 5. Is that correct?
+5338|Tamama will be entering the Extra Rank. Is that correct?
+5339|Giroro will be entering Rank 1. Is that correct?
+5340|Giroro will be entering Rank 2. Is that correct?
+5341|Giroro will be entering Rank 3. Is that correct?
+5342|Giroro will be entering Rank 4. Is that correct?
+5343|Giroro will be entering Rank 5. Is that correct?
+5344|Giroro will be entering the Extra Rank. Is that correct?
+5345|Kururu will be entering Rank 1. Is that correct?
+5346|Kururu will be entering Rank 2. Is that correct?
+5347|Kururu will be entering Rank 3. Is that correct?
+5348|Kururu will be entering Rank 4. Is that correct?
+5349|Kururu will be entering Rank 5. Is that correct?
+5350|Kururu will be entering the Extra Rank. Is that correct?
+5351|Dororo will be entering Rank 1. Is that correct?
+5352|Dororo will be entering Rank 2. Is that correct?
+5353|Dororo will be entering Rank 3. Is that correct?
+5354|Dororo will be entering Rank 4. Is that correct?
+5355|Dororo will be entering Rank 5. Is that correct?
+5356|Dororo will be entering the Extra Rank. Is that correct?
+5357|Which rank would you like to enter?
+5358|We look forward to your next challenge.
+5359|Oh? Your right to compete has been revoked. I'm afraid you can't enter like this.

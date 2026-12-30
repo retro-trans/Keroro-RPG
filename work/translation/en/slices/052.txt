@@ -1,0 +1,80 @@
+4160|Yo! I'm having a blast adventuring again today. How about you guys?
+4161|"What are you doing in a place like this?" That's what your face is saying.
+4162|I'm standing guard.
+4163|What's back there, you ask? That's a secret.
+4164|Wh-What? I'm not slacking off, okay? I-I'm just taking a break!
+4165|Is that guy really doing the cleaning? Something smells fishy...
+4166|Slacking off, taking a break, whatever. If we don't hurry up and get this place clean...
+4167|...the captain's gonna chew us out. Don't those two get that...?
+4168|Now that you're aboard this ship, don't forget to pay your respects to the Captain, okay?
+4169|Owww... How many times does this make that I've fallen out of my hammock...?
+4170|...............1 vs 1... ..................KeroCard battle...wanna?
+4171|............I see.
+4172|........................No KeroCards...? ...............Never mind............
+4173|............You win.
+4174|I win......
+4175|Yo, you know about {x06}Luck{x01}? When your Luck's good, good things happen.
+4176|Like, you get a better chance of dealing big damage.
+4177|It helps you get the upper hand in battle.
+4178|And when you buy KeroCards, you're more likely to get rare ones, too.
+4179|And it's good for all sorts of other stuff!!
+4180|By the way, Luck goes from Awful, the very worst, to Superb, the very best.
+4181|There are eight kinds in all.
+4182|From best to worst: Superb, Great, Good, OK, So-so, Poor, Bad and Awful.
+4183|Oh, right, right. As for when your Luck changes...
+4184|It's after a battle, when you stay at an inn, or when you make an offering at the {x03}Shirayuki Village{x01} shrine.
+4185|You'd do well to remember that.
+4186|Board the ship?
+4187|Board
+4188|Don't board
+4189|Hey, Sergeant. While you're restin' up, why don't ya take a look around town?
+4190|This town was made to show us seafarin' folk a good time. You'll have a blast.
+4191|Captain, you saved our lives! We will repay this debt without fail, sir!
+4192|Aw, don't mention it. Out on the sea, we all look out for each other.
+4193|Well, we're off to the tavern for a drink. Must be fate that we met, so...
+4194|If ya feel like it, Sergeant, you and your crew come too. Let's have some fun! See ya!
+4195|Captain Frog, huh? We've met a man after my own heart.
+4196|Ah, a man of the sea. How splendid.
+4197|Now then, Captain, let us have a look around the town.
+4198|Miss Moana! Please wait, sir!
+4199|We need the Captain's ship, no matter what!
+4200|So please, we beg you, anything but seizing the ship, sir!
+4201|In that case, will you take on the Captain's debt for him?
+4202|Er, well, we have all sorts of expenses ourselves, so that's a bit...
+4203|Just out of curiosity, how big is the Captain's debt?
+4204|One million gold.
+4205|Hold on! Like I keep saying, that's more digits of gold than we can even carry!
+4206|Oh? I do believe we've seen this scene somewhere before.
+4207|A-At this rate, forget invading Earth, we can't even get back to our own world...
+4208|Am I going to be trapped in this world for the rest of my life, sir?!
+4209|I won't stand for it, sir! All I did was play a little video game!!
+4210|Uncle............ All right, then.
+4211|If you'll come to the {x03}City of Water{x01} and help me with my work...
+4212|...I suppose I could call off seizing the Captain's ship.
+4213|...Or should I say, let's make a deal?
+4214|Gero! Really, sir?! You're a lifesaver, Miss Moana!
+4215|B-But don't get the wrong idea, okay?!
+4216|I just happened to be short-handed, so I thought I'd have you help out. That's all.
+4217|I-It's not like I'm giving up the ship for your sake, Uncle, okay?!
+4218|If it means we can use the ship, we'll help with anything, sir!
+4219|Then come to the harbor once you're ready, Uncle.
+4220|Uncle, I've got some clothes ready for you, fit for a sailor. Here you go!
+4221|Come on, time is money! Let's head for the {x03}City of Water{x01}.
+4222|...Or should I say, anchors aweigh?
+4223|She was wearing the same bracelet as that woman called Alea.
+4224|Alea is after the legendary gear. Perhaps that pirate woman is after it as well...
+4225|Well, for now, let's just go and give the Captain his ship back, sir!
+4226|Used {v1} to open the lock.
+4227|It's locked. Looks like nobody's home.
+4228|We're keeping the Captain waiting. Off to the tavern, sir!
+4229|Mr. Captain is waiting for us at the tavern! Let's go!
+4230|We've left Captain Frog waiting at the tavern. Let's get going.
+4231|Come to think of it, wasn't Captain Frog waiting at the tavern...?
+4232|We cannot simply brush aside Captain Frog's invitation.
+4233|Yo, you getting on Moana's ship?
+4234|Board the ship
+4235|Don't board
+4236|Welcome to the {x03}Town of Joy{x01}. Hee hee... Aren't you a dreamboat...?
+4237|Welcome to the {x03}Town of Joy{x01}. Hee hee... Enjoy yourself, okay...?
+4238|I sure owe Moana my thanks...
+4239|Hm? What? You don't know about Moana?

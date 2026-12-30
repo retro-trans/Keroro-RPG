@@ -1,0 +1,80 @@
+4800|Leaving me, of all people, standing around... Where'd they run off to?
+4801|Hmph. To think pirates would attack.
+4802|That lowborn rabble should hurry up and die out.
+4803|Hey there, you all. Do you know about {x06}Traits{x01}?
+4804|There are all kinds of Traits, depending on which character walks the field.
+4805|A Trait has a plus and a minus, and it depends on the character...
+4806|...which ones you get.
+4807|Take you, for example. When your Luck changes...
+4808|...it's more likely to end up better than So-so, but...
+4809|...the party takes more damage while moving around the map.
+4810|Take you, for example. The chance of foes dropping ingredients...
+4811|...goes up a little, but you get a little less gold after battle.
+4812|Take you, for example. The EXP you get after battle...
+4813|...goes up a little, but...
+4814|...the Defense of the whole party goes down a little in battle.
+4815|Take you, for example. You can see items hidden around town...
+4816|...but you move around the map a little slower.
+4817|Take you, for example. You move around the map a little faster.
+4818|But you're more likely to get caught in a pincer attack in battle.
+4819|Hm? Do you need something from me? If not, don't bother me.
+4820|Oh? Are you friends of Papa's? How do you do?
+4821|Meow? Meooow.
+4822|Character error
+4823|Do some charm training?
+4824|Keroro's charm went up!
+4825|...or so it seemed!
+4826|...Hey, it didn't go up at all! What IS this?!
+4827|I've had enough charm training, sir.
+4828|Tamama's charm went up!
+4829|Tama? My charm didn't go up at all, did it?
+4830|But I'm already plenty charming just as I am!
+4831|I don't need this kind of training!
+4832|Giroro's charm went up!
+4833|Can't tell if it went up or not...
+4834|What's with this mirror...?
+4835|If I had time for this kind of training, I'd be better off doing some other training.
+4836|Oh, my. Did you think I'd actually do it?
+4837|That's enough charm training, right? Kuuu ku ku ku.
+4838|Dororo's charm went up!
+4839|What on earth is the meaning of this?
+4840|Pressing on comes before training. Let us make haste.
+4841|Hey, pops! Let's do a 2 vs 2 knockout KeroCard battle!
+4842|But no giving up and no items!
+4843|Oh. Then let's have a KeroCard battle some other time!
+4844|Hey, pops! When you've bought some KeroCards, let's battle!
+4845|Aw, man... I lost... You're tough, pops!
+4846|I win! Play with me again, pops!
+4847|What should I make for dinner tonight?
+4848|Maybe Chicken & Fries. My boy loves that.
+4849|Oh, you don't know what Chicken & Fries is?
+4850|Well then, here, you can have this.
+4851|And if you're going to make it, you'll need this too, right?
+4852|There, that should do it. Now, go home and give it a try.
+4853|How did the Chicken & Fries taste?
+4854|Is that...?
+4855|Hmm hmm ♪ Hmm hmm ♪ Hmm hmm ♪ Hm-hmmm, hm-hmmm ♪
+4856|It's a mermaid! She's so cute! And she looks just like Momocchi!
+4857|Wait a moment, Sir Tamama. A mermaid who sings... Could she be...?
+4858|That's the Siren?! Gyaaaah!
+4859|Heeey! Miss Mermaid!
+4860|Eeeek! How did someone who isn't a mermaid get in here?! Nooo!
+4861|Gyaaaah!
+4862|Nooooo!
+4863|Gah! Shut up! Calm down, the both of you!
+4864|Eeeek!! Somebody, help!
+4865|Gah! What is it now?!
+4866|Please help us! The Mermaid Temple...!
+4867|Monsters are attacking our town!
+4868|Nooooo!
+4869|I told you to calm down!
+4870|But... But... That... That... Nooo!
+4871|Monsters, again...
+4872|It seems that one of the pirates can control monsters.
+4873|Now even monsters are attacking us! We mermaids are finished!
+4874|We'll protect the mermaids from the monsters!
+4875|Miss Mermaid, are you hurt?
+4876|Th-Thank you... You saved me from terrible danger.
+4877|My name is Momoel. Um, this isn't much of a place to talk, so...
+4878|Won't you come to my room, so that I can thank you properly?
+4879|You're friends with a mermaid? That's amazing, Sergeant! I can't wait to meet her...

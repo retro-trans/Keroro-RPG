@@ -1,0 +1,80 @@
+560|Rain, this is an order. Be quiet and let me treat you.
+561|......... As you command.
+562|Then take this with you. It should be of some use.
+563|Received the {v1} from Rain!
+564|Received the {v1} from Summer!
+565|Rain and Summer have been added to your Supports!
+566|Leave Rain's wounds to me. In return, I'm leaving the mage to you!
+567|Leave Rain to me. You take care of the mage, okay?
+568|...Don't mind me.
+569|Never mind that. Go after the mage.
+570|Script for after the battle with Mimicry.
+571|I was worried about my little sister, so I came to check on you! And that's how you talk to me?!
+572|That's right, Mimicry, dear! Apologize to Ilinx this instant!
+573|Hmph! It's just that I'm not a big dummy like my sisters.
+574|You can't go on treating me like a little kid forever, y'know.
+575|I thought you knew which of us three has the strongest magic, hmmm?
+576|What did you say? Want me to shut that smart mouth of yours for you?!
+577|Hee hee! Weeell, I wonder if you can manage tha... Whoa?!
+578|Ohhh ho ho ho!! You dummy, where do you think you're aiming...?
+579|Oh, dear meeeee...
+580|If I hit you with my magic, you might actually die, you know?
+581|So I'll let you off with a pitfall! Buh-bye! Now then...
+582|The pests are gone, so it's your turn to play with me!
+583|What they just said, and that bracelet...
+584|So the mage after the legendary sword was in league with those two after all.
+585|Don't lump me in with thooose dummies I've got for sisters, okay?
+586|Hee hee! Well, your bodies will find out if we're the same or not reeeal soon!
+587|If you mean those two, we've beaten them before, sir!
+588|She's the little sister, but she's super full of herself!
+589|No, she really does seem way more powerful than the other two.
+590|Captain, might be best not to let our guard down here.
+591|Hee hee! I'll show you aaall of what I can do!
+592|No way! How come? How come I lost?!
+593|The reason is that you are alone.
+594|However strong they may be, no one can fight all by themselves.
+595|That's right! Our bond will last forever and ever!
+596|GOT THAT, YOU LITTLE TWERP?!
+597|You're a million years too early to beat the Keroro Platoon, sir! You little shrimp!
+598|Grr...!! Don't you talk about my heiiight!!
+599|Wait!
+600|What do you lot plan to do once you've gathered the three pieces of legendary gear?!
+601|Lose AND spill the beans? I'm not that much of a dummy!
+602|As if I'd ever tell you! Nyaaah!! Buh-bye!
+603|They don't get along, but she's just as quick to run away as the other two, sir.
+604|Phew, finally caught up with you... Wait, huh?
+605|Did you guys already beat the mage, by any chance?
+606|A shrimpy little mage like that is a piece of cake for the Keroro Platoon, sir!
+607|Hmmm. Well, let's head back down for now, then.
+608|Ku ku ku... I almost forgot...
+609|You looked like you wanted to go home, so I zapped you back. Ku ku kuuu.
+610|Uncle, please leave this place to me!
+611|I'll give you all perfect support!
+612|...Or should I say, backup from base?
+613|Ooh, understood, sir! We're counting on you, Miss Mois!
+614|Uncle, please leave this place to me! ...Or should I say, backup from base?
+615|We've got no business here right now. Ku ku kuuu.
+616|Hey, hey, walking into somebody's room uninvited? That's bad manners.
+617|To event battle 2.
+618|To event battle 3.
+619|After the event battles end.
+620|Oh, that reminds me, Uncle! While you were all away on your journey...
+621|...I found this. Will it be of any use on your travels?
+622|Ooh!! Isn't this Gundam Unit 5?!
+623|You really know your stuff too, Miss Mois!
+624|I'm overcome with gratitude, sir!!
+625|I'm so happy I could be useful to you, Uncle!
+626|...Or should I say, honored beyond words?
+627|Uncle, I'll stay here and go on analyzing this world.
+628|Uncle, please leave the base to me! ...Or should I say, backup from base?
+629|Welcome back, Uncle! How is your journey going?
+630|Or should I say, smooth sailing?
+631|Ah... Welcome back, Uncle! I'm glad you're safe!
+632|I've been working hard to get our forward base up and running in this world too, but...
+633|...I let the enemy get inside. But I did manage to protect the base!
+634|Gero... While we were off on our journey...
+635|...you were going through all that for us, Miss Mois?
+636|I'm always, always so grateful to you, sir!
+637|But the enemy attack is still going on. We can't relax just yet.
+638|...Or should I say, never let your guard down?
+639|Well, I'll be holed up in my lab for a while. Do whatever you like till then, Captain.

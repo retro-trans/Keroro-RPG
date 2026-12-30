@@ -1,0 +1,80 @@
+1200|It is as though I can hear my gear speaking to me!
+1201|Ku ku kuuu... Looks like this'll come in real handy.
+1202|This time won't go like the last one!
+1203|Very well... You shall learn just how strong the bond between us sisters is!
+1204|It can't be... Even with all three of us together, we could not win...
+1205|Why? Why are you trying to break the Demon King's seal?
+1206|You think it's fine if our world just gets destroyed?!
+1207|All we want is to save our own world, sir.
+1208|We have no wish to see this world destroyed.
+1209|You care about your own world, right? Well, so do we!
+1210|Then why...?
+1211|Are you saying there is a way to save the world without sealing the Demon King?!
+1212|I'm sure there is.
+1213|All sorts of people in this world have lent us a hand.
+1214|That's how we've managed to make it this far on our journey.
+1215|And just now, we learned how important it is for the five of us to work together.
+1216|So imagine what could happen if everyone teamed up, friend and foe alike...
+1217|I'm sure we could save the world, sir!
+1218|Friend and foe alike...
+1219|All of us, for the sake of the world...
+1220|Working together?
+1221|Yes! If we all work together, we'll manage somehow!
+1222|So that is the strength the legendary gear saw in you... I understand.
+1223|I shall stake everything on those words of yours!
+1224|Received the {v1} from Alea!
+1225|Received the {v1} from Ilinx!
+1226|Received the {v1} from Mimicry!
+1227|Alea, Ilinx and Mimicry were added as Supports!
+1228|We shall go on ahead to the Demon King's castle.
+1229|Betray us, and you'll be sorry!
+1230|You promised, okay?
+1231|Well, we've got the legendary gear, so let's get out of here for now.
+1232|When the gazes of the three meet, the hidden path shall open.
+1233|...I lit it, but nothing's happening, sir.
+1234|I bet there are more just like it somewhere.
+1235|Let's look around!
+1236|There's an unlit candlestick.
+1237|Kero? What's a candlestick doing in a place like this?
+1238|Maybe we're supposed to light it?
+1239|Then a secret door will open, or something!
+1240|I see! The oldest trick in the RPG book!
+1241|Then let's use the {v1} and light it right away, sir!
+1242|Huh? It won't light!
+1243|Maybe it needs a bigger flame than that?
+1244|Then let's go and find one, sir!
+1245|I'm sure the item we need is somewhere in these ruins.
+1246|Kero? How can you tell?
+1247|Call it a princess's intuition!
+1248|G-Gero...
+1249|Beyond the warp in space, you can see what looks like a desert.
+1250|Jump into the warp in space?
+1251|Beyond the warp in space, you can see what looks like a snowy mountain.
+1252|Beyond the warp in space, you can see what looks like a volcano.
+1253|It's sealed by a mysterious power. You can't get near it.
+1254|Hey, looks like Gemumu's about to make his entrance. You guys ready?
+1255|Of course! For Master Fuyuki, Miss Natsumi... To protect our own world!
+1256|For Momocchi, Princess Summer, the Captain, Sannojo, and everybody in this world!
+1257|And to repay those three, who entrusted the legendary gear to us.
+1258|Whatever it takes, we have to beat Gemumu... No, the Demon King.
+1259|All right, everyone! Let's go, sir!
+1260|Boss battle.
+1261|Haaa ha ha ha! So you've come crawling back for more, heroes!
+1262|Then I shall perform the ritual to fuse the worlds, right before your eyes!
+1263|Behold the birth of a new world! Burn it into your memories!
+1264|Not on our watch!
+1265|Our world, and this one too...
+1266|We shall protect them both!
+1267|Nobody lays a hand on Earth but us, the Keroro Platoon!
+1268|Very well! Then stop me with your own hands... Stop me, the Great Demon King Gemumu!
+1269|Did we get him?!
+1270|Kh... Fwa ha ha! Haaa ha ha ha! Thank you, heroes! Thank you!
+1271|Gero... Thank you...? For what?
+1272|Truly, you are heroes worthy of reaching my castle! I thank you with all my heart!
+1273|At this moment, I am deeply, deeply moved! How glad I am that I never destroyed this world!
+1274|For now I can trade blows with heroes as the Demon King, just as I first wished!
+1275|Haaa ha ha ha! Now I shall show you!
+1276|Behold my form, with every seal broken and my true power set free!
+1277|G-Gero... What is that...?
+1278|Come! Learn the true extent of my power with your own bodies!
+1279|G-Gefuh... S-So this is as far as my power goes...

@@ -1,0 +1,80 @@
+2160|Now, if you're to get back to the world above, you must keep moving forward.
+2161|To get back to the world above, you must keep moving forward for now.
+2162|Moana's gone to the high ground at the far end of the {x03}City of Water{x01}. Let's go after her.
+2163|Let's catch those pirates by surprise! Go through the {x03}Aqueduct{x01}...
+2164|...and make for the harbor exit.
+2165|You can get to the {x03}Aqueduct{x01} from the well on the high ground.
+2166|I never thought monsters would attack... That gave me a fright.
+2167|But if they're attacking you, the exit must be close.
+2168|Let's push on through in one go!
+2169|Now that you've made it this far, I'm sure the exit is close.
+2170|Come, Sergeant. Let's go at it with gusto!
+2171|My, how bright the sun is! There's nothing like being above ground, is there?
+2172|Now, it's all very well that you're back on the surface, but it's just when you relax...
+2173|...that something always seems to go and happen.
+2174|I think you'd better keep an eye on your surroundings, Sergeant.
+2175|And here we are at the {x03}Seaside Cave{x01}!
+2176|Now then, let's have a look around for anything suspicious.
+2177|Where on earth are those pirates in the {x03}Seaside Cave{x01} coming from?
+2178|To find that out, Sergeant, let's go to the {x03}Seaside Cave{x01}.
+2179|Who'd have thought there was a hidden passage in the {x03}Seaside Cave{x01}...?
+2180|Then let's go through that hidden passage and track down the pirates' hideout.
+2181|The pirates' boss must be somewhere in the {x03}Pirate Hideout{x01}...
+2182|Oh, wait...! Let me just mention this, to be on the safe side.
+2183|The {x03}Pirate Hideout{x01} is on the other side of the {x03}Seaside Cave{x01}. Don't you forget it!
+2184|It seems Captain Frog's ship is moored just outside the {x03}Town of Joy{x01}.
+2185|As soon as you're ready, let's head for the ship.
+2186|They say everyone has three lookalikes in the world, but who'd have thought...
+2187|...that you'd run into Moanne here, the spitting image of Mois?
+2188|Even I was taken aback!
+2189|Now then, Sergeant. If you go northwest from Moanne's tent...
+2190|...you'll come to {x03}Vacance City{x01}.
+2191|And if you go even farther north from there, it seems you'll find {x03}Royal City{x01}.
+2192|How you get there is up to you, Sergeant.
+2193|If you go northwest from Moanne's tent...
+2194|...you'll come to {x03}Vacance City{x01}. And if you go even farther north from there...
+2195|...it seems you'll find {x03}Royal City{x01}.
+2196|{x03}Vacance City{x01}! Well now, what a lovely place you've come to!
+2197|I'd like to see the sights myself, but I'm on the job, you see.
+2198|So please, Sergeant, have enough fun for the both of us.
+2199|Oh! Goodness, I almost forgot.
+2200|Once you've seen the sights, please go to {x03}Royal City{x01}, north of here.
+2201|Well then, farewell!
+2202|Hmm? I feel as if I've seen that boy somewhere before... Is it just my imagination?
+2203|Well, never mind that. Let's go after him.
+2204|He should be at the knights' guard post in {x03}Royal City{x01}.
+2205|Let's go after that boy from earlier.
+2206|Lending a hand to rescue the princess! I'd expect no less of you, Sergeant.
+2207|First, let's head for {x03}Thunder Mountain{x01}, northeast of {x03}Royal City{x01}.
+2208|Let's head for {x03}Thunder Mountain{x01}, northeast of {x03}Royal City{x01}.
+2209|This mountain looks rather dicey... Do stay on your toes, won't you, Sergeant?
+2210|First, let's put everything we've got into getting over {x03}Thunder Mountain{x01}.
+2211|Why is it that other people's romances are always so bittersweet?
+2212|My heart started pounding just from watching.
+2213|But never mind that. Once you're over {x03}Thunder Mountain{x01}...
+2214|...I hear there's a place called {x03}Roughneck Town{x01}.
+2215|So let's do our best to get that far!
+2216|First, let's do our best to get to {x03}Roughneck Town{x01}!
+2217|My, my! Princess Summer really is the spitting image of Natsumi, isn't she?
+2218|And she has the legendary sword, too! What a frightening coincidence.
+2219|Now, to join the volunteer army, you'll have to go to {x03}Sun Mountain{x01}...
+2220|...and bring back a {x06}Sacred Bird's egg{x01} from the bird that lives there.
+2221|I hear {x03}Sun Mountain{x01} is southeast of {x03}Roughneck Town{x01}.
+2222|Do your best not to flunk this test, all right?
+2223|First you rid us of pirates, and now a mage! You're really something, Sergeant!
+2224|I hear the mage is in the {x03}Mage's Tower{x01}, past the {x03}desert{x01} to the south...
+2225|...of {x03}Roughneck Town{x01}. So first, let's get across that {x03}desert{x01}.
+2226|I never expected the Sacred Bird to come and help. What a surprise!
+2227|As soon as you're ready, let's head north of the {x03}Desert Oasis{x01}...
+2228|...and see the Sacred Bird.
+2229|Come, Sergeant! The {x03}Mage's Tower{x01} is just ahead!
+2230|And here we are at the {x03}Mage's Tower{x01}!
+2231|What manner of contraptions could be lying in wait for our heroes?
+2232|Not even I know the answer to that.
+2233|But for now, let's press on and get rid of that mage.
+2234|For now, let's press on and get rid of that mage.
+2235|Poor Rain is worried sick, and she goes on ahead all alone. Princess Summer...
+2236|...really is just like Natsumi! Goodness, Rain does have his hands full.
+2237|Now, Sergeant, Princess Summer has gone on ahead, so let's go after her.
+2238|Sergeant, Princess Summer has gone on ahead, so let's go after her.
+2239|So you've been asked to get rid of the mage, have you?

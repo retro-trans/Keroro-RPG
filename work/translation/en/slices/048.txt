@@ -1,0 +1,80 @@
+3840|To think you'd do all this for me, on top of saving the village...
+3841|Thank you so much. Well then, without further ado...
+3842|Ohh...! I can move... I can move...! As you can see, I'm completely cured!
+3843|You showed such kindness to an old man like me...
+3844|Truly... truly... thank you so much...
+3845|Please take this with you, if you'd like it.
+3846|Keroro and company, if our humble village will do, please come and visit us anytime.
+3847|You will always be welcome.
+3848|Meow...
+3849|Meow.
+3850|You lot aren't turning {x06}Timid{x01} in battle, are you?
+3851|When you're Timid, an icon shows up above your HP gauge...
+3852|...and your maximum CC drops to 1.
+3853|You can cure it with magic or items, and some Ex Skills can prevent it, too.
+3854|Otherwise, it clears up by itself after a while, or once the battle's over.
+3855|Looks like ya finally decided to wake up.
+3856|Thank goodness, Mr. Sergeant!
+3857|I didn't know what I'd do if you never opened your eyes again!
+3858|Gerooo? Were we rescued, sir?
+3859|This gentleman saved us.
+3860|Yo! The name's Captain Frog!
+3861|We get folks like you fallin' down here from the world above, see.
+3862|So every now and then, I patrol the sea like this.
+3863|The ship was smashed to bits, but it looks like we made it out alive.
+3864|The ship turned into {v1}!
+3865|It's a wonder ya came through a fall from that height in one piece.
+3866|I ain't the superstitious type, but ya oughta thank the god of the sea.
+3867|I'm sure it's because we're always so well behaved, sir!
+3868|You would say that about yourself...?
+3869|Well, we're just about at port. All right, boys, get ready to bring her in!
+3870|Aye aye, Captain!
+3871|Haven't you been hearing something? Like a woman singing...
+3872|This is bad! That's a mermaid's song... It's a siren!
+3873|Gerooo, a siren? What's that, sir?
+3874|A siren's a mermaid with a beautiful singing voice.
+3875|So that's a mermaid's song? It really is a magnificent voice, sir.
+3876|You might not wanna listen to this song too closely, though.
+3877|They say sailors who lose their hearts to it get shipwrecked or lost at sea, and die.
+3878|Gero! They DIE?! Geeeh! Why didn't you say that first?!
+3879|Damn! She won't answer the helm! And I swore I'd only ever die on dry land! Whoooa!
+3880|Well, this is a surprise. There's not a single scratch on the ship!
+3881|Guess I owe those mermaids a round of drinks!
+3882|Isn't that great, Mr. Captain? Then let's be off, sir.
+3883|East, to the {x03}Undersea Volcano{x01}! Keroro Platoon, move ouuut!
+3884|A waterfall up ahead, eh...? Then the {x03}Undersea Volcano{x01} must be somewhere around here.
+3885|But if it's an {x03}Undersea Volcano{x01}, it's on the seabed. How do we dive that deep?
+3886|Oh, that? I know a great way to dive so ya never, ever float back up.
+3887|First, we take this weight, and on the Sergeant's leg it goes...
+3888|Gooood. Now we just chain everybody else to the Sergeant...
+3889|Gerooo? Why do I have a really, REALLY bad feeling about this...?
+3890|All right, that's everything set!
+3891|Well, take care of yourselves! See ya again somewhere! Adios, amigos!
+3892|Gerooo! What are you doiiing?! Gerooo!
+3893|But Captain, sure, there's no way they'll ever float back up from that, but...
+3894|...isn't that how you drop criminals into the sea...?
+3895|Ahh, nothin' feels better than helpin' folks out! Am I right?
+3896|Ku ku ku... Smack dab on top of the Captain's ship. Just as I calculated.
+3897|Wasn't there any better way to do this?!
+3898|I myself was unharmed, but even so, that was far too rough.
+3899|Th-Thank goodness... I'm alive...
+3900|Um... Aren't you all forgetting somebody...?
+3901|Here, over here! In the barrel! Please let me out, sir!
+3902|Fallin' out of the sky must really suit you lot.
+3903|Well, well, if it isn't Mr. Captain! What a touching reunion, sir!
+3904|Aye, it's been a while. Welcome aboard, Sergeant!
+3905|All right, that's it for today's patrol. Let's head for {x03}Port Town{x01}!
+3906|...So, Sergeant, why'd ya fall out of the sky this time?
+3907|That! That's just it, sir! Well, you see, it's like this, and then that, and so on...
+3908|What?! That pirate woman! She's gettin' in your way again?
+3909|...Sheesh, there's no helpin' it! Hey, Vinter!
+3910|Comiiing! What is it, Captain?
+3911|Gerooo! M-Master Fuyuki...? ...'s spitting image?
+3912|Wooow! What a rare frog! Can I touch you?
+3913|G-Gerogerogerogerogero!! That tickles, sir!
+3914|Daaah ha ha! Sorry about that, Sergeant. His name's Vinter.
+3915|I rescued him from a ship that'd run aground, and he ended up stayin' on with us.
+3916|Well, when I'm on the Captain's ship, I get to see all kinds of amazing things!
+3917|Ghost ships, a mysterious giant jellyfish... And the other day, even St. Elmo's fire...!
+3918|It seems that those who look alike even like the same things.
+3919|And that's how he is. Vinter here's young, but he's seen and heard a lot.

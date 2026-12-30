@@ -1,0 +1,80 @@
+2400|Let's keep this up and find them one after another!
+2401|Just {x06}three{x01} more to go, Sergeant!
+2402|That's number four, Sergeant! My, it's been a long haul, hasn't it?
+2403|But there are still {x06}two {x01}left, Sergeant.
+2404|You're almost there, so let's do our best!
+2405|Just {x06}two{x01} more to go, Sergeant!
+2406|Phew... That's all of them... Wait, no! You're still one short!
+2407|Just {x06}one{x01} more to go, Sergeant.
+2408|You're so very close, so let's keep going, right to the end!
+2409|You've found all six of them! Congratulations!
+2410|But this is no time to celebrate.
+2411|I hear that something is waiting for you on the top floor...
+2412|...so I'm afraid you'll have to go and see what it is.
+2413|Then it's off to the top floor we go!
+2414|I hear that something is waiting on the top floor, so I'm afraid you'll have to go...
+2415|...and see what it is.
+2416|It seems the cause of the curse is in the {x03}Ghost Manor{x01}...
+2417|...so let's search inside. I'm curious about that ghost, too.
+2418|Things have taken a rather odd turn, haven't they?
+2419|Let me see... To get the {v1}, first...
+2420|...let's go and talk to Momoel, at {x03}Mermaid Cove{x01}.
+2421|I'm sure she'll be happy to help you.
+2422|First, to get the {v1}...
+2423|My! That all went so smoothly, didn't it?
+2424|While you're on a roll, let's go and look for the {v1}.
+2425|The {v1} is on an island southwest of {x03}Mermaid Cove{x01}...
+2426|...called the {x03}Mystic Island{x01}, or so I hear. Then off we go!
+2427|It seems you've been allowed onto the {x03}Mystic Island{x01}, so let's go farther in.
+2428|What a beautiful place the {x03}Mystic Island{x01} is!
+2429|It's easy to see why they call it a sanctuary.
+2430|Well then, Sergeant, let's start by asking about the {v1}.
+2431|First, let's ask about the {v1} here on the {x03}Mystic Island{x01}.
+2432|It popped up so suddenly, even I was startled.
+2433|Now, you've got the {v1}...
+2434|...so let's go and ask Momoel to make the {v1}.
+2435|Now that you've got the {v1}, let's go to Momoel and have the {v2}...
+2436|...made for you.
+2437|Now you can finally set out for the {x03}Cursed Sea{x01}.
+2438|I hear the {x03}Cursed Sea{x01} is north of {x03}Mermaid Cove{x01}.
+2439|A raging sea! A strange curse! A riddle lurking in the deep! Now THAT is a mystery!
+2440|My, this looks like yet another place that'll give you a hard time.
+2441|Now, Sergeant, there's no point in standing around here.
+2442|For now, let's go deeper into the {x03}Cursed Sea{x01}.
+2443|There's no point in standing around here, so for now...
+2444|...let's go deeper into the {x03}Cursed Sea{x01}. I'm sure a way will open up.
+2445|Phew... I was very nearly swept away, too.
+2446|It looks like you've been split up.
+2447|You'll just have to believe those two are safe. Let's go and find them.
+2448|I'm so glad the curse is broken!
+2449|As you can see, my back and shoulders are all better, too.
+2450|Now, you've even found out where the last piece of the legendary gear is...
+2451|...so all that's left is to get back to the world above.
+2452|It's sad to have to say goodbye to Vinter...
+2453|...but for now, let's hurry onward.
+2454|...If you ever want to see him, you can always come and visit, right?
+2455|Then, when you're ready, let's talk to the Captain in {x03}Port Town{x01}.
+2456|When you're ready, let's talk to the Captain in {x03}Port Town{x01}.
+2457|First you're split up, and on top of that, Ilinx attacks!
+2458|Those sisters have thought this through, haven't they?
+2459|But never mind that. For now, let's go after her.
+2460|If you don't hurry, it may be too late, you know.
+2461|I'm worried about the Sergeant and the others, too, but for now, let's go after her.
+2462|And now it's Mimicry's turn to show up...
+2463|My, my. This is getting fishier and fishier, isn't it?
+2464|I'd like to know what those girls are up to, so let's go after them.
+2465|To think that you'd fall into a trap...
+2466|Sergeant, you really must be more careful from now on, all right?
+2467|Now, let's leave it at that and go and look for everyone.
+2468|There's no telling what may happen, so watch your surroundings...
+2469|...as we go and look for everyone. I'm sure they're all right.
+2470|It seems the {v1} is north of the {x03}Mystic Island{x01}...
+2471|...in the {x03}Jungle{x01}.
+2472|Now that you've got your information, let's head there right away.
+2473|It seems the {v1} is in the {x03}Jungle{x01}.
+2474|This looks just like the sort of place where you'd find something, doesn't it?
+2475|From what they say, it seems the {v1} is in here.
+2476|Let's do our best and look for it.
+2477|To save everyone in {x03}Port Town{x01}, let's head for the {x03}Cursed Sea{x01} now.
+2478|I-I thought I was going to die, too...
+2479|Now, it seems there's some sort of reading from {x03}Royal City{x01}...

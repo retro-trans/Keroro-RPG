@@ -1,0 +1,80 @@
+7440|Oh, I haven't seen you before. Don't tell me you came through that forest?
+7441|I see. You're quite something. Welcome.
+7442|It's very quiet and pleasant here. So take your time and have a good rest.
+7443|It seems the mayor has given you permission. It'll be hard, but good luck with the trial.
+7444|The {x03}Valley of Wind{x01} is to the north of here.
+7445|See you.
+7446|Hee hee. Good luck with the trial.
+7447|I'm surprised that anyone but our own kind could overcome that trial.
+7448|Mind your manners with the Sacred Bird, all right?
+7449|You came all the way through that forest. You must be rather clever.
+7450|Go to the {x03}Valley of Wind{x01}, overcome the trial, and claim the {v1}.
+7451|Do that, and the Sacred Bird will lend you its strength.
+7452|The {x03}Valley of Wind{x01} is to the north of here.
+7453|Overcome the trial, and claim the {v1}.
+7454|Ah, so you managed to claim the {v1}.
+7455|Not only clever, but strong as well. You are quite impressive.
+7456|This? This is the Sacred Birds' nest.
+7457|The Sacred Birds come to see us every now and then.
+7458|I hope you get to meet them, too.
+7459|I hear KeroCards are all the rage among humans these days.
+7460|Say, how about a 3 vs 3 KeroCard battle with me?
+7461|I want to see how strong you are. Come on, please?
+7462|Too bad. Let's play when you're in the mood.
+7463|Oh? You don't have any KeroCards, do you? I'm sorry.
+7464|Oh? Could it be... I'm pretty weak? Hmm... And I was so confident, too... What a shame.
+7465|Oh? Could it be... I'm pretty strong? Sorry about that.
+7466|Huh? You came through that forest? That's amazing.
+7467|The mayor? That's the person in front of the tree over there.
+7468|So you're going to take that trial...
+7469|When I was little, I wanted the {v1}, too...
+7470|I wanted it so badly.
+7471|Hm? Oh, the {v1}? Only those who overcome the trial...
+7472|...can ever claim it, right?
+7473|That's why all the children dream of it.
+7474|Oh, right. As someone who's taken it before you, let me warn you: don't underestimate the trial.
+7475|When you take it on, be fully prepared. Or you'll lose your life.
+7476|As someone who's taken it before you, let me warn you: don't underestimate the trial.
+7477|Ah, you made it through the trial in one piece. Congratulations.
+7478|You got through that trial? You're pretty strong, aren't you?
+7479|Hee hee. What is it?
+7480|2 {v1}, 8 {v2}...
+7481|3 {v1}, 9 {v2}...
+7482|Which should I go and gather first, I wonder...?
+7483|Huh? You gathered them for me? Oh, but I couldn't possibly...
+7484|Are you really sure? I see. Thank you!
+7485|{v1} x2 / {v2} x8
+7486|{v1} x3 / {v2} x9
+7487|It's not much of a thank-you, but will you take this?
+7488|You've been such a big help. Thank you!
+7489|Say, do you know how to make shortcake?
+7490|Huh? You don't? Then I'll make an exception and teach you.
+7491|But you can't make it with just a recipe, so I'll give you these, too.
+7492|Now you can make it.
+7493|It's really delicious, so I recommend you make it soon.
+7494|Well? Have you been making shortcake?
+7495|You know, the elves here are all so kind. It's a very comfy place.
+7496|By the way...
+7497|Got {v1} x6? I'll give you 1,800 gold for the lot.
+7498|Got {v1} x6? I'll buy the lot for 2,400 gold.
+7499|6 Orb Lumps
+7500|6 Master Shovels
+7501|Got 2,400 gold!
+7502|Captain, hurry and speak to the real me.
+7503|Do you give up, Captain?
+7504|That is enough, Captain... Let us put an end to this pointless quarrel.
+7505|Thank goodness... You'll work with us!
+7506|However! That does not mean my distrust of everyone has been wiped away!
+7507|Dororo joined the party!
+7508|Captain, I shall be your opponent whenever you wish.
+7509|Hey, hey! Weren't we going to ask around?
+7510|So this is the {x03}Town of Learning{x01}... It's pretty well developed.
+7511|Now, let's gather information on the legendary gear, sir!
+7512|Awww. I'm hungry! Can't we eat first?
+7513|All you ever do is stuff your face with sweets! That's why you'll be a private forever!
+7514|Tch. Big Red's acting all high and mighty. What a preachy bore.
+7515|Just shut up and go polish your guns or something.
+7516|What was that?! Say that again, you!
+7517|Did I hit a nerve? You're always red, so I couldn't tell you were mad.
+7518|The red daruma and the curry geek have started an ugly fight!
+7519|Huh?!

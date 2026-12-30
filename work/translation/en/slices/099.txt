@@ -1,0 +1,80 @@
+7920|Physics Is No Picnic
+7921|The Psychology of Gullible People
+7922|The Big Book of Drug Effects
+7923|Huh? That's odd... I'm sure it was right here...
+7924|Did they change the shelves around?
+7925|If you see a book called {x06}The Big Book of Drug Effects{x01}, could you let me know?
+7926|Huh? It was over there? Got it. Thank you!
+7927|Oh, I just bought this a little while ago. You can have it.
+7928|Thank you. My research is coming along nicely, thanks to you.
+7929|They lend books even to those of us who aren't researchers.
+7930|It's truly a great help.
+7931|I'd like one {v1}...
+7932|...and I'd give one {v1} for it. Isn't there anyone who'd trade with me...?
+7933|Say, how about it? Your one {v1}...
+7934|...for my one {v1}. Want to trade?
+7935|Hee hee♪ Thank you! Now I can beat that so-and-so!
+7936|Oh, well... I guess it can't be helped. No, don't worry about it. See you!
+7937|One {v1} for two {v2}...
+7938|Isn't there anyone who'd make that trade with me...?
+7939|...for my two {v1}. Want to trade?
+7940|{v1} x2 / {v2} x1
+7941|Thank you. Let's do this again sometime, okay?
+7942|It's pretty rare, so I can't blame you. No, don't worry about it. See you!
+7943|Thank you. Now I think I can win my next match!
+7944|Huh? I'm just playing around? This is perfectly respectable research♪
+7945|This is sudden, but would you care for a 3 vs 3 knockout KeroCard battle with me?
+7946|Well, that's fine. When you feel like a battle, let's have at it.
+7947|...Oh, you don't have any KeroCards.
+7948|I'm really sorry for challenging you out of the blue.
+7949|Huh? Did I lose? Hmm, you're strong.
+7950|Let's battle again some other time.
+7951|Huh? Did I win? I'm as surprised as you are.
+7952|Well then, let's battle again some other time.
+7953|You are free to read the documents we have gathered from all over the world.
+7954|However, food and drink are strictly forbidden in the library, so please take note.
+7955|Miaow-so! Welcome to my battle arena!
+7956|To be hairfectly honest, 3 vs 3 takes a while, so let's hurry up and battle!
+7957|Miaow-so! So you've come back! Welcome to my battle arena!
+7958|To be hairfectly honest, do you want a 3 vs 3 battle?
+7959|That's a bit TOO hairfectly honest! Well then, everybody, see you again!
+7960|...Wait, you don't have any KeroCards? I'm, like, totally shocked!
+7961|Everybody, see you again!
+7962|To be hairfectly honest, I thought I'd win, so I took you lightly!
+7963|You may go on ahead! Adios!
+7964|Everybody, adios!
+7965|Victory is mine! Not that I could do it again if I tried.
+7966|To be hairfectly honest, I just got lucky!
+7967|Thank you for a wonderful time! Everybody, see you again!
+7968|Haaa ha ha ha! Glad you could make it! I'll take you all on at once!
+7969|It's a 3 vs 3 KeroCard battle! Now, bring it on!!
+7970|I'm so sorry! I'm so sorry about my brother! He's always like this!
+7971|Haaa ha ha ha! Back again, eh?! You really want to fight me that badly!
+7972|I get it! Oh, I get it! Then how about 3 vs 3?!
+7973|Then so be it! I'll be waiting for your challenge anytime!
+7974|Hm? Hoooold it! You there! You have no KeroCards!
+7975|Then we can't battle! I look forward to great things from you next time!
+7976|I'm sorry my brother's so overbearing! I'm so sorry!
+7977|Haaa ha ha ha! You did well to beat me! Now! You may pass!
+7978|I'm sorry my brother's making such a racket! I'm so sorry!
+7979|Haaa ha ha ha! You did well to beat me!
+7980|I look forward to fighting you again!
+7981|Haaa ha ha ha! A great victory for Space Detective 556!
+7982|I'm so glad... Good for you, big brother...!
+7983|I'll be waiting for your challenge anytime!
+7984|Um... My brother says he has something to tell you. Please go and talk to him.
+7985|You came to see my brother again...!
+7986|My brother's been waiting for you, too.
+7987|Thank you for battling my brother. He's really happy, too...!
+7988|Hee hee! Oh, Keroro, you and your friends are up to something fun again.
+7989|Can I join in? It's a 3 vs 3 battle.
+7990|Hee hee! You're back. Having as much fun as ever, I see.
+7991|Can I join in? How about a 3 vs 3 battle?
+7992|Aww... Too bad. But play with me next time, okay?
+7993|Huh...? No way... I can't believe it...
+7994|You came all this way, and you don't have any KeroCards...?
+7995|Let's battle once you've collected some KeroCards.
+7996|Until then, you'll just have to wait.
+7997|Aww... I lost. Okay, go on ahead.
+7998|The last one is... strong. Don't let your guard down, okay?
+7999|Hee hee! See you later.

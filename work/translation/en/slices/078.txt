@@ -1,0 +1,80 @@
+6240|Who could it be, I wonder? ...Oh, never mind that! Dinner, dinner!
+6241|That's right! We, the volunteer army, are the last hope this country has left!
+6242|I-Is that...?!
+6243|Got it, everyone?!
+6244|We are going to take down the mage in the {x03}Mage's Tower{x01}, no matter what!
+6245|Princess Summer!
+6246|Oh, Rain. Need something? I'm kind of in the middle of an important speech here.
+6247|Weren't you kidnapped by the mage and their lackeys?!
+6248|Huh? Kidnapped?! What are you talking about, Rain?
+6249|Look, I formed a volunteer army so that we can go teach that mage a lesson ourselves.
+6250|I mean, if we just sit here, that bunch will keep coming to {x03}Royal City{x01}...
+6251|...and stirring up trouble. One of the three pieces of legendary gear is here...
+6252|This legendary sword! And they want it!
+6253|Gero! The legendary sword!
+6254|Oh? You know about the legendary sword?
+6255|Know of it? We are on a journey in search of that very sword.
+6256|Hmm... This sword, huh...
+6257|Ahh... Yeah, yeah. That's not a bad idea!
+6258|If the legendary sword's gone, nobody will have any reason to mess with my country.
+6259|Okay, once we've taught that mage a lesson, you can have this sword.
+6260|What?! B-But that is the royal family's treasured sword! Without the king's leave, you can't just...
+6261|It's fine. What's a sword or two? I've had enough of the trouble it brings.
+6262|What matters most is that everyone in the country can live in peace.
+6263|Such kindness, always thinking of her people... She's Natsumi all over...
+6264|All right, you lot. You're taking the volunteer army entrance test.
+6265|An entrance test?
+6266|Yep. Together with Rain.
+6267|Huh? M-Me too?
+6268|Well, duh! When did you ever join the volunteer army?
+6269|You haven't, right? Then you've got to take the entrance test.
+6270|But... I'm a Royal Guard knight of {x03}Royal City{x01}. Why should I have to...
+6271|Do you have something you'd like to say to me?
+6272|It is useless, Rain. You know the princess's temperament well enough, do you not?
+6273|It's called a test, but it's easy. There's a bird that lives on {x03}Sun Mountain{x01}...
+6274|The Sacred Bird. All you have to do is go and get its egg.
+6275|If you've got that, then off you go!
+6276|You did WHAAAT...? I told you to bring me the egg!
+6277|You don't have to get that angry... Look, it's just...
+6278|Stealing an egg? We couldn't do something that heartless... Right, Rain?
+6279|You agreed with us! Are you going to play dumb now?!
+6280|Oh, fine.
+6281|If Rain says you made it to the nest, it must be true. And you do have the eggshell.
+6282|That makes you official members of the volunteer army.
+6283|Now, our target is in the desert to the south: the {x03}Mage's Tower{x01}!
+6284|We're the volunteer army's advance unit. We'll strike before the main force gets there.
+6285|Gero? We're going in all by ourselves, sir?
+6286|A small, elite team is the golden rule of covert operations.
+6287|In that case, I'll soup up the Support System to give us some more muscle.
+6288|It's finally about ready for real combat. Ku ku kuuu...
+6289|I've boosted the battery charge and the number of people you can call in...
+6290|Better check it out later, Captain.
+6291|All right, volunteer army advance unit!
+6292|Across the southern desert to the {x03}Mage's Tower{x01}! Move ooout!
+6293|...But before that, don't forget to get ready for the trip here in town. Got it?
+6294|This is {x03}Roughneck Town{x01}, where adventurers gather.
+6295|Welcome! You need gear for an adventure, right? Go on, have a look.
+6296|Welcome! If you're heading off on an adventure, I'd recommend stocking up.
+6297|Gahahahaha! Glad you could make it!
+6298|......Wanna trade?
+6299|Cock-a-doodle-doo!
+6300|If you want to join us in the volunteer army, you've got to pass Summer's test!
+6301|Summer! Please be careful! We'll be right behind you!
+6302|I heard somebody took down the mage...
+6303|Summer really is amazing!
+6304|To beat that mage no matter what, we at least have to be properly prepared!
+6305|Thank you for beating the mage. Now I can go back to my country with my mind at ease.
+6306|What? If you're trying to pick me up, do it somewhere else. You're in the way.
+6307|...What? If you don't need anything, don't talk to me.
+6308|Hey, listen to me for a bit, will you? Come on, you've got time to kill anyway.
+6309|Skills and Magic that change a character's stats for a little while...
+6310|Yep, they exist.
+6311|When a character is under one of those effects, near their portrait...
+6312|...you'll see an icon that shows which effect it is.
+6313|The stat changes come in these types:
+6314|Attack Up and Attack Down...
+6315|Defense Up and Defense Down...
+6316|And Speed Up and Speed Down.
+6317|If you want to have an easier time in battle, give them a try.
+6318|While you're guarding in battle, if you quickly press left or right twice...
+6319|...you can do a {x06}Step{x01}!

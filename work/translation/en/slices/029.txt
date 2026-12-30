@@ -1,0 +1,80 @@
+2320|First, let's look for Sannojo.
+2321|Who'd have thought that the place to look for the legendary gear...
+2322|...and the place to help Sannojo would be one and the same? Frightening, isn't it?
+2323|Now, Sergeant, before you go to the {x03}Dragon Vein Grotto{x01}...
+2324|...you have to go to the {x03}Mountain Temple{x01}, remember?
+2325|The {x03}Mountain Temple{x01} is south of {x03}Castle Town{x01}, past the {x03}Marsh of Grudges{x01}.
+2326|Or so it seems. So first, let's head for the {x03}Marsh of Grudges{x01}.
+2327|Before the {x03}Dragon Vein Grotto{x01}, you have to go to the {x03}Mountain Temple{x01}, remember?
+2328|The {x03}Marsh of Grudges{x01} is a rather ghastly place, isn't it?
+2329|To get through the {x03}Marsh of Grudges{x01}, it seems you'll need to find...
+2330|...a stone tablet carved with a spell. Let's find it quickly and get out of here.
+2331|You're out of the {x03}Marsh of Grudges{x01} at last.
+2332|Next, let's go southeast of the {x03}Marsh of Grudges{x01}, to the {x03}Mountain Temple{x01}.
+2333|Let's go southeast of the {x03}Marsh of Grudges{x01}, to the {x03}Mountain Temple{x01}.
+2334|You managed to find the exit after all.
+2335|Come, let's get out of here and head southeast, to the {x03}Mountain Temple{x01}.
+2336|It seems that little squirt Mimicry has gone to the {x03}Dragon Vein Grotto{x01}.
+2337|Come, Sergeant. Let's head for the {x03}Dragon Vein Grotto{x01} ourselves.
+2338|By the way, the {x03}Dragon Vein Grotto{x01} is southwest of the {x03}Mountain Temple{x01}.
+2339|Please don't forget that.
+2340|Come, let's head for the {x03}Dragon Vein Grotto{x01} ourselves.
+2341|By the way, the {x03}Dragon Vein Grotto{x01} is southwest of the {x03}Mountain Temple{x01}.
+2342|I can feel some sort of mysterious power in this place.
+2343|It seems you need to go to the very back of the {x03}Dragon Vein Grotto{x01}...
+2344|...and bring home the Proof of Lordship.
+2345|However, Sergeant...
+2346|Don't forget that the little squirt... I mean, Mimicry is in here, too.
+2347|Well then, let's press on with gusto!
+2348|Congratulations on getting a piece of the legendary gear!
+2349|Let's keep this up and collect them all!
+2350|Now, your next destination... Goodness, isn't that right in the middle of the sea?
+2351|It would be dangerous to drift about without a plan, so for now...
+2352|...let's go and ask Captain Frog to lend a hand.
+2353|Your next destination is, of all places, right in the middle of the sea!
+2354|I'm sure he's somewhere in the lord's castle in {x03}Castle Town{x01}.
+2355|Let's get through here and head for the {x03}Mountain Temple{x01} to the southeast.
+2356|First, to get the Proof of Lordship, let's go deep into the {x03}Dragon Vein Grotto{x01}.
+2357|Now, to get the Proof of Lordship, let's keep on going, all the way to the back.
+2358|A trial where you must keep silent before the statues of the gods...?
+2359|That sounds rather hard.
+2360|Well then, Sergeant...
+2361|Do your best to keep silent before the statues of the gods.
+2362|So if you don't keep silent, you get sent back! Well, that's a surprise.
+2363|Now, as Sannojo said, how about trying not to run...
+2364|...in front of the statues of the gods?
+2365|By the way, you can walk by holding the B Button as you press the +Control Pad.
+2366|As Sannojo said, how about trying not to run...
+2367|So the second trial is the Path of Words.
+2368|It seems you have to go in the order {x06}I-Ro-Ha-Ni-Ho-He-To{x01}.
+2369|It looks a little tricky, but I'm sure you'll all be just fine, Sergeant!
+2370|Now, the second trial was, if I recall...
+2371|You've made it to the last trial at last.
+2372|But a path you can't see...? They don't call it the Path of Courage for nothing.
+2373|Then, as Sannojo said...
+2374|...do your best not to give in to greed.
+2375|If you can't see the path, you can't tell which way to go, can you?
+2376|However, as Sannojo said...
+2377|...perhaps you should walk so that the treasure chest is directly behind you?
+2378|A curse! My, you've found yourselves yet another nasty problem.
+2379|But there's no use grumbling. Let's go and look for the cause of that curse.
+2380|I hear that southwest of {x03}Port Town{x01} is a place known as the {x03}Ghost Manor{x01}.
+2381|Why not go and take a peek?
+2382|But please be careful, Sergeant.
+2383|One wrong move, and you may end up cursed yourself.
+2384|Ah...! M-My back and shoulders have suddenly started to...!!
+2385|Sergeant, I leave the rest... to you...!
+2386|If they've been cursed, let's go and look for the cause of that curse.
+2387|I never thought the cause of the curse would be here... It's such a cliche, I'm stunned.
+2388|Well, you can't just stand around here...
+2389|...so let's go and find those six ghosts from before.
+2390|Sergeant, you can't just stand around here...
+2391|Ooh, you've found one at last! That's number one!
+2392|Just {x06}five{x01} more to go.
+2393|You've only just begun, and there's a long way to go, but let's do our best!
+2394|Just {x06}five{x01} more to go, Sergeant!
+2395|My, who'd have thought the second one would be in a place like this?
+2396|Just {x06}four{x01} more to go, Sergeant!
+2397|There's still a long way to go, but let's keep at it and find them all.
+2398|You've got number three! That's half of them at last.
+2399|Just {x06}three{x01} more to go.

@@ -1,0 +1,80 @@
+6800|Might someone be keeping it here?
+6801|There's a chicken here that has probably done something bad.
+6802|There's a chicken here that somebody is keeping.
+6803|Welcome! Now, what'll you be trading for today?
+6804|Welcome. What sort of goods are you looking for today?
+6805|Oh! Sannojo! Welcome! What sort of goods are you after today?
+6806|Welcome! If it's the best shop in town you want, you're lookin' at it!
+6807|Welcome! Have a look at my pride and joy, won't ya?
+6808|Good morning. Have a safe trip.
+6809|I am afraid you do not seem to have enough money... In that case, I cannot let you stay.
+6810|Very well. Then please, do take care.
+6811|Come on, slap your bets down! Slap down anything but your old man's bald head!
+6812|At this rate, Sannojo's gonna clean us out again...
+6813|Gaaah! Sannojo wins it all again?!
+6814|Whenever it comes down to the big one, Sannojo always takes it!
+6815|Oh, no, not at all. I'm just lucky, that's all. It's luck, luck.
+6816|Gero!? Here's yet another person who looks just like Saburo, sir!
+6817|He sure is good at gambling. He says he's just lucky, but...
+6818|Luck? Yeah, right.
+6819|If he always wins when it counts, isn't he pulling some kind of trick?
+6820|I can't let that one slide. Are you saying I cheat?
+6821|Ku ku kuuu... Then how about a match? I'll expose that trick of yours.
+6822|Fine by me. We roll two dice. An even total is cho, and an odd one is han.
+6823|OK, OK, a game of cho-han, huh? Bring it on whenever you like.
+6824|Heh heh heh... Let's play!
+6825|Whoa, whoa! The great Sannojo just lost to a newcomer...
+6826|Tch... I guess luck never does last that long. Ahahahaha!
+6827|What's this? Sannojo's not so tough after all! Hahaha!
+6828|Hey, newcomer! You were talkin' garbage about him cheating!
+6829|Talk garbage like that again and we'll throw you out! Got that?!
+6830|Ku ku kuuu... He threw the match and let me win on purpose.
+6831|Even if it's to hide his cheating, I don't hate a crafty guy like that.
+6832|Hey, newcomer! Looks like you were no match for Sannojo's luck after all!
+6833|...So, did you see through this trick of mine?
+6834|A trick even I can't see through... This guy's interesting.
+6835|So it wasn't cheating, huh, newcomer? Sheesh, a new face talkin' garbage like that...
+6836|Well, I've had plenty of fun for today. I guess I'll head home!
+6837|Oh, that's right. Would you all like to come over to my place?
+6838|Gero, you mean us, sir?
+6839|I think we have quite a few things to talk about, don't you?
+6840|...Yeah, I guess so. Sure, I'll play along.
+6841|Gero, what's gotten into you, Kururu?
+6842|Why not? Let's hear what this guy has to say for a bit.
+6843|Cho (even)
+6844|Han (odd)
+6845|Rattle, rattle, rattle...
+6846|1 and 1. Cho!!
+6847|3 and 5. Cho!!
+6848|4 and 2. Cho!!
+6849|5 and 3. Cho!!
+6850|2 and 3. Han!!
+6851|4 and 3. Han!!
+6852|5 and 2. Han!!
+6853|6 and 1. Han!!
+6854|Hm? What kind of game is this, you ask?
+6855|It's cho-han. You pay an entry fee to play...
+6856|...and if you win, you get {x06}Grade Points{x01}.
+6857|You should give it a try. It's really fun! ♪
+6858|I'm not losing today, no sir!
+6859|Last time it came up that, so this time it'll be this...? No, wait...
+6860|Cho-han is just perfect for killing time, isn't it?
+6861|Won't you stay and play a while, my dears?
+6862|Play
+6863|Is that so? What a pity. Do come and see me again, won't you?
+6864|This is a game where you pay an entry fee and {x06}win Grade Points{x01}, my dears.
+6865|You simply guess whether the dice will come up cho or han.
+6866|When the total of the dice is even, it's cho. When it's odd, it's han.
+6867|If you guess right, I'll present you with Grade Points to match your entry fee.
+6868|Guess wrong, and you don't get a thing. Do keep that in mind, dears.
+6869|So then, what will it be?
+6870|How much would you care to pay?
+6871|100 G
+6872|500 G
+6873|1000 G
+6874|What will it be, dears?
+6875|My, you seem to be short on the entry fee. What will you do?
+6876|You'll enter for 100 gold.
+6877|You'll enter for 500 gold.
+6878|You'll enter for 1,000 gold.
+6879|Very well, let's begin. Now, which one will it be?

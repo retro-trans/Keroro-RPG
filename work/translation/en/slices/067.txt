@@ -1,0 +1,80 @@
+5360|Welcome! Buy yourself a good weapon and go for the championship!
+5361|Welcome! Go on, have a look around.
+5362|Welcome! If you're entering the tournament, buy your gear here first!
+5363|Welcome!
+5364|Welcome. Look around as much as you like.
+5365|Good work out there. It seems you were defeated.
+5366|Don't let it get you down. Do your best next time!
+5367|Who'd have thought he'd bring me somewhere this fancy...
+5368|...for our wedding anniversary! Oh, I'm so glad I married that man!!
+5369|She's so happy... What do I do...? How can I tell her I got the wrong inn...?
+5370|Welcome. One night is 500 gold.
+5371|Thank you for always choosing us. We hope to see you again and again.
+5372|Oh? It seems you're a little short on money.
+5373|We look forward to your next stay.
+5374|Hey! Papa went to the trouble of renting this room, so don't you just barge in!
+5375|This is why I can't stand poor people!
+5376|Good grief... That daughter of mine is a handful...
+5377|But when she comes to me all sweet, she's so cute, so very cute, I just can't help it...
+5378|Hey, listen to this, would you?
+5379|My son came out here to find work, and he's treated us to a stay at this inn.
+5380|Your dad's... Your dad's so happy!
+5381|I'm really glad I lived to see this day.
+5382|My boy's grown up so fine... Your mom's so happy...!
+5383|I invited my parents to stay, but I never thought they'd be this happy...
+5384|It's kind of embarrassing.
+5385|It's nice to stay at a place like this now and then, for a change of pace.
+5386|...Welcome. One night's 50 gold.
+5387|How're you holding up? Just don't push yourself too hard.
+5388|......Looks like you're short.
+5389|......Come again, all right?
+5390|Are you guests at this inn, too? It's cramped, but it's pretty nice, isn't it?
+5391|Lately I keep hearing about a game called KeroCard battle. I wonder if it's fun?
+5392|I'm thinking of giving it a try sometime. Do you all play it?
+5393|I see. In that case, would you come and see me again in a little while?
+5394|I think I'll have something good to talk about. See you.
+5395|Come and see me again in a little while.
+5396|I wonder if anyone would trade me 1 {v1}...
+5397|...for 1 {v1}...
+5398|Excuse me.
+5399|If you happen to have 1 {v1}...
+5400|...would you trade it for 1 {v1} of mine?
+5401|1 {v1} and 1 {v2}...
+5402|Thank you!
+5403|I just had to have {v1}, no matter what!
+5404|Let's trade again if we get the chance. Bye now!
+5405|I see... All right. I'll try asking someone else. Bye...
+5406|I'm really glad I got to make such a good trade with you. Thank you.
+5407|Now then, I have a favor to ask of you. In a little while...
+5408|...would you come and see me again?
+5409|It would be nice if we could make one more trade. Well, see you.
+5410|I wonder if anyone would trade me 7 {v1}...
+5411|Hello, everyone! Thanks for last time. I'd like to ask for another trade today.
+5412|If you happen to have 7 {v1}...
+5413|7 {v1} and 1 {v2}...
+5414|Yes, yes! I knew it, this picture is so cute...!
+5415|Thank you so much! Bye now!
+5416|Hello! Thanks to you, my KeroCard life is just perfect ♪
+5417|The maids may be slacking off just because my husband is away.
+5418|I really must check up on them.
+5419|Hey, you. You're free right now, yeah? Let's play a 3 vs 3 KeroCard battle!
+5420|What, you're not free?
+5421|Hey, hey, you don't even have any KeroCards!
+5422|Aw, man... That's too bad...
+5423|Kaaah! You're good! I had you all wrong! Let's play again sometime!
+5424|Looks like I win. Sorry about that! That was fun. Let's play again!
+5425|It's so nice and easy with the master away!
+5426|Now, if only those two nagging old hags were gone, too... Tch.
+5427|Hey! I heard that! Get back to work this instant!
+5428|Yeah, yeah...
+5429|Hmm... At this rate, maybe it was easier with the master around...
+5430|Honestly... That girl does nothing but slack off. She's hopeless!
+5431|If I only had some {v1}, I could make Miso Cutlets...
+5432|I can't believe I forgot to buy it...
+5433|I've got things to prepare, so I can't very well leave...
+5434|What am I going to do?
+5435|I know! Sorry to bother you, but could you go and buy me some {v1}?
+5436|If you do, I'll teach you how to make Miso Cutlets as a thank-you.
+5437|I'm counting on you, then!
+5438|Buy me that {v1} soon, before it's too late to make dinner!
+5439|Hand over the {v1}?

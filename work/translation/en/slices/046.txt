@@ -1,0 +1,80 @@
+3680|Come to think of it, the other day, Private Tamama and I...
+3681|...tried to make a Space Okonomiyaki FX Special, and it ran away from us, sir.
+3682|Maybe that's what this is, Mr. Sergeant!
+3683|Gero! Case closed, sir! Well then, time to get going!
+3684|This is the {x03}Fishing Village{x01}.
+3685|The mayor's house is right next to the general store.
+3686|It's the one with a fence around it and a dog out front.
+3687|Just follow the path beside the inn. It's really close.
+3688|The sea really is great...
+3689|Aah... I wish I could just forget all about those bandits...
+3690|But I guess I'm in no position to say that...
+3691|I've gotta hurry out to fish before they show up...!
+3692|I've gotta hurry out to fish before the bandits show up...!
+3693|I'm too busy to talk right now. Sorry about that. See ya.
+3694|Oh! You're the ones who beat the bandits, right?
+3695|Thanks.
+3696|I just picked this up over there. You can have it.
+3697|Aah... I can take my time and gaze at the sea. This is happiness...
+3698|You lot... from before...
+3699|You just don't quit, do you? If you want a ship, go ask the mayor!
+3700|I've gotta go out and fish! You're in the way, so go on, scram!
+3701|Damn it... I'm starving...
+3702|WOOOOOOOO! I can finally eat a decent meal!
+3703|Yo! How about a 1 vs 1 KeroCard battle?
+3704|Well, we all have times like that. We'll do it when it suits you, okay?
+3705|Whoa... You guys don't have any KeroCards...
+3706|No, it's nothing. Forget I said anything.
+3707|Dammiiit... I knew I should've played that KeroCard...
+3708|Ah, well. A loss is a loss. What can you do?
+3709|Oh! Looks like I win! Man, that was a good battle.
+3710|Thanks.
+3711|Meow!
+3712|The cat is gazing at you as if it wants the {v1}.
+3713|Give it
+3714|Ignore it
+3715|Meow♪
+3716|Meow...
+3717|The cat looks disappointed. Give it the {v1}?
+3718|Mew!
+3719|Setting error (flag level
+3720|When I grow up, I'm gonna be a fisherman like my dad!
+3721|...At least, that's what I thought. But if I've gotta give it all to the bandits...
+3722|...I don't wanna be a fisherman anymore...
+3723|Ohh... I'm so hungry...
+3724|I'm hungry...
+3725|Huh? The fish hung out to dry...? We're not allowed to eat those...
+3726|Mom said they're for the bandits...
+3727|Thank you for beating up the bandits, mister!
+3728|Now I can eat lots and lots!
+3729|What do you want? Are you one of them, too?
+3730|......No, guess not. Sorry for doubting you. See ya.
+3731|I hear you're the ones who took those guys down for us?
+3732|Thanks a lot! Now I can go out fishing without a care in the world!
+3733|I'm gonna land another big one today!
+3734|Well, I never expected to see you lot here, too. Is your journey going well?
+3735|It's you punks...! Wh-What? Ain't you done with me yet?
+3736|I've turned over a new leaf. I'm workin' here as a fisherman now.
+3737|So don't get in my way.
+3738|I'm on the job here. Don't get in my way.
+3739|Arroo!
+3740|I haven't seen you around here before. You're not with those bandits, are you...?
+3741|Oh, you're not? Well, I'm sorry about that.
+3742|The village may be in this sorry state now...
+3743|...but until the bandits came, it was a wonderful place.
+3744|We'd catch all kinds of fish, and everyone would share them and eat together...
+3745|...Say, why don't you take this with you? It's the recipe for my specialty.
+3746|I've no idea when I'll be able to make it again, so if you hold on to it...
+3747|...it'll do more good that way.
+3748|And take this, too.
+3749|I really wish I could give you more, but I'm afraid this will have to do.
+3750|I heard the news! You gave those bandits a good thrashing!
+3751|Thank you so much.
+3752|It's not much of a thank-you, but I'll give you the recipe for my specialty.
+3753|You should try making it at least once.
+3754|It's so good, I guarantee it'll knock your socks off!
+3755|Oh, it's you! How are things? Have you been making Miso Mackerel?
+3756|I must say, this village is terribly run-down...
+3757|I don't suppose I'll find anything I want here.
+3758|But never mind that...
+3759|Got {v1} x6? I'll buy the lot for 300 gold.

@@ -1,0 +1,80 @@
+5760|Let me see... If there's one thing I can tell you...
+5761|...it's "Hang in there!" Yes, that's about it.
+5762|Your life still has a long way to go, so don't lose heart!
+5763|Oh. Today looks like a perfectly average day. How dull...
+5764|Ah... No, never mind. I'm glad it isn't a bad one.
+5765|My, my. Your luck seems to be on the rise.
+5766|At this rate, you may soon be in top form!
+5767|That said, if you let it go to your head, you'll soon trip up...
+5768|...so do be careful.
+5769|My, my, what a shame. Well, another time, then.
+5770|Whoa-oa-oa! I'm all numb and tingly! Just kidding!
+5771|You guys had better watch out for {x06}Paralysis{x01}.
+5772|When you're Paralyzed, an icon shows up above your HP gauge.
+5773|Then, during battle, you'll sometimes seize up...
+5774|...and you won't be able to do anything.
+5775|You can cure it with magic or items, and Ex Skills can prevent it, too.
+5776|It also wears off on its own after a while, or when the battle ends.
+5777|You want to hear about KeroCard battle?
+5778|What do you want to know?
+5779|What's KeroCard battle?
+5780|What are the battle rules?
+5781|Other
+5782|What's a KeroCard battler?
+5783|What's a KeroCard vending machine?
+5784|What's a KeroCard practice machine?
+5785|Never mind
+5786|KeroCard battle is a game you play with these KeroCards.
+5787|There are two kinds of KeroCards: character cards and item cards.
+5788|You use them to fight, but...
+5789|...how many you can use depends on the rules, so watch out.
+5790|Now, here's the most important thing about KeroCards...
+5791|Besides HP and MP, they have {x06}types{x01}: rock, scissors, and paper.
+5792|It works just like the hand game. The damage you deal depends on who wins the matchup.
+5793|If your type beats your opponent's, you deal more damage.
+5794|If it loses to theirs, you deal less.
+5795|Oh, right! You can tell the type from the picture at the bottom right of the KeroCard.
+5796|You have to think about the KeroCard's type, not just its HP and MP.
+5797|So in a battle, it's really hard to decide what to play!
+5798|Even a weak KeroCard might win, depending on the other card's type!
+5799|Oh, and if you lose to your opponent...
+5800|...they get to take one of your KeroCards.
+5801|But on the other hand...
+5802|If you win, you get to take one KeroCard from them.
+5803|That's what we call {x06}Card Forfeit{x01}.
+5804|Oh, that's right! This is important, too.
+5805|In battle, you can {x06}Give Up{x01}.
+5806|When you don't want to keep fighting a KeroCard battle...
+5807|{x06}Press START{x01} and you can {x06}Give Up{x01}.
+5808|But if you do give up, there's a penalty. You have to hand over 1 character card...
+5809|...to your opponent, no matter what. So be careful.
+5810|And you can only do it when it's set to {x06}Give Up: On{x01}, so keep that in mind.
+5811|KeroCard Battle has {x06}1 vs 1{x01}, {x06}3 vs 3{x01}, and {x06}Knockout{x01}.
+5812|Those are the three kinds of rules.
+5813|In 1 vs 1, you fight with a single KeroCard.
+5814|Whoever runs out of HP or MP first loses.
+5815|In 3 vs 3, you use three KeroCards, and each one fights one round.
+5816|The first to win two rounds is the winner!
+5817|And in Knockout, you keep on battling...
+5818|...until one side is out of KeroCards.
+5819|That means {x06}people who play KeroCard battle{x01}.
+5820|They seem to be all over the place, so if you spot someone who looks the part...
+5821|...try talking to them.
+5822|I bet they'll take the hint and challenge you to a battle!
+5823|The KeroCard vending machine is the one right next to me.
+5824|You'll find them in all sorts of towns, so when you see one, try buying some.
+5825|Rumor has it that different towns sell different KeroCards.
+5826|You might even get your hands on a super strong KeroCard!
+5827|A KeroCard practice machine lets you play KeroCard battle against the computer.
+5828|When you get a new KeroCard, or you want to test your skills...
+5829|...try having a battle on one.
+5830|On a practice machine, you can choose the rules and how strong your opponent is.
+5831|Plus, even if you lose, you don't have to give up any KeroCards.
+5832|And of course, you're allowed to Give Up. So it's super handy!
+5833|Oh, right! KeroCard practice machines are often found inside shops...
+5834|...so go and take a look sometime.
+5835|Is there anything else you want to know?
+5836|Yes
+5837|No, that's all
+5838|What do you want to know?
+5839|Okay, good luck out there!

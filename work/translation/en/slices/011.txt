@@ -1,0 +1,80 @@
+880|We shall not flee. We shall meet it head-on! Now, let us go!
+881|D-Did we get it?!
+882|At last, I am freed from this torment... Oooooooooooooooh...!
+883|Gero! Master Vinter! Now the town's curse will be lifted too, sir!
+884|...No, this one's a dud. The town's curse hasn't been lifted yet.
+885|Huh...? N-No way...
+886|This place is more like a relay point for the curse. The real culprit's somewhere else.
+887|Huh? Let me see that for a second!
+888|...I knew it.
+889|What is it, sir?
+890|On Kururu's map here, there's a mark in the northern waters, right?
+891|Yeah, that shows where the next piece of legendary gear is.
+892|Lots of ships have met a mysterious end in those waters since long ago.
+893|They call it the {x03}Cursed Sea{x01}. It's a terrifying place...!
+894|A curse that won't lift, legendary gear... and mysterious waters. Something smells fishy.
+895|Hey, Captain, this just might be what I think it is. The cause of the curse is...
+896|The legendary gear, and those three!
+897|They did say they'd use this world's power to protect the Demon King's seal...
+898|Let's go talk to the Captain right away, sir!
+899|Event after the boss battle.
+900|We can't find the {v1} anywhere...
+901|We should've asked for more details about what it looks like, sir.
+902|Nah, I looked it up. It's a white flower that blooms on the water's surface. I know that much...
+903|We've searched this hard and found nothing. Could be it's gone extinct...
+904|Hey, isn't that it?!
+905|Yeah, this is it, no doubt about it.
+906|Thank goodness! Let's pick it right away and get back to Momocchi...
+907|Everyone, be on your guard!
+908|GRRRRROOOAAAAH!!
+909|So this is what's been eating up all the {v1}.
+910|Then let's take care of the monster while we're at it!
+911|It startled me, popping out like that, sir.
+912|But now I hope lots of {v1} will grow here again.
+913|Let's hurry up and pick it, then go home!
+914|Got the {v1}!
+915|It took a bit of work, but we got it safe and sound, sir!
+916|Then let's have Momoel make the {v1} for us!
+917|Corporal! Let's go after that woman, quick!
+918|Tamama! Let's go after that woman, quick!
+919|Wow, I can still breathe just fine! The mermaid's blessing is amazing!
+920|Then, Keroro Platoon, into the {x03}Cursed Sea{x01}! Chaaarge!
+921|Our savior, now it is our turn to save you.
+922|Script for after the battle with Ilinx.
+923|Wh-What is that, sir?!
+924|Wh-What the heck is that?!
+925|Tamaaaaaaa!!
+926|Mr. Sergeant?! Everybody?! Where are you?!
+927|Looks like they got swept off somewhere. I just hope they're safe...
+928|Ohhh ho ho ho! You there, the red one and the black one!
+929|Shouldn't you be more worried about yourselves right now?
+930|You...! So that was your doing!
+931|How dare you do that to Mr. Sergeant!
+932|And you sink like a stone, so how come you're okay down here, HUH?!
+933|With Mimicry's power on loan, being underwater is nothing to me!
+934|Now, it won't go like last time! This place will be your grave!
+935|Tch, all I managed was to buy some time! Still, this really burns me up...
+936|To think that I'd lose to just the two of you...
+937|Oh, fine! I'll leave it to my sisters!
+938|Hold it, you!
+939|Her sisters? What did she mean by that?
+940|No idea. But let's get after her before we lose sight of her!
+941|What an awful experience that was, sir.
+942|That's strange... And we've got the {v1}, too.
+943|I do hope that Sir Giroro and Sir Tamama are safe as well...
+944|Their life signs are normal. They're probably fine.
+945|Then let's move on while we look for the two of them, sir.
+946|Script for after the battle with Mimicry.
+947|Gero! Is that...?
+948|A treasure chest, right when Private Tamama and Giroro aren't here! What luck!
+949|Our shares go up automatically, sir! And it looks like a rare item chest, too!
+950|Wh-What's going on, sir?! Geroooh?!
+951|Captain?! Sir Vinter?!
+952|Tch... Looks like it was a trap. Look over there.
+953|Honestly, you're such dummies! Anyone normal would be suspicious of a chest like thaaat!
+954|You are...
+955|They can't match our teamwork, so they plan to split us up and fight us that way.
+956|You really get it, yellow one! I don't mind that kind of thinking at aaall.
+957|And so, I'm going to have you guys disappear right here!
+958|Ku ku kuuu. Well now, think we'll disappear that easily?
+959|Hmph! You can act tough all you like, but it ends here! Now, let's get started!!

@@ -1,0 +1,80 @@
+1040|Oh? So you passed the trial... You lot are better than you look.
+1041|Aaah, I'm being blown away... Blown awaaay... Aaah...
+1042|S-Sergeant Major Kururu!
+1043|Wh-Whoa, what is this?! This wind is...
+1044|It's super windy! Mr. Sergeant, do we really have to go through this?
+1045|That we do.
+1046|There's no other way forward.
+1047|So let's tough it out, Private Tamama!
+1048|Okaaay!
+1049|They said we'd know what the trial was once we got here, but...
+1050|We must stay on our guard. There is no telling what may happen, or when...
+1051|Looks like that's it, right over there.
+1052|D-D-Don't tell me... We have to fight THAT?!
+1053|Every single one of them has fought something like this? Elves are amazing.
+1054|Father always says never to make enemies of the elves. Now I see why.
+1055|GRRROOOAAAARRR!!
+1056|Princess Summer! Get back!
+1057|Not bad at all, you guys!
+1058|Th-This was nothing. We could do it before breakfast.
+1059|So we can call the Sacred Bird with this {v1}?
+1060|Let's give it a try right now, sir!
+1061|They played the {v1}!
+1062|The Sacred Bird looks kinda happy, too!
+1063|Honored Sacred Bird, we are in your care.
+1064|The Keroro Platoon sets its sights on the last of the legendary gear!
+1065|Next stop, the {x03}Town of Learning{x01}! We'll be there in a single flight, sir!
+1066|Gerooooooohhh!!
+1067|Gyaaaaaaaahhh!!
+1068|Kuuu ku ku ku...
+1069|...Alas.
+1070|Wow! I can't believe it! The fog's clearing right up!
+1071|That's the {x03}Elven Forest{x01} for you. It's so mystical...
+1072|Come, let us press on.
+1073|Gero... Do we have to start over?
+1074|Let those without wisdom show their strength!
+1075|This is a sacred place, home to the Sacred Bird and the elves.
+1076|Those without wisdom, begone!
+1077|Gero... But we'd like to meet the Sacred Bird...
+1078|Hmm... Then do you see the two elves further in?
+1079|One guards the right exit. The other guards the wrong one.
+1080|Question them, and work out which exit is the right one.
+1081|One is the Honest Elf, who never lies. The other is the Liar Elf, who only lies.
+1082|Think carefully about what to ask to find the right exit.
+1083|He's so full of himself! Let's get it right and stroll straight on through!
+1084|Get this one right, and there are still two more exits to come. Do rack your brains.
+1085|Um... Did you want something from me?
+1086|Which exit would your friend pick?
+1087|Is the exit ahead the right one?
+1088|Isn't the elf at the gate a jerk?
+1089|Which one would he say is right? The left one, of course.
+1090|Is the exit ahead the right one? Yes, of course it's the real exit.
+1091|The elf at the entrance is a jerk? How dare you say that about the man I admire!
+1092|You won't find a nicer elf anywhere! Truly, he's the greatest!
+1093|Just between us, he's going to be our next mayor. He even has a fan club!
+1094|Hm? Do you need something?
+1095|Which one would she say is right? The left one, naturally.
+1096|Is the exit ahead the right one? Well, sure it is.
+1097|Is the elf at the entrance a jerk? Yeah, I can't stand him either!
+1098|The two inside guard the right exit and the wrong exit.
+1099|Blessings upon the wise!
+1100|We did it! Let's keep it up and get the next one right, too!
+1101|Oh. Looks like we start over until we get it right.
+1102|Th-There it is! The second gate, sir!
+1103|All right! Let's get this one right and breeze on through!
+1104|This time, there are three exits and three elves.
+1105|The Honest Elf is standing in front of the right exit.
+1106|The Honest Elf always tells the truth. The Liar Elf always lies.
+1107|And watch out, because there's one more: the Random Elf.
+1108|The Random Elf goes by whim and says any old thing.
+1109|Listen carefully to all three, and find the right exit.
+1110|Me? No, no. I'm not the Liar Elf.
+1111|Me? That's right, I'm the Random Elf!
+1112|Me? I'm not the Honest Elf.
+1113|Me? Heh heh... You got me. Yes, I'm the Honest Elf.
+1114|Yes, I'm the Random Elf! ...Huh? Or was I the Liar Elf?
+1115|Remember, the Honest Elf is standing in front of the right exit.
+1116|Looks like we can't get out unless we pick the right gate.
+1117|We did it, sir! We've cleared every last gate!
+1118|This is the last gate! Okay, let's get fired up!
+1119|Bring it on!

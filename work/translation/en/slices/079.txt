@@ -1,0 +1,80 @@
+6320|Do that, and you can quickly dodge enemy attacks.
+6321|An adventurer taught me that the other day. Was it any help?
+6322|Got {v1} x6? I'll give you 500 gold for the lot.
+6323|Got {v1} x6? I'll buy the lot for 900 gold.
+6324|Got 500 gold!
+6325|Got 900 gold!
+6326|Oh? What's the matter? If you want to pass the test...
+6327|...go to {x03}Sun Mountain{x01}, home of the Sacred Bird, get its egg...
+6328|...and bring it back to me.
+6329|{x03}Sun Mountain{x01} is to the southeast of here.
+6330|What a racket. Volunteer army or whatever it is...
+6331|If they want to go mage hunting, they can do it without me.
+6332|Oh? The mage was defeated, you say? Well, it's no business of mine.
+6333|Heard the news? They've formed a volunteer army to fight the mage.
+6334|And they say the one in charge is a woman. A real tomboy, apparently...
+6335|I have my doubts she can actually beat the mage.
+6336|Wow, that tomboy's not bad. She really went and beat the mage.
+6337|Hey, I hear there's a woman around here lately who's awfully good with a sword.
+6338|Heard anything about her? I'd love to have a match with her.
+6339|Hmm. So the one who beat the mage was that skilled swordswoman.
+6340|Haha! Thinking they can beat that mage... The volunteer army's lost it.
+6341|Their leader may be strong and smart, but come on, she's a woman.
+6342|They're just marching off to die.
+6343|Can't believe they beat the mage.
+6344|......Guess you shouldn't underestimate someone just 'cause she's a woman.
+6345|Hm? What? I'm not joining any volunteer army.
+6346|Damn... If they were gonna beat the mage, I should've joined up too...
+6347|Yo, haven't seen your face around here. New, are ya?
+6348|Don't push yourself too hard, Princess. If things get dangerous, run for it.
+6349|First thing to think about is your own survival. Don't you forget it.
+6350|Yo, looks like you came back alive. That's what counts.
+6351|What? Sizing up your opponent is a skill every adventurer needs.
+6352|I won't say much. ......Take care of the princess for us.
+6353|Can't believe you beat the mage before the main force even got there.
+6354|Hey, how about a 1 vs 1 KeroCard battle with me?
+6355|Oh, right, and there's no giving up. How about it?
+6356|...I see. Give me a shout if you feel like it.
+6357|All right! Let's go!
+6358|...Whoa, I like your spirit, but you don't have any KeroCards.
+6359|Buy some KeroCards and let's battle again.
+6360|Hey, you guys are pretty good. Play with me again when you've got the time.
+6361|Heh... You've still got... a ways to go. Let's go at it again. Thanks.
+6362|Meow?
+6363|Eeeek!
+6364|Awawawa... I-I'm so sorryyy!
+6365|Ohhh, I tripped again and spilled water on a customer...
+6366|Welcome. It's 50 gold a night.
+6367|Yo, sleep well? Let's give it our all today, too!
+6368|Ouch, looks like you're short. Well, it happens to everybody.
+6369|Just don't overdo it, okay? No good if you drop dead on the road.
+6370|Welcome. If you want a room, talk to the fella next to me.
+6371|Oh, right. I'd better tell you lot too, just in case.
+6372|We haven't got any heroes, warriors, priests, or mages here.
+6373|People keep asking me that lately. Is it some kind of prank, or what...?
+6374|It's a real headache, I tell you.
+6375|Yo, how's it going?
+6376|Hm? You guys come looking for work, too?
+6377|Then I've got just the thing.
+6378|3 {v1}, 8 {v2}.
+6379|I've got a job gathering those. The reward is {v1}.
+6380|So? Want to take it?
+6381|Raring to go, huh? All right, I'm counting on you.
+6382|Hm? You sure? Well, I don't mind, but...
+6383|Eh, come back whenever you feel like it.
+6384|The job you've got right now...
+6385|...is to gather those. You're a pro, so I'm counting on you.
+6386|3 {v1}, 8 {v2}.
+6387|Oh, just what was ordered. Here you go. Your reward: {v1}.
+6388|You're pretty good. I'll be counting on you next time, too.
+6389|Yo, got a job for you. This one looks like it'll take a bit of work.
+6390|5 {v1}, 7 {v2}.
+6391|5 {v1}.
+6392|They want you to go and get those. The reward is {v1}.
+6393|Oh, you'll do it? Good, good.
+6394|All right, it's all yours.
+6395|I see... I thought you guys would've taken it...
+6396|Well, take it whenever you feel like it.
+6397|...is to gather those. It'll be a pain, but can I count on you?
+6398|Yo, how's the job going? Making good progress?
+6399|5 {v1}, 7 {v2}.

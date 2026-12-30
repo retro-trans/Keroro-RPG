@@ -1,0 +1,80 @@
+7120|Oh, he's really just asleep. Thank goodness.
+7121|B-But with the town in this state, it will surely become a serious matter in time...
+7122|Yeah... The hometown I wanted to show you around isn't like this, Sergeant...
+7123|Vinter...
+7124|If it's cursed, all we have to do is break that curse, sir!
+7125|That's right! The Keroro Platoon can wipe out a curse like this in one shot!
+7126|To do so, we have no choice but to search out the cause of the curse.
+7127|Riiight! To save Vinter's hometown, Keroro Platoon, move out!
+7128|Come on, Vinter! You're coming with us, sir!
+7129|Yeah! Thanks, Sergeant!
+7130|Then let's start by asking around town.
+7131|Oh! Vinter! Welcome home!
+7132|Hey, hey, let's go to the {x03}Ghost Manor{x01} right now! Let's go exploring again!
+7133|Everybody's shut up inside their houses, and I'm super bored.
+7134|Hmm, I'm sorry.
+7135|I've got something to take care of, so I don't think I can play with you.
+7136|Oh, okay... Then play with me when you're not busy, Vinter!
+7137|Hey, Sergeant, let's go and see the {x03}Ghost Manor{x01} later.
+7138|Gero? Where exactly is this {x03}Ghost Manor{x01}, Vinter?
+7139|It's southwest of this {x03}Port Town{x01}.
+7140|Ku ku kuuu... All right, Captain, let's go check it out.
+7141|What?! You got rid of the ghost, but the curse on the town won't lift?!
+7142|Yeah, but still... That's no reason to go to the {x03}Cursed Sea{x01}...
+7143|It's the only place where we might find a clue to breaking the curse, sir.
+7144|To save Vinter's hometown, huh...? All right! I like it!
+7145|That's the Sergeant for ya! You're just the man I took ya for! I'm with ya all the way!
+7146|Gero, we really appreciate it, Captain, sir!
+7147|Don't mention it! If that's how it is, I've got an idea. Ever heard of {v1}?
+7148|{v1}?!
+7149|It's a treasure. Long as you've got it, no trouble at sea can come near ya.
+7150|They say only mermaids can make it, so it's real precious stuff...
+7151|Then we can just ask Momocchi! She's a mermaid!
+7152|Good point, sir! Then let's head straight for {x03}Mermaid Cove{x01}! Move ooout!
+7153|The curse is completely gone, and the town's back to its old peaceful self, sir.
+7154|Yeah, thank you! It's all thanks to you guys, Sergeant!
+7155|Captain, I've found out where the last piece of legendary gear is.
+7156|It's to the north of the place where we met Princess Summer before.
+7157|I see... You're going already. I want to stay with you forever, Sergeant, but...
+7158|I want to see lots and lots more of the mysteries of the sea on the Captain's ship.
+7159|Doing what you want to do is the best thing of all, Vinter, sir.
+7160|We'll come back and visit again someday!
+7161|You'd better! It's a promise! Oh yeah, take this!
+7162|Received {v1} from Vinter!
+7163|Vinter's Support has been added!
+7164|Gero, thank you so much, sir! I'll treasure it, Vinter!
+7165|So, Sergeant, you're headin' back to the world above, right? I've got a great idea for that.
+7166|Gero... I'm getting another baaad feeling about this...
+7167|It won't turn out like last time, so relax!
+7168|Right, I'll go get the ship ready. When you're all set, give me a shout.
+7169|Yo! There ya are, Sergeant! Is your heart ready for this?
+7170|My... My heart...? Why would my heart need to be ready, sir?
+7171|Maybe he means saying goodbye to Vinter and all that?
+7172|All set, sir!
+7173|Not yet, sir!
+7174|Gero, so that's what you meant! In that case, I'm all set, sir!
+7175|Is that so? Then we're settin' sail!
+7176|Gero, in that case, I'm not quite ready to part just yet, sir.
+7177|Is that so? Then give me another shout when you're ready.
+7178|Phew... Say, that money just now... Could you pretend you never saw it?
+7179|That's my secret stash. I've been saving it up behind my wife's back.
+7180|So could you keep it a secret? Please? I'll make it worth your while.
+7181|Keep it a secret
+7182|Tell his wife
+7183|Thank you! Here, please take this.
+7184|Really, thank you so much! See you!
+7185|No, you can't...! C-Come on, won't you keep quiet about it?
+7186|I've spent five years scrimping on my tiny allowance to save that up bit by bit.
+7187|Come on, please! I'm begging you!!
+7188|Keep his secret
+7189|Flatly refuse
+7190|I see... Ahh... My secret stash... My... My...
+7191|*Yaaawn*... Ahh... Welcome... to {x03}Port Town{x01}...
+7192|Hm? Is that you, Vinter? Welcome back... Ahh... You seem to be all right...
+7193|That's good... *Yaaawn*...
+7194|Welcome to {x03}Port Town{x01}. Take your time and enjoy yourself.
+7195|I'm hopeless... No matter what I do, I'm just no good...
+7196|Right now, I don't even have the guts to jump in the sea... Ahh... I'm such a failure...
+7197|Even in a failure of a life, good things can happen as long as you're alive!
+7198|All right! Adventure, adventure! Where should I go today?
+7199|........................

@@ -1,0 +1,80 @@
+7840|...and 12 {v1}. Hurry it up, will you?
+7841|{v1} x4 / {v2} x3
+7842|{v1} x12
+7843|Here's your reward. Hurry up and take it.
+7844|Bye.
+7845|Got that? You'd better come and help me.
+7846|Hey, you. You've got nothing to do today, either, right?
+7847|8 {v1} and 13 {v2}...
+7848|...and 3 {v1} and 4 {v2}.
+7849|That's nothing for you, right? Come on, hurry up and go.
+7850|Oh? Did you gather them already? ......No, you didn't. What do you think you're doing?
+7851|What are you doing? Hurry it up. I'm getting tired of waiting.
+7852|{v1} x8 / {v2} x13
+7853|{v1} x3 / {v2} x4
+7854|Now I can do that experiment...! Thank you!
+7855|Ah... Ahem. Here... This is your reward.
+7856|Bye!
+7857|I don't need your help with anything anymore.
+7858|I'm busy getting ready for my experiment.
+7859|So go away, okay?!
+7860|The experiment is going well. I don't need your help anymore.
+7861|You're in the way, so shoo!
+7862|Do not speak to me! You are disturbing my research!!
+7863|My new medicine is almost done. When it's ready, be sure to come and drink it!
+7864|Hmm... Why won't anyone drink this dazzling fruit of my experiments...?
+7865|Tama?! Wh-What a color... It looks really, really nasty...
+7866|Hmm... This is quite something... Even I'd rather pass...
+7867|That's one funky color. Kuuu ku ku ku.
+7868|It's like, "What kind of penalty game is this?"...
+7869|Why not try changing how it looks?
+7870|If it looked delicious, that might improve matters somewhat.
+7871|Okay, I'll give it a shot! Wait right there!
+7872|There, how's that? It's orange now. Doesn't it look delicious?
+7873|It looks yummy, just like orange juice!
+7874|I see, I see! Then why don't you all try some?
+7875|I-I'll have to pass, sir. It is the fruit of YOUR hard work, after all...
+7876|Yeah. Someone far more worthy than us should be the one to drink it.
+7877|No! You helped me, and that's exactly why I want you to drink it!
+7878|I'll pass.
+7879|I don't wanna, either.
+7880|I, too, must respectfully decline.
+7881|More to the point, have you tried it yourself?
+7882|Of course I have!
+7883|But I can't tell if it really works on me, so I wanted to test it on somebody else♪
+7884|It's only a nutritional tonic, so it's perfectly safe! So here! Down the hatch!!
+7885|M-Me, sir...?
+7886|Good luck, Keroro.
+7887|You're so cool, Mr. Sergeant!
+7888|Go for it, rising star of the Keron Army.
+7889|To step forward and drink it of your own accord... I would expect no less of you, Captain.
+7890|Gero... My escape routes are all gone...
+7891|It can't be helped, sir.
+7892|It's time to show you what your captain is made of!
+7893|Keroro, launching!
+7894|Gulp...
+7895|Urk...!!
+7896|Mr. Sergeaaaaaant!!
+7897|It was a noble sacrifice...
+7898|Mr. Sergeant...
+7899|Keroro...
+7900|Captain... It was short, but it was nice knowin' ya.
+7901|Keroro, we have taken up your cause. We will see it through.
+7902|So rest easy...
+7903|Hey! Don't go killing me off, sir!
+7904|Whew... The awful taste really gave me a shock.
+7905|I'm sorry.
+7906|I was so hung up on how it looked, I never gave a thought to the taste.
+7907|But you got your strength back, right?
+7908|Gero? Now that you mention it, my body does feel lighter somehow...
+7909|I'm glad. That proves it works.
+7910|Thank you. Here's a small token of my thanks. Please take it.
+7911|If something else comes up, help me out again! See you.
+7912|If something else comes up, help me out again.
+7913|The Road to Idol Stardom
+7914|The History of the Town of Learning
+7915|The Reverse-Lookup Cooking Dictionary: Now You, Too, Can Be a Master Cook!
+7916|On the Elements of the World
+7917|The Illustrated Encyclopedia of World Mysteries
+7918|My Diary
+7919|Physics in One Minute

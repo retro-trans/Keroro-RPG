@@ -1,0 +1,80 @@
+4480|Ah, well, who cares!
+4481|Pwah! Nothin' beats the booze in this place!
+4482|Don't think you can beat me in a drinking contest!
+4483|Hah! Who says I'm gonna lose to a little missy like you?
+4484|You've got guts. I'm not losing to you!!
+4485|They call me the bottomless pit! Just watch me drink!!
+4486|Hmph! Don't you underestimate me!
+4487|...Can't a guy drink alone in peace once in a while...?
+4488|People cleared out, and just when I thought I'd get some quiet...
+4489|...now it's a cat...
+4490|Meooow ♪
+4491|Yo! There's our guests! What took ya so long? Come on, let's eat!
+4492|They seized the ship? ...No...way...
+4493|Ya sure took your time, Sergeant! Come on, all of you, hurry up and order!
+4494|If they take the ship, where are we supposed to live from now on...?
+4495|The Captain's waitin' for ya. Go on, hurry up and see him!
+4496|I never knew the Captain had that much debt...
+4497|Never mind that. What're we gonna do about the ship...?
+4498|Heh heh... Sergeaaant. Havin' fun?
+4499|Hey, hey... Take our ship away, and what does that make us...?
+4500|Gah ha ha ha! Hey, are ya eatin'?!
+4501|The Captain's ship... To think a little girl like that took it...
+4502|But ship or no ship, I'll follow the Captain anywhere.
+4503|Are you ready to order?
+4504|I'm happy the Captain and his crew come here to drink so often...
+4505|...but cleaning up after them is such a pain.
+4506|Welcome. Enjoy yourselves to your heart's content.
+4507|I feel for the Captain, but he did bring it on himself...
+4508|Welcome.
+4509|Hand over {v1}?
+4510|Hm? A package from Moana, you say?
+4511|Handed over {v1}!
+4512|Ah, that's what I ordered! Thanks for bringing it to me.
+4513|I'll write you a receipt, so hang on just a minute.
+4514|...There, all done. Now, give this to Moana for me.
+4515|Mmm hmm! Welcooome! Enjoy yourself, now!
+4516|Honestly, that man... Wandering around all day, every day. Doesn't he ever get tired of it...?
+4517|You know what? When I grow up, I'm gonna be just like Moana!
+4518|And then I'll make life easy for Mommy and Daddy!
+4519|Captain Frog, today's the day you pay back your debts!
+4520|Wh-Whaaat?! A-All hands, retreeeat!!
+4521|Get back heeere!!
+4522|When I grow up, I'm gonna go to sea like Captain Frog!
+4523|And then I'm gonna be a super cool pirate!
+4524|What's this? You kids don't even know how to run in battle?
+4525|Press the same direction twice, quickly, and you'll run.
+4526|It's very handy when you want to close in on an enemy fast. Give it a try.
+4527|Hee hee... So, how about a 3 vs 3 KeroCard battle with me?
+4528|Oh my, what a pity.
+4529|Oh my, you don't have any KeroCards? Then please don't say yes.
+4530|Oh, it looks like I lost... Hee hee. But I did have fun.
+4531|Thank you. Play with me again, won't you?
+4532|Hee hee... That was fun. Thank you.
+4533|KeroCards... You have them...? 3 vs 1... Knockout battle...
+4534|...Why are you here? Did you come to fight again?
+4535|Then it's 3 vs 1... Knockout battle...
+4536|So, what do you say?
+4537|I see... Come if you feel like it...
+4538|You don't have... KeroCards... Can't...battle...
+4539|Um... Once you've collected some KeroCards, please come and see us again.
+4540|I see... I lose... If you want to fight again... come back...
+4541|Too easy... I'll...take you on again... Get stronger...
+4542|Yo, heading for some town? Or are you getting off the ship?
+4543|Go to another town
+4544|Get off the ship
+4545|Don't go anywhere
+4546|Where are you headed?
+4547|City of Water
+4548|Never mind
+4549|Town of Joy
+4550|Setting error (boarding location
+4551|Port Town
+4552|All clear! Leave the lookout to me!
+4553|Lady Moana has gone to the City of Water for a business meeting, sir.
+4554|I believe you'll find Lady Moana in the captain's cabin, sir.
+4555|Ummm, if you like, wanna have a 3 vs 3 KeroCard battle with meee?
+4556|Awww, come ooon! Geez, you're such a meanie!
+4557|Huh? What do you mean, you don't have any KeroCards?! Geez!
+4558|Huh?! Whaaat?! What kind of trick did you pull?!
+4559|Tee hee! I wiiin! Come play with me again, okaaay?

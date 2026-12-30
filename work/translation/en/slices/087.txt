@@ -1,0 +1,80 @@
+6960|Still, I must say, you really are the spitting image of my old man...
+6961|Especially that smooth, shiny look. It's just like him...
+6962|Oh? What's this? I thought it was Sannojo, but it's someone else.
+6963|If you lot have time on your hands, won't you keep me company and chat a while?
+6964|Ohh, well now, that's very kind. You don't see that in young folks these days.
+6965|Let's see... What shall I talk about? Hmm... Now that it comes to it...
+6966|...I can't think of a thing. That's enough, you can go now.
+6967|Sorry about that.
+6968|Bah, what a stingy bunch. I'll just sit here quietly and wait for Sannojo.
+6969|Now then, what story shall I tell that boy today?
+6970|Is Sannojo still not here...?
+6971|Ohh, Sannojo, good of you to come. Hm? What, are you going out?
+6972|Hmm, then it can't be helped. Take care on the road, now.
+6973|I'm so bored. Won't Sannojo come by...?
+6974|Are you folks traveling too? This {x03}Castle Town{x01} is so big, it's amazing!
+6975|Me? I come from the {x03}Forlorn Village{x01}, southeast of this town.
+6976|Everybody in the village asked me to buy KeroCards for them, you see.
+6977|...But never mind that. If you ever happen to pass near the village...
+6978|...you should stop by. It's a nice, peaceful place.
+6979|If you ever happen to pass near the {x03}Forlorn Village{x01}...
+6980|Oh? It's rare for folks to come from outside. This is the {x03}Forlorn Village{x01}.
+6981|Eh...? What's that you're saying? I can't hear a word of it...
+6982|Never mind that! If you've got KeroCards, it's a 3 vs 3 battle!
+6983|No items, of course. And I won't take no for an answer!
+6984|Bah! Young folks these days have no competitive spirit...
+6985|Good heavens... You haven't got any KeroCards...?
+6986|Bring some along and we'll battle.
+6987|Hmm... So KeroCards like these just aren't good enough to win...
+6988|Now my collection's going to grow and grow!
+6989|Mister, if you've got KeroCards, will you battle me?
+6990|How about 3 vs 3? How about it, how about it?
+6991|Awww... I thought I'd get to see some KeroCards I've never seen before...
+6992|You came from outside, but you don't have any KeroCards, mister...
+6993|I'm not gonna lose next time!
+6994|Yaaay! Thanks for the KeroCard, mister!
+6995|Whoa! You there! It must be fate that we've met!
+6996|A 3 vs 3 KeroCard battle, with no giving up!
+6997|Haha, so we meet again! 3 vs 3! Let's battle!
+6998|I see... That's a real shame, but I've got a feeling we'll meet again, so I'll live.
+6999|...Wait, huh? You guys don't have any KeroCards.
+7000|Well, that killed the mood... Once you've bought some KeroCards, let's battle.
+7001|Maybe I just had bad luck... I won't lose next time!
+7002|Ohh! I didn't think I could win! Lucky me! Thanks!
+7003|Well, fancy meeting you lot here.
+7004|You look to be as reckless as ever, but take care of yourselves.
+7005|Everyone's been going on and on about KeroCards lately...
+7006|Are they really that much fun?
+7007|Hey, ever heard of a {x06}Just Guard{x01}?
+7008|If you time your guard for the exact moment an enemy's attack hits...
+7009|...you take less damage, and you can get moving again right away.
+7010|If you think you can pull it off, give it a try sometime.
+7011|Got {v1} x6? I'll give you 1,200 gold for the lot.
+7012|Got {v1} x6? I'll buy the lot for 1,800 gold.
+7013|6 Leather Gloves
+7014|6 Leather Boots
+7015|Got 1,200 gold!
+7016|Got 1,800 gold!
+7017|Welcome. It's 80 gold a night.
+7018|Did you have a good rest? Then off you go, and take care.
+7019|Hmm, I'd like to let you stay, but I just can't do it for that.
+7020|Hm? You sure? All right, then. Be careful not to collapse out there.
+7021|Oh, haven't seen your faces around here. Did you come from outside?
+7022|Then you've got KeroCards, haven't you?
+7023|In that case, let's you and me have a 1 vs 2 Knockout battle!
+7024|You're the 1 and I'm the 2, of course. Oh, and by the way, no items.
+7025|Well, how about it?
+7026|What? Oh, come on, just a little one won't hurt.
+7027|Oh dear... You didn't have any KeroCards?
+7028|Well, then there's no point even talking... Bring some along and let's battle.
+7029|Oh dear, I lost. You folks are strong!
+7030|Do battle me again. Bye now.
+7031|I win! Let's battle again sometime.
+7032|Say, do you have any KeroCards?
+7033|If you do, how about a 3 vs 3 Knockout battle with no giving up?
+7034|Oh my, too bad. Let's battle the next time we meet, then.
+7035|Oh? You folks didn't have any KeroCards.
+7036|I jumped to conclusions. I'm sorry.
+7037|Oh... So I lost. But that's fine. Let's battle again, okay?
+7038|Heehee! I'll be taking your KeroCard. Let's play again!
+7039|If you lot have KeroCards, won't you give me a 1 vs 1 battle?

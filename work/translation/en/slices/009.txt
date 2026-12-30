@@ -1,0 +1,80 @@
+720|You know, maybe...
+721|...the first trial means that you mustn't run in front of the gods.
+722|Don't get it wrong, okay? Go in the order {x06}I-Ro-Ha-Ni-Ho-He-To{x01}.
+723|The area load script has been loaded.
+724|Feels like the mood in here's changed.
+725|This is the site of the second trial, the Path of Words.
+726|You go in the order {x06}I-Ro-Ha-Ni-Ho-He-To{x01}.
+727|You can't make a mistake or turn back, so be careful.
+728|Roger that, sir!
+729|Looks like the mood's changed a bit again.
+730|This is the site of the last trial, the Path of Courage.
+731|It tests your courage to face what can't be seen, and a heart that won't give in to greed.
+732|What is it that can't be seen? What is a heart that won't give in to greed?
+733|Think it over carefully, okay?
+734|Never mind the unseen, not giving in to greed sounds like a tall order for the Sergeant.
+735|That's not true at all, sir! Now, let's go!
+736|Maybe...
+737|...we should walk so that the treasure chest is directly behind us.
+738|The flags have been initialized.
+739|Ah...! Over there! What are those three up to, sir?!
+740|Oh, geez! Right when it matters most! Leave this to me, sisters!
+741|We're gathering the earth's energy to strengthen the Demon King's seal, so butt out!
+742|Can't do that. We've got our own reasons for being here.
+743|Then I'll just have to make you do as I say!
+744|Come on out! Golem, sweetie!
+745|GO GO GO GO GO GO GO GAAAAAH!!
+746|Gero! Everyone, be careful!
+747|It can't be helped. In that case, we shall at least take the power of the earth... Hyah!
+748|Ohhh ho ho ho! This is one thing we won't hand over!
+749|See ya! Buh-bye!
+750|Gero! Geroooooh!!
+751|What just happened?
+752|I'm not picking them up anywhere nearby. Looks like they gathered the power and took off.
+753|But it looks like we can at least get the legendary gear.
+754|Got the {v1}, one of the six pieces of legendary gear!
+755|So, Sir Sannojo, about this Proof of Lordship...
+756|Oh, that's all right. It's up there on that altar, just like it should be...
+757|Sannojo got the Proof of Lordship!
+758|I show this to my old man and the elders, and that's it for the coming-of-age rite.
+759|Well, let's go home.
+760|The message has been loaded.
+761|Looks like bingo. I'm picking up some real strong curse waves here.
+762|So this mansion is the cause of the curse?
+763|Yeah... At the very least, there's definitely something here.
+764|For Sir Vinter's sake as well, we shall find the cause of the curse without fail!
+765|Wh-What was that just now... sir?
+766|D-Don't tell me... This is turning into one of those...?!
+767|Heee hee hee hee...
+768|A g-g-g-ghost?!
+769|What, a ghost?! I wanna see, I wanna see! Where, where? Hey, where?!
+770|V-Vinter, didn't you see that thing just now?!
+771|W-Wait! Wait! W-W-W-Wait! I-I-I wasn't expecting this sort of thing!
+772|...Hey, Giroro! Behind you! Behind you!
+773|Eeeeek!!
+774|Just kiddiiing! What are you so scared of, Giroro, my boy?
+775|I-I'm not scared! You're the one who's shaking!
+776|If you wish to behold our master, seek out all six of us...
+777|When you have found all six, our master shall appear! Heee hee hee hee...
+778|So we've got to go find the ghosts hiding in the mansion...?
+779|N-No, but, listen... Searching a mansion like this is...
+780|But if we don't, the town's curse won't be lifted.
+781|All right, I'll do it, okay?! I'll do it!
+782|W-Well then, honestly I'd rather go home, sir, but... Keroro Platoon, chaaarge!
+783|Flag setting error.
+784|Here at last, are ya? Took ya long enough.
+785|Hey, hey... Who're these weirdos? Where's the Captain?
+786|The Captain's not coming! And you're going to give the cargo back!
+787|Huh? What was that? Ya don't care what happens to the cargo?
+788|Ngh...!!
+789|I shall not let you do that.
+790|Let's go, everyone! Master Vinter, take cover!
+791|They weren't so tough, sir. Master Vinter, are you all right?
+792|Master Vinter...?
+793|S... Sergeant...
+794|Gero?! Master Vinter!!
+795|Sergeant... I'm sorry... They caught me...
+796|Kh... We can't make a move like this...!
+797|Looks like the tables have turned.
+798|Now, you there, the green one. Go and fetch the Captain for us.
+799|M-Me, sir...?

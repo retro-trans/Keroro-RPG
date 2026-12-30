@@ -1,0 +1,80 @@
+6080|Stealing is a crime, so don't do it!
+6081|To all you good boys and girls: never, ever try this yourselves!
+6082|Welcome! I've got plenty of good stuff here.
+6083|Hey, heroes, good to see you! Take your time and look around!
+6084|Hm? You lot... You collect all manner of things, don't you?
+6085|No, no, you needn't say a word. I can tell.
+6086|You're collecting every last thing there is to be found, all over the world.
+6087|Isn't that so?
+6088|For 70 years I've collected weapons, ingredients, and all manner of things...
+6089|But the Monster Book, the recipes, the KeroCards, and Keparou's treasures...
+6090|Those are the only ones I could never complete.
+6091|But from what I can see, you lot are collecting those very things.
+6092|So if you manage to collect them all...
+6093|...won't you let me have just one look?
+6094|I simply must see what they look like, all gathered together.
+6095|I'll be here for a while. Once you have them all, come and show me.
+6096|Ohh! You've completed the Monster Book!
+6097|Hmm, hmm... Ohh...! So that's what that monster is like! Splendid!
+6098|A collection is only worth something when it's complete, I always say.
+6099|You truly deserve to be called {v1}!
+6100|Ohh! You've completed the recipes at last!
+6101|Hmm, hmm, very nice! Most splendid indeed!
+6102|Ohh! You've completed the KeroCards at last!
+6103|Ohh...! This card! Isn't this the one that hardly ever turns up?!
+6104|And this one here... Where in the world did you get it?
+6105|I traveled all over, and I never found a single one!
+6106|Yes, yes, a collection is only worth something when it's complete!
+6107|Oh, that's right. Word is that {x03}Forlorn Village{x01} got a new KeroCard vending machine.
+6108|If you lot have time to spare, you ought to pay it a visit.
+6109|Now then...
+6110|Ohh! You've completed Keparou's treasures!
+6111|Hmm, hmm... So there was treasure in a place like that... That's Keparou for you!
+6112|Yes! Splendid! Most splendid indeed!!
+6113|A collection is only worth something when it's complete!
+6114|Keep on collecting the Monster Book, the recipes, the KeroCards, and Keparou's treasures.
+6115|I want to see you complete them all!
+6116|What shall I collect next, I wonder? Hmm... Nothing comes to mind...
+6117|What you still have to complete:
+6118|Monster Book
+6119|Recipes
+6120|KeroCards
+6121|Keparou's treasures
+6122|That's all of it. Keep at it for me!
+6123|You have my thanks, youngster.
+6124|You have my thanks, youngster. Keep at it with the rest!
+6125|You there. I shall give you this. Be grateful, and take it.
+6126|Take this with you, too.
+6127|I thought I might try cooking for once, just for a change of pace, but...
+6128|...it was rather too much for me.
+6129|Have you been making Rice Omelets?
+6130|That recipe I gave you... Please don't let it go to waste.
+6131|Welcome. One night is 80 gold.
+6132|We sincerely look forward to your next visit.
+6133|Pardon me, but it seems you don't have enough money...?
+6134|Very well. We look forward to your next visit.
+6135|There's a cat under the bed!
+6136|What will you do with the cat?
+6137|Leave it alone
+6138|Pet it
+6139|Cook it
+6140|I think it's best to leave it alone, sir.
+6141|GYAAAAAAAAH!
+6142|It scratched me, sir...
+6143|...Wait, COOK it?! No way!
+6144|Why is that even an option?! That's scary! Hey!
+6145|Well, don't ask me. I'm afraid I really couldn't tell you...
+6146|When you pick an option, everyone, do think it through!
+6147|We mustn't bother the kitty! Let's leave it alone.
+6148|TAMAAAAAAA!!
+6149|It scratched me...
+6150|Tama? What are we cooking?
+6151|That option didn't make much sense, did it?
+6152|Looks like it's best to leave it alone.
+6153|Meooow ♪
+6154|Ohh, there, there... Good kitty...
+6155|...Wait, why did I pick "Cook it"...?
+6156|A-As if I could do that... C-Cook this little guy...?
+6157|Lucky move here is to leave it be.
+6158|I'll pass.
+6159|Kuuu ku ku kuuu. Now then, let's just take this little guy and...

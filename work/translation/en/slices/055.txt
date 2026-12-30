@@ -1,0 +1,80 @@
+4400|Press the A Button to board or leave the ship.
+4401|At sea, press the Y Button to switch to the ship map.
+4402|On the ship map, talk to the Captain to switch to the world map.
+4403|All right, Keroro Platoon! We're off to wipe out some piraaates, sir!!
+4404|Yo, Sergeant, there ya are! The party's just startin' to heat up.
+4405|All right, ya scurvy dogs! Drinks are on me tonight!
+4406|Woo-hoo! Woo-hoo! That's our Captain! What a big spender!
+4407|Drink up, everybody! Here's to meetin' the Keroro Platoon! Cheeeers!
+4408|Cheeeers!
+4409|...And that's how we ended up looking for the three pieces of legendary gear!
+4410|Hoh. So that's why ya were tryin' to cross the sea.
+4411|Three pieces of legendary gear, eh? Sounds like fun! All right, we're already on board!
+4412|Have a look at our trademark, the frog mark on my forehead.
+4413|Somehow ya don't feel like strangers to me, Sergeant. Let us lend ya a hand!
+4414|Gero! You'll really help us, sir?!
+4415|You bet! Ya couldn't be in safer hands. Just leave it to me! Wa ha ha!
+4416|I'm afraid that's one deal that won't be going through.
+4417|The Captain's ship has been seized by me, Moana!
+4418|What's that, Moana?! Ya can't just up and seize a man's ship...
+4419|Business is business, but this is too much! Have ya got no blood or tears?!
+4420|All right: ship repairs, harbor fees, inn charges, your tab at this tavern, and more...
+4421|You'll pay back every last bit of that great big pile of debt, right down to the final coin.
+4422|...Or should I say, time to pay up?
+4423|Like I've got that kind of money!
+4424|Then I have no choice. I do hope you'll understand. Good day, everyone.
+4425|Yet another Miss Mois look-alike appears, sir!
+4426|Grrr... There she is again, that woman!
+4427|But they've seized your ship! What will you do, Captain?
+4428|I was born and raised at sea. The sea's all I know. Take my ship, and what's left of me...?
+4429|My ship is my soul...............
+4430|Mr. Captain's soul is slipping right out of him!
+4431|We depend on Captain Frog's ship if we are to continue our journey.
+4432|Dororo's right. Let's go after that woman!
+4433|Whaaat? Take the sail outta "sailor" and all ya got left is "or"! ...Dammit!
+4434|Oh my... That's quite the dad joke, Captain...
+4435|Captain, we haven't the faintest idea what you're talking about, sir.
+4436|Ohhh, Sergeant! Don't call me Captain anymore...
+4437|A captain's a captain 'cause he's the top man on a ship!
+4438|There's no such thing as a captain with no ship! I'm already gone!
+4439|We got Miss Moana to give that ship back, sir!
+4440|What...? Ya mean it, Sergeant? Ya went and did that for me...?
+4441|Out on the sea, we all look out for each other! Right, Captain?
+4442|That's the Sergeant I had my eye on! But how'd ya do it?
+4443|It's our reward for protecting Moana from the pirate woman who attacked the {x03}City of Water{x01}.
+4444|...A pirate woman?
+4445|Hold on. Was that pirate woman wearin' a bracelet like this?
+4446|Precisely! Just like that one.
+4447|I see. If it's that pirate woman, I've got a pretty good idea who she is.
+4448|Say, Sergeant. How'd ya like to go do a little pirate huntin'?
+4449|Hmm... If that pirate woman is connected to Alea...
+4450|We might get a lead on the three pieces of legendary gear.
+4451|Then there's no time like the present. ...Whoa, hold on, Sergeant.
+4452|It's not much of a thank-you for the ship, but take this.
+4453|Captain Frog's Support has been added!
+4454|It's a token of friendship between us, Sergeant. I bet it'll come in handy.
+4455|Gero! A token of friendship! I'll treasure it, sir!
+4456|Now, I'll take ya anywhere ya like on my ship, Sergeant!
+4457|The pirates' turf is around here. Southeast of this town.
+4458|All right, Sergeant! Let's go get us some pirates!!
+4459|...............My ship is my...my soul... ..............................My.........
+4460|The pirates' turf is southeast of this town.
+4461|All right, Sergeant! Let's go do some pirate huntin'!
+4462|Back in the day, I used to raise hell all over these seas too, ya know?
+4463|So it's finally the end for Captain Frog...
+4464|Oh, he got his ship back? Well, ain't that great!
+4465|Wheee... Hic...!
+4466|It's been ages since Captain Frog came into the tavern.
+4467|Captain Frog can't catch a break. Last time it was his treasure, and now his ship...
+4468|I'm glad he got his ship back.
+4469|Now we'll get to see Captain Frog in all his glory again!
+4470|You think debt can scare me off drinkin'?!
+4471|Captain Frog, takin' a tumble like that? Who'd have thought?
+4472|I hear that Captain Frog got his ship back.
+4473|This calls for a celebration! Uooooh! Tonight we're drinkin'!!
+4474|Uooooh! Tonight we're drinkin'!!
+4475|You think Moana can scare me off drinkin'?!
+4476|A ship's like a sailor's very soul, and yet...
+4477|That Moana... That's a pretty rotten thing to do.
+4478|Yeah, I sure wouldn't wanna rack up that much debt.
+4479|Moana gave the ship back? What on earth got into her?

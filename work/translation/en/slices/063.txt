@@ -1,0 +1,80 @@
+5040|Awww... I lost... Battle me again, okay?
+5041|Yay! Thanks for battling meee!
+5042|Hm? What's the matter?
+5043|It's caved in past here, and it's dangerous, so you can't go in. Sorry.
+5044|Oh, I hear you chased the pirates away for us.
+5045|Thank you. We're grateful.
+5046|I wonder if Lady Momoel is all right...
+5047|She's always worrying about everyone else. I wish she'd worry about herself...
+5048|Ah, it's you!
+5049|Thank you for saving Lady Momoel!
+5050|Here, please use this!
+5051|Thank you for what you did for Lady Momoel! Come visit us anytime!
+5052|It's been ages since anyone but our own kind came here.
+5053|I know! Since you're here, I'll teach you a traditional mermaid dish!
+5054|And, and! I'll give you this, too!
+5055|Do give our traditional dish a try ♪
+5056|Have you been making Slimy Soup? If you haven't yet, do give it a try ♪
+5057|Good morning, Uncle. Did you get plenty of rest?
+5058|Gero! Thanks to you, Miss Moanne, my energy's up a hundredfold, sir!
+5059|I think we can make it to the next town, sir!
+5060|Up ahead on the northern shore is {x03}Vacance City{x01}, a resort famous for its beach.
+5061|If you go even further north from there, you'll reach {x03}Royal City{x01}.
+5062|Also, please take this, as a token of our new friendship.
+5063|As ever, every one of Mois's look-alikes is so very kind.
+5064|I hope we'll meet again somewhere, Uncle. ...Or should I say, the adventure continues?
+5065|All right, northward we go! Just one more push, sir!
+5066|Uncle, an adventurer taught me how to make pudding the other day...
+5067|...so I'm going to teach you how, too.
+5068|Oh, but you can't make it with just a recipe, can you?
+5069|I'll throw in the ingredients, so you can make it right away.
+5070|...Or should I say, ingredients on the house?
+5071|By the way, Uncle, would you like to rest a little?
+5072|Hello, Uncle. Would you like to rest a little?
+5073|Good morning, Uncle. Have a safe trip!
+5074|Uncle, do your best today, too!
+5075|...Or should I say, full speed ahead?
+5076|Hey, welcome. Come on, have a look at all I've got.
+5077|We're wandering folk. We live by traveling around these parts.
+5078|It must be fate that we met here. You're welcome among us.
+5079|You must be tired from your travels. Take it nice and easy.
+5080|If you want to rest in a tent, just have a word with little Moanne.
+5081|Are you traveling too, mister? So are we!
+5082|Maybe we'll meet again somewhere!
+5083|Where are you headed, mister? We're not going anywhere in particular.
+5084|Hey, mister! If you're running low on items, buy some from my papa!
+5085|Got {v1} x6? I'll give you 850 gold for the lot.
+5086|Got {v1} x6? I'll buy the lot for 700 gold.
+5087|6 Magical Wands
+5088|6 Farm Shovels
+5089|Got 850 gold!
+5090|Got 700 gold!
+5091|So this is {x03}Vacance City{x01}, sir?
+5092|It's such a lively place!
+5093|Let us take a break and see a few of the sights.
+5094|This is {x03}Vacance City{x01}! Did you come to see the sights too, mister?
+5095|Lovely weather again today. Perfect for a stroll, as they say.
+5096|The sea...is so beautiful.
+5097|Is it? You're more beautiful. I'd rather gaze at you than the sea.
+5098|Oh, you...! Hee hee...!
+5099|I can't believe the arena isn't open yet...!!
+5100|How am I supposed to show off my skills now?!
+5101|Heh heh heh... Ha ha ha ha...! At last... At last, the time has come!
+5102|Now is the time to unveil the skills I've honed all this while!
+5103|Onward! To the arena!
+5104|...I'd like to go in, but... I'm getting so nervous... Ugh...
+5105|Aah... My stomach hurts...
+5106|I took time off work just for this, and the arena's not even open...
+5107|The arena's finally open! I've gotta hurry over and watch!
+5108|What a biiig building! I wonder what it's for?
+5109|Hey, pops! Let's do a 2 vs 2 knockout KeroCard battle!
+5110|Whaaat? Why not?!
+5111|Huh? Hey, pops, now that I look, you don't even have any KeroCards!
+5112|We can't battle like that! Geez!
+5113|Whaaat?! I can't believe I lost... You're tough, pops...
+5114|Heh heh! I wiiin! You're such a pushover, pops!
+5115|My... Are you here to see the sights, too? Hee hee, as a matter of fact, so am I.
+5116|Say, would you care for a 1 vs 1 KeroCard battle with me?
+5117|I should mention that giving up is not allowed. It would spoil the mood.
+5118|What do you say?
+5119|Oh... What a pity. Some other time, then...

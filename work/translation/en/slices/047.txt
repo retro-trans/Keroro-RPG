@@ -1,0 +1,80 @@
+3760|Got 300 gold!
+3761|Everyone!
+3762|I have your ship ready for you over here.
+3763|Once you've finished your preparations, just let me know.
+3764|Do you know how to give orders to your characters in battle?
+3765|When you pick an ally's skill from the Skills menu during battle...
+3766|...you can order that ally to use it.
+3767|So if you give good orders, you can turn the fight to your advantage.
+3768|All right, good luck! Don't lose out there!
+3769|Welcome. Look around all you like.
+3770|Welcooome!
+3771|Oh! Welcome! Come on, don't be shy, have a look!
+3772|...Welcome. It's 40 gold for one night.
+3773|...Thank you, come again.
+3774|If you don't have the money, then get out!
+3775|Fine by me, but don't blame me if you collapse.
+3776|Oh! Welcome! It's 40 gold for one night!
+3777|Thank you so much! Take care of yourselves, now!
+3778|Well, everyone runs short sometimes. I'll look forward to your next visit!
+3779|What, you're not staying? Take care of yourselves, now.
+3780|Welcome. I hope you find something that suits you.
+3781|Damn it... Why do they get to take the fish WE caught...?
+3782|*Sigh*... I'm starving... I just wanna leave this village...
+3783|What are you talking about? This is where you were born and raised!
+3784|Besides, we're all just as hungry as you are. For now, we've got to bear it.
+3785|If you've got time to talk like that...
+3786|...then spend it thinking about how to get rid of those bandits!
+3787|You know as well as I do that we can't go on like this, don't you?
+3788|Well, yeah, but... *Sigh*...
+3789|Now I can finally go out fishing without worrying about bandits.
+3790|But I get so seasick... *Sigh*...
+3791|What are you talking about?! Tough it out! All you need is some guts!
+3792|*Sigh*...
+3793|Honestly, this man is so pathetic... He really is hopeless without me.
+3794|Now I can take my time with my work and not worry about that bunch.
+3795|Hmm, that makes five times this month... What a headache! Curse those bandits!
+3796|However hard we work at our fishing, they carry off every last bit of it!
+3797|Ever since I became mayor, it's been... Oh, can I help you with something?
+3798|We'd like to borrow a ship!
+3799|Oh? You want a ship? Then you must be travelers.
+3800|But if I lend our fishing ships to others and we catch less fish for it...
+3801|...there's no telling what the bandits would do to us.
+3802|............Gerooo? Wait, don't tell me...
+3803|Is this "beat the bandits, get a ship"? How much more RPG can you get...?
+3804|You may think it, but you mustn't say it, Sergeant! You're supposed to enjoy that!
+3805|They seem to be in trouble. Why don't we help them out?
+3806|Ohh! Then you'll take on the bandits for us?!
+3807|In return, would you lend us a ship once we have defeated the bandits?
+3808|Lend it? Heavens, no! I'd be delighted to give it to you!
+3809|You're giving us a ship?! Wow, Mr. Mayor, you're so generous!
+3810|Oh, all right. Keroro Platoon! Off to beat some bandits, sir!!
+3811|Everyone! Thank you so much! You defeated the bandits for us!
+3812|The bandits have already come to give back everything they'd stolen.
+3813|So, Mr. Mayor, what about the ship?
+3814|It's all ready. Just let me know when you want to use it.
+3815|Hooray!
+3816|Then we shall set sail as soon as we are prepared.
+3817|The bandits have their hideout in the mountains to the northeast.
+3818|We're counting on you.
+3819|Now we can live in peace and quiet. Thank you.
+3820|Oh? Why, if it isn't Keroro and company!
+3821|Thanks to you, we live in peace every day.
+3822|I'm truly grateful for all you did for us... Urk...!
+3823|Ohhh...
+3824|Ah, please excuse me... I've gone and hurt my back a little.
+3825|As you can see, I can barely even walk... I'm ashamed of myself.
+3826|I meant to make some medicine that works wonders on bad backs...
+3827|...but I've just run out of ingredients...
+3828|Hm? The ingredients, you ask?
+3829|7 {v1}, 3 {v2}...
+3830|...and 4 {v1}.
+3831|With this old body of mine, I can't even go out and gather them...
+3832|Dear me, getting old is no fun at all.
+3833|I'm sorry you have to see me like this, but please rest here from your journey.
+3834|4 {v1}... Hmm... That's a tough one...
+3835|Oh? Keroro and company, what brings you... Th-That's... Could it be...?!
+3836|7 {v1}, 3 {v2}...
+3837|...and 4 {v1}.
+3838|Handed over all the items!
+3839|Ahh... I knew it! You're giving these to me?

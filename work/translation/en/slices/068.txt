@@ -1,0 +1,80 @@
+5440|Handed over the {v1}!
+5441|Oh, you went and bought it for me! Thank you.
+5442|Here you go, just as promised. The recipe for Miso Cutlet.
+5443|You can't cook it with just that, so here, take these along with you, too.
+5444|...Oh, for goodness' sake... There was Miso in the house all along.
+5445|I'm sorry I made you go and buy it.
+5446|But now you can make Miso Cutlet. Go on, give it a try.
+5447|That settles tonight's dinner. It's my very own special Miso Cutlet!
+5448|Meow, meow.
+5449|Ladies aaand gentlemen!
+5450|Here to bring you a red-hot battle today is.........
+5451|Sergeant Kerorooooo!!
+5452|Who will be left standing? Keroro, or the opponent?! Which will it be?!
+5453|Now then, let Round 1 begiiiiin!!!
+5454|MISS
+5455|Sergeant Keroro clears Round 1! But there's still a long, long way to go!
+5456|Now then, let Round 2 begiiiin!!
+5457|Sergeant Keroro clears Round 2! This is where it starts to get tough!
+5458|Now then, let Round 3 begiiiin!!
+5459|Whoooooa! Sergeant Keroro clears Round 3!
+5460|Now then, let Round 4 begiiiin!!
+5461|Sergeant Keroro clears Round 4!
+5462|Could it be? Could we actually be about to see it happen?!
+5463|Now then, let the final round begiiiin!!
+5464|Congratulations!
+5465|Sergeant Keroro has conquered Rank 1!
+5466|Keroro's prize is... {v1}!
+5467|Until next time, ladies and gentlemen!!
+5468|Keroro's prize is... 2,000 gold!
+5469|Sergeant Keroro has conquered Rank 2!
+5470|Keroro's prize is... 5,000 gold!
+5471|Sergeant Keroro has conquered Rank 3!
+5472|Keroro's prize is... 8,000 gold!
+5473|Sergeant Keroro has conquered Rank 4!
+5474|Keroro's prize is... 12,000 gold!
+5475|Sergeant Keroro has conquered Rank 5!
+5476|Keroro's prize is... 20,000 gold!
+5477|Sergeant Keroro has conquered the Extra Rank!
+5478|Keroro's prize is... 3 {v1}!
+5479|Keroro's prize is... 50,000 gold!
+5480|Private Tamamaaaaa!!
+5481|Who will be left standing? Tamama, or the opponent?! Which will it be?!
+5482|Private Tamama clears Round 1! But there's still a long, long way to go!
+5483|Private Tamama clears Round 2! This is where it starts to get tough!
+5484|Whoooooa! Private Tamama clears Round 3!
+5485|Private Tamama clears Round 4!
+5486|Private Tamama has conquered Rank 1!
+5487|Tamama's prize is... {v1}!
+5488|Tamama's prize is... 2,000 gold!
+5489|Private Tamama has conquered Rank 2!
+5490|Tamama's prize is... 5,000 gold!
+5491|Private Tamama has conquered Rank 3!
+5492|Tamama's prize is... 8,000 gold!
+5493|Private Tamama has conquered Rank 4!
+5494|Tamama's prize is... 12,000 gold!
+5495|Private Tamama has conquered Rank 5!
+5496|Tamama's prize is... 20,000 gold!
+5497|Private Tamama has conquered the Extra Rank!
+5498|Tamama's prize is... 3 {v1}!
+5499|Tamama's prize is... 50,000 gold!
+5500|Corporal Girorooooo!!
+5501|Who will be left standing? Giroro, or the opponent?! Which will it be?!
+5502|Corporal Giroro clears Round 1! But there's still a long, long way to go!
+5503|Corporal Giroro clears Round 2! This is where it starts to get tough!
+5504|Whoooooa! Corporal Giroro clears Round 3!
+5505|Corporal Giroro clears Round 4!
+5506|Corporal Giroro has conquered Rank 1!
+5507|Giroro's prize is... {v1}!
+5508|Giroro's prize is... 2,000 gold!
+5509|Corporal Giroro has conquered Rank 2!
+5510|Giroro's prize is... 5,000 gold!
+5511|Corporal Giroro has conquered Rank 3!
+5512|Giroro's prize is... 8,000 gold!
+5513|Corporal Giroro has conquered Rank 4!
+5514|Giroro's prize is... 12,000 gold!
+5515|Corporal Giroro has conquered Rank 5!
+5516|Giroro's prize is... 20,000 gold!
+5517|Corporal Giroro has conquered the Extra Rank!
+5518|Giroro's prize is... 3 {v1}!
+5519|Giroro's prize is... 50,000 gold!

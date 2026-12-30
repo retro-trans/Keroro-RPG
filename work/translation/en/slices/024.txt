@@ -1,0 +1,80 @@
+1920|G-Gero... Very well, sir...
+1921|All right, that's all five of you in! Ready, boys?!
+1922|Our new secret weapon, built just for this day... We call it the Keron Cannon!
+1923|Gero?! Keron... Cannon? I've got a REALLY bad feeling about this!
+1924|Captain? Hey, Captain?! Please let us out of here, sir!
+1925|Keron Cannon, all shells loaded!
+1926|All green!
+1927|FIIIIIRE!!
+1928|Nothing feels better than helping people out!
+1929|Keroro! You planning to just hop on someone else's ship?
+1930|If you want to ride it, get the owner's permission first.
+1931|Gero? The waves are getting kind of rough, sir.
+1932|Hey, Sergeant! It's dangerous around here!
+1933|If you don't wanna sink, you'd better turn back!
+1934|Gerooo?! L-Let's turn back right now, sir!
+1935|The next piece of legendary gear seems to be in the middle of the sea.
+1936|Let's go and see the Captain, sir!
+1937|Th-The Captain's as crazy as ever, sir...
+1938|Height, landing point, speed: all exactly as I calculated. Ku ku kuuu...
+1939|Gerooo! Why is Kururu the only one in a hammock?!
+1940|'Cause the Keron Cannon and the shelling were all my design and my orders.
+1941|So you set this whole thing up, Kururu!
+1942|If you're going to put us through that, why didn't you say something first?!
+1943|If I'd told ya, nobody would've gotten in, right? Scientific progress demands sacrifices.
+1944|Since no one else will say it: this ship is on its way to Princess Summer.
+1945|What...? Princess Summer?
+1946|Yeah. The radar picked something up around there.
+1947|For now, I've got the ship headed for {x03}Vacance City{x01}.
+1948|I-I see. It might not be so bad to see her again after all this time.
+1949|Then, Keroro Platoon, off to {x03}Royal City{x01}!
+1950|From now on, if you press Y on this world map...
+1951|...you can get on and off the Sacred Bird.
+1952|You can't get off over mountains or the sea, though, so do take care.
+1953|It says "Under repair."
+1954|Once more, to that castle! Keroro Platoon, move ouuut!
+1955|{x06}Collection{x01} has been added to the title screen.
+1956|The {x06}Mania{x01} difficulty level has been added.
+1957|The Merchants' Guild has given you permission to enter {x03}Mo'iya Tunnel{x01}.
+1958|The sandstorm is too fierce to enter...
+1959|You don't have enough money.
+1960|You can't carry any more, so it will be bought back at half price.
+1961|I, your humble narrator, shall tell you.
+1962|Oh dear, lost already? Let's see... Here, you should do as the Demon King says...
+1963|...and head west, where you can go on foot. How about that?
+1964|Why not do as the Demon King says, and head west, where you can go on foot?
+1965|To move ahead, let's first look for the {v1} in the {x03}Mountain Pass{x01}.
+1966|How does that sound?
+1967|Come, come, don't make that face. You won't get anywhere that way, Sergeant.
+1968|To get further west, let's look for the {v1} in the {x03}Mountain Pass{x01}.
+1969|Striking it rich! Ah, it's just brimming with dreams and romance!
+1970|I'd love to join in, but I'm afraid I'm juuust a bit tied up!
+1971|Now then, let's go and find the suspicious spot in the {x03}Mountain Pass{x01}.
+1972|The {v1} is sure to be somewhere near it!!
+1973|Ooh, I can't wait to see it! Good luck, Sergeant!
+1974|Oh my, Sergeant! You've struck it rich in one go!
+1975|My, my, I'm so envious! Perhaps I'll try to strike it rich, too......
+1976|......But never mind that! Now you can get through the {x03}Checkpoint{x01}!
+1977|Now that you have the {v1}, you can get through the {x03}Checkpoint{x01}!
+1978|Strike while the iron is hot, Sergeant!
+1979|First, let's go and investigate that eerie castle.
+1980|That door at the back looks fishy... You ought to check it out, Sergeant!
+1981|Oh? Could this be... the {x03}Checkpoint{x01}?
+1982|For now, let's get through here and head west.
+1983|First, let's get through here and head west.
+1984|Come, come, Sergeant!
+1985|You can get through the {x03}Checkpoint{x01} now, so let's keep right on going!
+1986|Fancy meeting Moano, the spitting image of Mois...
+1987|You really never know what might happen in this world!
+1988|But more importantly, Sergeant...
+1989|Let's take Moano up on her kind offer and go to her house.
+1990|It's out of the {x03}Checkpoint{x01} and to the west, so it's right on our way!
+1991|Let's take Moano up on her kind offer and go to her house.
+1992|A clue already! We're off to a flying start!
+1993|Well then, let's first head for the {x03}Secret Passage{x01} to the west.
+1994|First, let's head for the {x03}Secret Passage{x01} to the west.
+1995|Oh dear, Sergeant, weren't you listening to what Moano said?
+1996|You go in the direction the Jizo statue with the straw hat is facing, remember?
+1997|Well then, do your best to get through.
+1998|Oh, very well. Once more, then...
+1999|It seems you made it through the {x03}Secret Passage{x01} safely.

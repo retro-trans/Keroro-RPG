@@ -1,0 +1,80 @@
+4320|Come to think of it, Mom was always rooting for me to become a fine pirate...
+4321|That's right. For Mom's sake, too, after all that cheering her boy on...
+4322|...I've got to stay a pirate!
+4323|I remember how I felt back then! I'd forgotten all about it! Thank you!
+4324|Got {v1} x6? I'll give you 440 gold for the lot.
+4325|Got {v1} x6? I'll buy the lot for 800 gold.
+4326|6 Soul Stones
+4327|6 Rusty Swords
+4328|Got 440 gold!
+4329|Got 800 gold!
+4330|I have no interest in the weak. ...Begone.
+4331|You there... You appear to have some small skill.
+4332|If you were all the same level, I would give you an item passed down in my clan.
+4333|It seems your party's strength is uneven.
+4334|...Come back when you have mended that.
+4335|Mm. It seems you have all trained in equal measure.
+4336|This has been passed down in my clan... Take good care of it.
+4337|Keep up your training, and we may meet again somewhere.
+4338|For instance...in a harbor town other than this one.
+4339|Then, farewell.
+4340|Gero?!
+4341|Whoa, sorry about that. I was juuust looking the other way for a second.
+4342|I wasn't looking where I was going either, so we're even, sir.
+4343|Oh, you're a good guy, aren't ya, pal?
+4344|Must be fate that we bumped into each other. How about we grab a bite?
+4345|We're in a hurry, so we'll have to pass, sir.
+4346|Yeah? Too bad. Well, see ya! ♪
+4347|Halt! Return what you have stolen.
+4348|Hey, hey, whatever do ya mean?
+4349|Wha?! I-It's gone, sir! My wallet is gone, sirrr!
+4350|............Hmph. You guys are sharper than you look.
+4351|I didn't know your faces around here, so I let my guard down.
+4352|I would ask you not to underestimate us. Now, give it back.
+4353|Like I'd just say "sure thing" and hand it over!
+4354|There!
+4355|Urk...!
+4356|He got away. He is certainly quick on his feet...
+4357|But we got the wallet back safe and sound.
+4358|Dororo, Giroro, thank you, sir!
+4359|If he'd gotten away with it, we'd have been sleeping outdoors tonight for sure, sir.
+4360|True. By the way, Kururu...
+4361|Why did you just stand there and watch while Keroro got his pocket picked?
+4362|And don't tell me you didn't notice.
+4363|Looked like I was gonna see something funny, so...
+4364|The devil made me do it, as they say.
+4365|You really are something...
+4366|Fine, forget it. We've wasted enough time. Let's get going.
+4367|Hmmm? Who, me? I'm not drunk at aaall... Hic.
+4368|Welcome! Have a look around.
+4369|Welcome. What are you looking for?
+4370|Welcome! It's 50 gold a night.
+4371|Yep, you look nice and rested. Off you go, then!
+4372|Tch... Flat broke, huh...? Hurry up and get out of here.
+4373|What, you're not a customer? Then hurry up and get out of here.
+4374|Found somebody's diary under the bed!
+4375|Reading other people's diaries without asking is bad manners, sir.
+4376|Gero...? Look closely, and there's a name on this diary...
+4377|C...pt...n... Fr...g...?
+4378|The writing's too faded to read, sir...
+4379|Keroro put the diary back!
+4380|Somebody's diary is lying under the bed.
+4381|That stain on the back wall looks like a face. It's just my imagination...right?
+4382|Hisss!!
+4383|The cat seems to be wary of Keroro.
+4384|But I...I didn't do anything... Why...?
+4385|Meow...?
+4386|The cat is giving Tamama a puzzled look.
+4387|Are you curious about me?
+4388|The cat seems to like Giroro.
+4389|Ooh, there, there. Good kitty.
+4390|The cat seems to hate Kururu.
+4391|Kuuu ku ku ku. That's no big deal to me.
+4392|The cat seems to like Dororo.
+4393|One must always be kind to animals.
+4394|Oh, man, this town's the best! Every day is nothing but fun! ♪
+4395|Welcome! Come on, buy, buy, buy!
+4396|Welcome. Please, take all the time you need to choose.
+4397|Whoa there! Don't leave me behind, Sergeant!
+4398|Forgot to mention it, but my ship's anchored outside town.
+4399|I'll head on ahead and wait at the ship! Come along when you're ready, Sergeant!

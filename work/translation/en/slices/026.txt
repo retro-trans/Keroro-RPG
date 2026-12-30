@@ -1,0 +1,80 @@
+2080|Hm? It's a secret passage BECAUSE it's hard to find? Well, well. You've got me there!
+2081|Come along now, Sergeant. Let's press on, quick as you like!
+2082|Oh? Did you forget something, Sergeant? Or could it be that you're lost?
+2083|Well, it can't be helped, I suppose...
+2084|First, let's go to the {x03}Secret Passage{x01}, west of Moano's house.
+2085|We can talk after that.
+2086|First, let's find out if the Sacred Treasure in {x03}Shirayuki Village{x01}'s shrine...
+2087|...is really a piece of the legendary gear.
+2088|Let's head to the {x03}Trick Mansion{x01} to meet the Ninja Chief.
+2089|If we're going to meet the Ninja Chief, our first stop is the {x03}Shinobi Village{x01}...
+2090|...and the {x03}Trick Mansion{x01} inside it. Off we go!
+2091|If you want that ship, I'm afraid you'll have to get rid of the bandits.
+2092|First, let's find their boss. He'll be somewhere in the {x03}Bandit Fort{x01}.
+2093|By the way, the {x03}Bandit Fort{x01} seems to be northeast of the {x03}Fishing Village{x01}.
+2094|Well then, let's do our best!
+2095|Let's go and tell the mayor that you've dealt with the bandits.
+2096|That's one more step closer to the legendary gear, isn't it?
+2097|Come now, Sergeant. Let's go and see the mayor.
+2098|It seems you'll find the mayor over by the sea.
+2099|My, my. Shouldn't you go and have a word with the mayor of the {x03}Fishing Village{x01}?
+2100|He's getting a ship ready for you, so let's go and see him.
+2101|Let's go and see the mayor of the {x03}Fishing Village{x01}. He's getting a ship ready for you.
+2102|The {x03}Town of Joy{x01}! Now that sounds like a fun place.
+2103|I'd love to go and play there myself.
+2104|Now, it seems Captain Frog is in the tavern...
+2105|...so why not join him and enjoy yourselves a little?
+2106|It seems Captain Frog is in the tavern...
+2107|Goodness, Captain Frog had quite a pile of debts, too, didn't he?
+2108|But never mind that, Sergeant. Do you understand? If things go on like this...
+2109|...you can forget all about searching for the legendary gear!
+2110|Hurry, let's go after Moana.
+2111|At this rate, the search for the legendary gear...
+2112|...will be the least of your worries, you know!
+2113|Let's help Moana out, so that you can get your ship back.
+2114|I hear she's at the harbor in the {x03}Town of Joy{x01}.
+2115|When you find her, try talking to her.
+2116|The {x03}City of Water{x01}, as lovely as its name! I'd like to visit it myself.
+2117|Now, it seems Moana went to the far end of the {x03}City of Water{x01}...
+2118|...and up to the high ground there.
+2119|Have a look around the city, then let's go after her.
+2120|It seems Moana went up to the high ground at the far end of the {x03}City of Water{x01}.
+2121|One thing led to another, and now we're in the {x03}Aqueduct{x01}. What a twist!
+2122|Now then, it seems this {x03}Aqueduct{x01} leads all the way to the harbor.
+2123|Let's make for the harbor exit and catch those pirates by surprise.
+2124|But there are four floodgates in the {x03}Aqueduct{x01}. Until all the valves are closed...
+2125|...it seems you can't get to the harbor exit.
+2126|What's more, I hear the valves must be closed in the right order, so do be careful.
+2127|A job well done and a happy ending, eh, Sergeant?
+2128|But you mustn't forget to report to Captain Frog, all right?
+2129|Come, let's hurry and see him at the tavern in the {x03}Town of Joy{x01}.
+2130|Captain Frog is at the tavern in the {x03}Town of Joy{x01}.
+2131|Let's go and give him your report. I'm sure he'll be delighted.
+2132|So now you're going after the pirates in earnest, are you?
+2133|Now, those pirates' territory... From the {x03}Town of Joy{x01}, it seems...
+2134|...it lies off to the southeast.
+2135|I hear all sorts of trouble awaits at sea, so work together and pull through!
+2136|My, that was quite a whirlpool! I'm so glad you're all safe.
+2137|But nothing's going to happen until you get out of here.
+2138|And so, Sergeant, let's start by finding the way out.
+2139|Let's start by finding the way out, Sergeant. You can't save the world from in here!
+2140|Tails♪ Tails♪ Lovely tails♪ ...Whoops, that was a close one...
+2141|They very nearly stole my heart, too.
+2142|But never mind that. To protect Momoel and her people's peace...
+2143|...let's go back to the {x03}Seaside Cave{x01} and get rid of those pirates.
+2144|The entrance to the {x03}Seaside Cave{x01} is in the cove.
+2145|Pirates, in here...? I knew there was something fishy about this cave.
+2146|Let's follow them. Quietly, now...
+2147|Oho... A hidden passage, in a place like that? They're rather good, aren't they?
+2148|Now's your chance, Sergeant! Storm the hideout and wipe them all out!
+2149|Using a shipwreck as a hideout... The enemy's put some real thought into this.
+2150|Now, the pirates' boss must be in here somewhere, so let's look.
+2151|The pirates' boss must be somewhere in this {x03}Pirate Hideout{x01}...
+2152|...so keep your guard up and look around.
+2153|Isn't it wonderful that you've found a way back to the world above?
+2154|And the ship's in one piece, too. I couldn't ask for more!
+2155|Then from {x03}Mermaid Cove{x01}, let's set out for the eastern sea...
+2156|...and the {x03}Undersea Volcano{x01} they say is there!
+2157|Captain Frog can be awfully reckless, can't he?
+2158|When you were thrown into the sea, I did think you were done for...
+2159|...but it seems no harm was done. What a relief!

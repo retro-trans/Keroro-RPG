@@ -1,0 +1,80 @@
+4640|Well, Uncle, I have a business meeting, so I'll go on ahead.
+4641|I'll be in that shop up on the hill, so please come along later.
+4642|...Or should I say, meet you there?
+4643|Hrm... What'll it be, Keroro? Do we fight back?
+4644|But our job is to be Miss Moana's bodyguards, sir.
+4645|Then Lady Moana's safety comes first. Let us flee!
+4646|B-But where do we run to? There are pirates all over the place!
+4647|Uncle, this way!
+4648|My ship is moored at the pier. I'll take you all to the {x03}Town of Joy{x01}.
+4649|Well then, Uncle, I'll head back to the ship first.
+4650|Yo. If you're after Moana's ship, she can't set sail right now.
+4651|After all, Moana's in the middle of a business meeting.
+4652|We can sail once the meeting's over, so if you want a ride, come back then.
+4653|Moana's not back yet, you see.
+4654|I'm back.
+4655|Oh, Moana! Good work today.
+4656|All right, then we're setting sail! Come on, hop aboard.
+4657|Welcome, welcome. This is the {x03}City of Water{x01}. Oh? I don't know your faces.
+4658|Here, since you came all this way, take this with you!
+4659|Welcome, welcome. This is the {x03}City of Water{x01}.
+4660|If the pirates ever attack, you run and hide in the {x03}Aqueduct{x01}, you hear?
+4661|So this is the {x03}City of Water{x01}! Amazing...! That's a city of commerce for you!
+4662|I'd heard the rumors, but I never thought pirates would really attack...
+4663|Still, that was quite an experience...!
+4664|A city built to be safe even when pirates attack... That's amazing!
+4665|Did you know this, young'un?
+4666|This city has an {x03}Aqueduct{x01} beneath it, in case pirates should attack.
+4667|So if the worst should happen, that's where you run and hide.
+4668|Those blasted pirates, back again... But as long as we have the {x03}Aqueduct{x01}, we'll be fine.
+4669|They all look so good. What should I make for dinner tonight?
+4670|Honestly... Pirates attacking, of all things...
+4671|Never mind that. What should I buy?
+4672|What should I make for dinner?
+4673|Sis, buy me some candy! Buy me some!
+4674|Oh, I just can't decide which to get...
+4675|Hm? You recommend the things at that shop over there...?
+4676|Hm? You recommend every one of the shops...?
+4677|Then I suppose I'll go take a little look. Thank you, boys.
+4678|Then I'll take that one, and that one, please.
+4679|Thank you very much, come again! ♪
+4680|That shop over there is quite nice, boys.
+4681|Thank you for recommending it. Goodbye, now.
+4682|Heeey, you guys! Come over here a sec!
+4683|Now I know what's for dinner tonight. Thank you for the recommendation.
+4684|I wanna ride in a gondola, but Mommy says I can't.
+4685|She says I can't go in the {x03}Aqueduct{x01}, either... I'm booored...
+4686|The {x03}Aqueduct{x01} was super cool! I wanna go there again!
+4687|Hmm... Those sisters right next to me... I wish they'd hurry up and choose...
+4688|On break. / ~ The Shopkeeper ~
+4689|Welcome! Please, have a look around!
+4690|Hey, mister?
+4691|Just now, the man next door asked you to go to that old lady...
+4692|...and recommend his goods to her, right?
+4693|I've got something I want to recommend to her, too.
+4694|But I can't leave my shop... So please, mister!
+4695|Go and recommend my shop's goods to that old lady for me.
+4696|Please, mister! I'm counting on you!
+4697|Hey, you guys. There's a little something I'd like you to do for me.
+4698|See that old lady over there, who's been looking at the goods forever?
+4699|Could you go recommend my goods to her?
+4700|Not a word to the other shops, of course. Got it? Don't you dare tell them.
+4701|Understood?
+4702|Well then, I'm counting on you! ♪
+4703|I'm counting on you to sell that old lady on my goods, okay?
+4704|And whatever you do, don't let the other shops find out.
+4705|Thanks, you guys. I sold a whole bunch because of you.
+4706|It's not much of a thank-you, but here, take this.
+4707|See ya. Hope we can do business again! ♪
+4708|You guys... I told you not to tell the other shops...
+4709|Ah, well. I did make some sales! ♪
+4710|Yo, what's up? Here to see the sights today?
+4711|Hm? What's with that look? You saying a pirate can't sell stuff?
+4712|Just kidding ♪ Come on, don't just stand there. Have a look.
+4713|Yo, welcome. ...Hey, you guys are just who I need.
+4714|Looks like that guy's roped you into his little scheme.
+4715|Oh, sure, I heard every word you said.
+4716|Say, as long as you're at it, why not plug my shop's goods...
+4717|...to that old lady, too? And I won't take no for an answer.
+4718|...So yeah, I'm counting on you.
+4719|Yo, have a look around. These goods are my pride and joy.

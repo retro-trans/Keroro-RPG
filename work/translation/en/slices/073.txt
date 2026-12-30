@@ -1,0 +1,80 @@
+5840|Hmm. See ya, then.
+5841|Got {v1} x6? I'll give you 450 gold for the lot.
+5842|6 Orb Fragments
+5843|6 Rusty Spears
+5844|Got 450 gold!
+5845|I see. So it was that lot from the {x03}Mage's Tower{x01} who took Princess Summer...
+5846|Rain! Where do you think you're going?!
+5847|Isn't it obvious? I'm a knight of the Royal Guard, sworn to protect the princess.
+5848|If she's been kidnapped, there's only one thing for me to do.
+5849|Hm? You're the ones from before...
+5850|We heard everything. We'll help you rescue the princess, too.
+5851|Having seen her portrait, I cannot think of the princess as a stranger.
+5852|Hmph... I don't need help from the likes of you. I'll do it on my own...
+5853|Rain, right now we should be thankful for any help, however small.
+5854|Their strength may prove a great aid in rescuing Princess Summer.
+5855|......You may be right, Kel.
+5856|Very well. If you lot want to come along, suit yourselves.
+5857|First, we head for {x03}Thunder Mountain{x01}, northeast of {x03}Royal City{x01}.
+5858|Oh, it's you guys! It's been ages! How have you been?
+5859|Rain! Kel! Get a banquet ready at once! We're welcoming our kingdom's heroes!
+5860|A banquet?! Gerooo! Now that's VIP treatment! I'm so touched, sir!
+5861|You mustn't, Princess. It's time for your royal duties.
+5862|Oh, royal duties can wait.
+5863|The heroes who saved our kingdom are here, you know!
+5864|To me, you just look happy to have an excuse to skip your duties.
+5865|We appreciate the thought, but we need to find the last piece of legendary gear...
+5866|Legendary gear... The gear that is said to keep the Demon King sealed away?
+5867|Yeah. Looks like it's somewhere around this town.
+5868|Check out the blip on this radar.
+5869|This would seem to be the {x03}Ruins of the Gods{x01}, which the {x03}Town of Learning{x01} watches over.
+5870|The {x03}Ruins of the Gods{x01}, you say?
+5871|Yes. I do not know much about them myself...
+5872|In any case, you would do well to visit the {x03}Town of Learning{x01}.
+5873|You should find some clue there.
+5874|The {x03}Town of Learning{x01}... Sounds fun! Take me with you!
+5875|What?! You mustn't! You have royal duties to attend to, Princess!
+5876|Ugh, Rain... Ever since he got promoted to knight captain, he's been so uppity...
+5877|What do you think I keep you and Kel around for? Don't worry, leave it all to me!
+5878|Wh... Wh... What is the meaning of this?! Princess Summer?!
+5879|Oh, that's good, very good! You've even got my expression! Makeup sure has come a long way.
+5880|Why must I, the knight captain, do such a thing?! Princess?!
+5881|Well, I'm leaving, so somebody has to stay here in my place, right?
+5882|It's either you or Kel, so it'll just have to be you. Right?
+5883|I'm always at the mercy of that tyrant Miss Natsumi, so I know just how you feel, Sir Rain.
+5884|I'll have you know I'm the youngest knight captain in our glorious history...
+5885|Rain... In that outfit, you are not very convincing...
+5886|Wh-Why must this happen to me...?!
+5887|All right, I'm leaving the rest to you! Come on, everybody, let's go!
+5888|Hey, you guys! You're just in time!
+5889|I'll get right to the point. You're coming with me.
+5890|Wha...?!
+5891|Princess! You mustn't!
+5892|Oh, what's the harm? You're the one who keeps saying no...
+5893|...so here I am, asking our kingdom's heroes instead!
+5894|B-But...!
+5895|U-Um... I'm sorry to interrupt when you're in the middle of something, but...
+5896|What happened, sir...?
+5897|That's it! Will you help me stop the princess, too? The truth is......
+5898|......And so, a powerful monster has settled on {x03}Thunder Mountain{x01}.
+5899|The other day we were ordered to slay it. We sent a whole company, and it was wiped out.
+5900|We have our orders, so we have to take some kind of action.
+5901|But without a chance of winning, we can't make a careless move.
+5902|Well, figures. It's not like you've got infinite lives.
+5903|But if you leave it be, will it not bring harm to those nearby?
+5904|People passing through {x03}Thunder Mountain{x01} are in danger!
+5905|That's why I keep saying I'll go and get rid of it!
+5906|You, me, and these guys. We can do it, right?
+5907|Even so, you mustn't! You don't understand, Princess!
+5908|Princess... You are the only princess this kingdom has.
+5909|Please, give more thought to your position.
+5910|If anything were to happen to you, Princess, I...
+5911|Rain...
+5912|So, like... are we completely invisible here? Or, like, in the way?
+5913|P-Princess Summer...
+5914|If you like, we can go and take it down for you... How about it?
+5915|Hey! Giroro! Were you even listening to Sir Rain?
+5916|This thing sounds like seriously bad news!
+5917|I do not want to go to a place like that, sir!
+5918|Rain, Princess Summer.
+5919|Since they have offered, why not leave this to the Sergeant and his men?

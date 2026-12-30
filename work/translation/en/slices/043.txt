@@ -1,0 +1,80 @@
+3440|Ha ha! What'd I tell you? I'm good at this.
+3441|This time we're doing it, sir!
+3442|I'll get it this time for sure! I'll show you what I can really do!
+3443|Giroro, moving out!
+3444|Here I gooo.
+3445|Let us try once more.
+3446|Captain, the watch outside appears to be even stricter than I expected.
+3447|I shall go on ahead and secure a path to the shrine.
+3448|Let Dororo lead the way to the shrine?
+3449|Hey! What are you doing over there?! Kids should be in bed by now!
+3450|Hey there, little ones. What are you doing in a place like this?
+3451|What might you be doing over there?
+3452|What are you doing at this hour? I won't have you spoiling the festival.
+3453|You there! What are you up to?
+3454|Hey! What do you think you're doing over there?! Get back home this instant!
+3455|Gero?! They spotted us, sir...
+3456|Tama?! They found me...
+3457|Tch... Mission failed...
+3458|Nyo? Never thought I'd blow it...
+3459|What a bitter failure... But I shall not give up!
+3460|N-No...! This... This isn't what they promised!
+3461|They were only after the Sacred Treasure! They promised they wouldn't rampage...
+3462|Uncle!
+3463|Please don't worry. When I heard the village's protection was gone...
+3464|...I had everyone evacuate right away. So all the villagers are safe!
+3465|...Or should I say, emergency evacuation?
+3466|Well, well. That's the best news I could've hoped for.
+3467|Gero! That's our Miss Moano! Nicely done, sir!
+3468|But the Sacred Treasure kept in the shrine was stolen.
+3469|I'm so sorry. This is all my fault... It was never supposed to be like this...
+3470|I'm sure they mean to use the Sacred Treasure for something bad, too.
+3471|You're all going to get the Sacred Treasure back, right? I'll help!
+3472|Oh! Lady Oyuki! You have had a change of heart!
+3473|{x03}Shinobi Village{x01} is beyond the {x03}Eternal Valley{x01}. Come on, let's hurry!
+3474|Good luck, Uncle!
+3475|Gero? I can't help feeling we've been dragged into something, sir...
+3476|Is that not all right, Captain? Lady Oyuki has had a change of heart, after all.
+3477|Let us gladly lend her our aid.
+3478|But even if I want to reinforce it, I've just run out of materials...
+3479|Mooo.
+3480|It's a recipe handed down in this village, for a dish that helps you stand the cold.
+3481|Gerooo. So this is the {x03}Shinobi Village{x01}, sir!
+3482|The Sacred Treasure should be in the Ninja Chief's manor. Let's hurry!
+3483|Oh, Oyuki! The chief... The chief...!!
+3484|Did something happen to the chief?!
+3485|Badly wounded! So we've got a new chief now, but...
+3486|...he keeps hurting people for no reason! Everything he does is just insane!
+3487|With that chief in charge, this village might be done for...
+3488|So that's why {x03}Shirayuki Village{x01} was attacked.
+3489|I'm going to go straight to the new chief and demand the Sacred Treasure back!
+3490|Come on, let's go!
+3491|This is the chief's manor.
+3492|So the one behind all this trouble is in here? Go teach 'em a bit of a lesson, you lot.
+3493|He's awfully high and mighty for such a little runt, sir.
+3494|I AM a god, y'know! What's wrong with high and mighty? It's part of my job!
+3495|It's so reassuring to think we've got a god on our side!
+3496|Well, this is your problem, so I won't be lifting a finger to help.
+3497|Gerooo? Isn't that kind of harsh?
+3498|Useless when it really counts.
+3499|Kuuu ku ku kuuu. That's gods for you.
+3500|No, it's all right. I won't ask the Mountain God for help.
+3501|This is my own village, after all. We'll clean up our own mess ourselves.
+3502|Lady Oyuki, that is admirable! You are a true shinobi!
+3503|The manor is rigged with lots of hidden passages and mechanical tricks.
+3504|If you find anything that catches your eye, please examine it.
+3505|When you get near a suspicious spot, a mark appears at the lower right of the top screen.
+3506|Everyone, thank you so, so much!
+3507|We've decided to borrow the Mountain God's power and help {x03}Shirayuki Village{x01}...
+3508|...with all the rebuilding!
+3509|You can take the Sacred Treasure with you. I doubt you lot would misuse it.
+3510|But if you ever do put it to evil use...
+3511|...you could run to the ends of the earth, and my divine wrath would still find you!
+3512|Um, but even so, just taking something scary that might get us cursed...
+3513|Then I'll fix it so it can't be equipped.
+3514|That way, nobody'll put it on by mistake.
+3515|Then here's a thank-you from me, too. Please take this...
+3516|Received the {v1} from Oyuki!
+3517|But for us to accept so many gifts...
+3518|Well, no harm in taking it, right?
+3519|I'll fix it up so it comes in handy sooner or later.

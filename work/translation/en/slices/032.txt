@@ -1,0 +1,80 @@
+2560|Well done finding them! I hadn't the faintest idea where they were.
+2561|Now, let's go and find the others. I'm sure they're somewhere in the {x03}Town of Learning{x01}.
+2562|Everyone's done nothing but fight since you got to the {x03}Town of Learning{x01}...
+2563|...and it's beginning to worry me.
+2564|Fight all you like, but I'm also worried about what those three are up to...
+2565|...so for now, let's go deeper into the {x03}Ruins of the Gods{x01}.
+2566|You've gone and made Princess Summer angry.
+2567|It's nice that you're so lively, but for now, let's go deeper into the {x03}Ruins of the Gods{x01}.
+2568|They have learned to believe in one another again! They are the Keroro Platoon!!
+2569|With their bond stronger than ever, no foe could stand in their way!
+2570|Let's keep this up and go deeper into the {x03}Ruins of the Gods{x01}!
+2571|It seems you've made peace with those three.
+2572|The wind just may be at your backs!
+2573|While it lasts, let's go straight on to the {x03}Demon Castle{x01}.
+2574|The {x03}Demon Castle{x01} is west of the {x03}Ruins of the Gods{x01}.
+2575|Well then, please be careful not to fall off on the way.
+2576|Let's go straight on to the {x03}Demon Castle{x01}.
+2577|My, this city is as big as ever, isn't it?
+2578|Now that you've arrived in {x03}Royal City{x01}...
+2579|...let's go and see Princess Summer. She should be at the knights' guard post.
+2580|You're out of the {x03}Elven Forest{x01} at last.
+2581|Now, it seems the {x03}Sacred Bird's Nest{x01} is to the east of the {x03}Elven Forest{x01}.
+2582|Then let's do our best to get to the {x03}Sacred Bird's Nest{x01}!
+2583|It seems the {x03}Sacred Bird's Nest{x01} is to the east of the {x03}Elven Forest{x01}.
+2584|Let's go north of {x03}Royal City{x01} and get through the {x03}Elven Forest{x01}.
+2585|Let's ask the elves at the {x03}Sacred Bird's Nest{x01} about the Sacred Bird.
+2586|Next, let's go north of the {x03}Sacred Bird's Nest{x01}, to the {x03}Valley of Wind{x01}.
+2587|You've reached the {x03}Valley of Wind{x01}! Then let's go farther in.
+2588|A contest with Lance Corporal Dororo... This sounds like another tough one.
+2589|Well, dawdling here won't solve anything...
+2590|...so first, let's go and look around for anything suspicious.
+2591|Something that isn't moving, when it normally would...
+2592|...or someone who clearly doesn't belong in this town. Check them all!
+2593|A lot has happened, but you've made it here somehow.
+2594|Then let's go and open that door!
+2595|Come, let's go and open that door!
+2596|The door has opened without a hitch, so come, let's go farther in.
+2597|The door to the {x03}Ruins of the Gods{x01} is open, so first, let's go deeper into the ruins.
+2598|Now that you've come this far, there's only one thing to do...
+2599|Come, Sergeant! Let's go and break the seal on that door!
+2600|That's all of them found!
+2601|Then let's head back to Lance Corporal Dororo.
+2602|Let's head back to Lance Corporal Dororo.
+2603|My, my... Sergeant, just because you lost the contest...
+2604|...there's no need to be so down in the dumps.
+2605|I'm sure everyone in the platoon will understand.
+2606|After all, they're the friends who've been with you all this time, aren't they?
+2607|Come, Sergeant, don't give up! Let's do our best!
+2608|Sergeant, don't be so down in the dumps just because you lost the contest.
+2609|It seems the seal on the castle is broken. To stop the worlds from merging...
+2610|...let's head for the Demon King without a moment's delay.
+2611|To stop the worlds from merging, let's head for the Demon King without a moment's delay.
+2612|With the hopes of everyone they met in this world held in their hearts...
+2613|...here and now, they face the final battle!
+2614|Do your best, Keroro Platoon! Don't lose, Keroro Platoon!
+2615|The future is yours to seize!
+2616|Now then! Let's head for the Demon King!
+2617|Geroo... W-Water... I'm done for... sir...
+2618|Hey, pull yourself together! Can you hear me...?!
+2619|The treasure chest was booby-trapped!
+2620|Hold it right theeere!!
+2621|Sorry, but could you let me have what's inside?
+2622|Please, I really need it! I'm not asking for it for free...
+2623|Aw, don't be so mean.
+2624|Thank you! ...But I don't have much money on me.
+2625|So instead, I'll teach you my special move. It's a closely guarded secret.
+2626|Dororo learned {v1}!
+2627|Thank you so much.
+2628|It seems a warp in space-time is keeping you from going any farther.
+2629|Gero?! I can't get into the living room, sir!
+2630|Hey, Keroro! This door won't open either!!
+2631|This one's no good either...
+2632|I could not go up to the second floor, either.
+2633|It feels as if some invisible wall is blocking the way.
+2634|What is the meaning of this?!
+2635|Ku kuuu ku ku... Give it up, Captain.
+2636|Gero?! But why?
+2637|The teleportation warped space-time.
+2638|Meaning...?
+2639|Well, long story short, you can't go over there.

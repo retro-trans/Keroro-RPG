@@ -1,0 +1,30 @@
+8080|What's trash doing here...? This belongs in the trash can.
+8081|Good. That'll do.
+8082|Kururu got some {x06}Trash{x01}!
+8083|Huh...? Like I'd ever pick that up.
+8084|Kururu put the trash back!
+8085|Dororo got some {x06}Trash{x01}!
+8086|Letting this much trash pile up is bad for one's health.
+8087|I shall take care of this...!
+8088|There, now it is clean.
+8089|All you good kids at home, too: don't leave trash lying around! Put it in the trash can!
+8090|Good kids, don't leave trash lying around! Put it in the trash can!
+8091|....................................
+8092|Oh, sorry, I didn't notice you.
+8093|When I'm wrapped up in my research, I lose track of everything around me.
+8094|The room's a bit messy, but don't mind that.
+8095|My son is a researcher, but as for what he's researching...
+8096|...even when I ask him, I can't make head or tail of it.
+8097|Hm? Are you friends of my son? He's in his room.
+8098|When I grow up, I'm gonna be a researcher, just like my big brother!
+8099|Yes? Why am I doing my research here?
+8100|It's because it makes my little brother happy when I do my research at home.
+8101|When I can see his smile while I work, my research just seems to go better.
+8102|Say, you... Something shady that makes you stronger just by drinking it... Don't you want some?
+8103|I want it
+8104|I might want it
+8105|I want it, please!
+8106|Heh heh heh heh... I knew it. You want it, don't you? Then here, this is for you!
+8107|There's more! Take this, too!
+8108|Hurry up and drink it, and see what it does to you. Heh heh heh heh...
+8109|Heh heh heh heh... How's the Red Soup working out for you...?

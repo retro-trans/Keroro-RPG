@@ -1,0 +1,80 @@
+3120|Well, I'd have stuck out like a sore thumb here in my old getup, wouldn't I?
+3121|I do know how to read a room, you see. That's just the kind of person I am.
+3122|Well, never mind that...
+3123|Why, hello there! What a coincidence!
+3124|Why, hello there! You came to see me again?
+3125|Got {v1} x6? I'll buy the lot for 400 gold.
+3126|Is that...! My sweetheart!! Please, won't you trade with me?!
+3127|Hand over 6 {v1}?
+3128|Thank you! Here, just as I promised.
+3129|Got 400 gold!
+3130|Oh...! What a terrible shame... But so be it. I'll give up for today...
+3131|An offering is 5 gold each time. Would you like to say a prayer?
+3132|Clink!
+3133|You feel as if your luck has changed...
+3134|Gero?! I put in 50 gold by mistake!
+3135|What do I do now?!
+3136|Kuuu ku ku. Give it up, Captain.
+3137|You don't have enough gold.
+3138|Hm, you look hale and hearty. Just leave the rebuilding to us.
+3139|Ohh, good of you to come. I've been waiting for you.
+3140|Gero? Did you need us for something, sir?
+3141|You've likely noticed already, but the village is all rebuilt.
+3142|Now that you mention it, everything does look nice and clean!
+3143|Yeah. So this is your power too, huh? A god's power... is not to be taken lightly.
+3144|Now don't go getting the wrong idea.
+3145|It wasn't my power alone. These folks here lent me theirs, too.
+3146|That's how we got it done.
+3147|Indeed. Lady Oyuki in particular was brimming with enthusiasm.
+3148|Aye, that girl worked her heart out. So hard that even the villagers thanked her for it.
+3149|......At first, Oyuki thought folks here might hold a grudge against her.
+3150|I was a bit worried about that myself, so I kept an eye on her, but......
+3151|Turned out to be nothing to worry about, huh?
+3152|That's about the size of it.
+3153|So? The rebuilding's done. What're you gonna do now?
+3154|Let me think...
+3155|I reckon I'll stay here a while longer.
+3156|I'd like to see how things go for a bit.
+3157|But enough of that. You came all this way, so make yourselves at home.
+3158|You came all this way, so make yourselves at home.
+3159|I've done my share of traveling, but this is still the place that suits me best.
+3160|I think I'll be staying here again for a while.
+3161|Welcome! ...Oh, it's you, Moano.
+3162|What brings you here today? Hm? I don't know those faces behind you...
+3163|Yes, well, you see, it's like this, and then that, and so on and so forth...
+3164|Aha, so that's the story.
+3165|...And that's why I'm showing Uncle and his friends around!
+3166|Uncle, the Grade Shop is...
+3167|...a place where you can trade in the GRADE you've collected.
+3168|First of all, GRADE is points that rate how you act in battle.
+3169|For example, you might land a chain of hits, or finish a battle quickly.
+3170|If you fight well, you'll get lots and lots of it!
+3171|You can trade the points you collect at the Grade Shop...
+3172|...for all sorts of items.
+3173|By the way, you can even trade them here...
+3174|...for curry recipes that make your stats stronger!
+3175|I did tell you before that you can't eat one dish right after another...
+3176|...but curry's the one thing you can keep on eating!
+3177|So eat up and get nice and strong, Uncle!
+3178|...Or should I say, packed with nutrition?
+3179|How was that, Uncle? Did it make sense?
+3180|Got it
+3181|Explain it one more time!
+3182|Sure, no problem!
+3183|Well then, Uncle, next let's go to the {x06}Guardian Shop{x01}.
+3184|Welcome! Take a good long look around.
+3185|Uncle, a shop with this sign out front is a {x06}Guardian Shop{x01}.
+3186|Gero?! What's THAT doing in a place like this?!
+3187|Mr. Sergeant, what do you mean by "that"?
+3188|Look closely, Private Tamama! Look at this sign!
+3189|Tama! Th-This is...!
+3190|So you've finally noticed! It's my beloved {x06}Gunpla{x01}, sir!
+3191|To find it in a place like this... How lucky can I get, sir?!
+3192|This is strange.
+3193|Yeah...
+3194|Strange? What is?
+3195|We were sent flying into another world, and yet...
+3196|What are toys from Earth doing in a place like this?
+3197|Keh... I've got a bad feeling about this... Kuuu ku ku ku.
+3198|Hey, hey! What are you all just standing around over there for?!
+3199|If we don't hurry up and buy some, the Gunpla'll sell out!

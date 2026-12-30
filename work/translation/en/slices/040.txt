@@ -1,0 +1,80 @@
+3200|Gunpla? Uncle, do you by any chance...
+3201|...mean these {x06}Guardians{x01}?
+3202|That's right, sir, but...
+3203|Uncle, these aren't Gunpla. They're called {x06}Guardians{x01}.
+3204|Looks like Gunpla go by the name of Guardians in this world.
+3205|But they sure do look a lot like Gunpla, sir...
+3206|...So what are these Guardians being sold for, exactly?
+3207|They're for equipping!
+3208|Are you listening, Uncle? When you equip a Guardian...
+3209|...it can raise a character's stats...
+3210|...or give them special Ex Skills.
+3211|Those are called {x06}Guardian Skills{x01}...
+3212|...and they have all sorts of effects on you and your friends!
+3213|By the way...
+3214|A Guardian can come with up to three of those skills.
+3215|Check carefully to see which skills each Guardian has...
+3216|...before you buy one!
+3217|...Or should I say, sales promotion?
+3218|How was that, Uncle? Do you understand Guardians now?
+3219|All right!
+3220|Well then, Uncle, I think I've shown you just about everything.
+3221|I'll be getting back to work now.
+3222|Thank you very much, Miss Moano!
+3223|Hmm... Which one should I buy? Decisions, decisions...
+3224|But first I've gotta sell off all that stuff I got from the monsters...
+3225|...or I won't have the money...
+3226|Say, do you know about {x06}Ex Skills{x01}?
+3227|They're skills a character learns by leveling up.
+3228|You can learn up to three of 'em...
+3229|...and most of 'em do different things from Guardian Skills.
+3230|Welcome! Step right up and have a look!
+3231|Welcome, Uncle! Please, have a look around!
+3232|Huh? Uncle, who's that with you?
+3233|What?! The Mountain God?!
+3234|You're traveling with someone like that? That's my Uncle for you!
+3235|Please have a look around too, Mountain God!
+3236|...Or should I say, a red-carpet welcome?
+3237|Welcome, Uncle and Mountain God! Please, have a look around!
+3238|Uncle, you've come at just the right time! ...Or should I say, a chance encounter?
+3239|I met a traveler while I was working the other day...
+3240|...and they taught me how to make Ikinari Dango!
+3241|I tried making some, and it was sooo delicious...!
+3242|So I'm going to teach you, too, Uncle!
+3243|Here you go, Uncle. This is the recipe.
+3244|But you can't make it with just a recipe, so please take these, too!
+3245|{v1}, {v2} and...
+3246|Now you can make Ikinari Dango too, Uncle!
+3247|So, Uncle, what did you come to look at today?
+3248|Welcome, good to see you. Take your time and have a good look.
+3249|Do you want to practice KeroCard battles?
+3250|You don't have any character cards.
+3251|I cannot turn a blind eye to this after all. I must at least learn the full story...
+3252|Going to help that girl? Then let us lend a hand.
+3253|S-Sir Giroro...
+3254|Sneaking off on your own without a word? Don't be such a stranger, sir!
+3255|That's right! This is what friends are for, Dororo!
+3256|Kuuu ku ku kuuu. Well, that's how it is.
+3257|E-Everyone...! Thank you! Thank you!
+3258|Oyuki's the Mountain God's precious bride. The villagers will have her under guard.
+3259|Now that our bonds as a platoon are even stronger... Keroro Platoon, move ouuut!!
+3260|I'd love to put you up, really, but if you haven't got the money, it's no go.
+3261|Gero?! Come to think of it, we are a little short...
+3262|M-Ma'am, isn't there anything you can do for us, sir?
+3263|We made it all the way here through this cold, by the skin of our teeth...
+3264|That's all well and good, but... we hardly get any customers way out here as it is.
+3265|If I start letting folks stay for free, I'll go right out of business.
+3266|(Gero... This is bad! At this rate...!)
+3267|(If we sleep out in a place like this, we'll be frozen solid by morning!)
+3268|(No, worse! What if wild dogs attack us and chase us all over the hills?!)
+3269|(This is bad! Really bad, sir! I've got to do something...!)
+3270|Ma'am... This is my final request!
+3271|Please let us... Please let ME stay here, sir!!
+3272|Ask as many times as you like, I can't help you... Sorry, but try somewhere else.
+3273|Is that so, sir...
+3274|Please wait!
+3275|Ma'am! Won't you please let Uncle and his friends stay?
+3276|If you can't, then I'll pay for them.
+3277|Oh, they're friends of yours, Moano?
+3278|In that case, I don't mind putting them up for a night.
+3279|(Gero?! What a sudden change of attitude!)

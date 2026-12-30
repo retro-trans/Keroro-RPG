@@ -1,0 +1,307 @@
+00
+0 ~ Original Work ~
+1 Mine Yoshizaki
+2 (Monthly Shonen Ace, Kadokawa Shoten)
+6 ~ Cast ~
+7 Sgt. Keroro|Kumiko Watanabe
+8 Private Tamama|Etsuko Kozakura
+9 Cpl. Giroro|Joji Nakata
+10 Sgt. Maj. Kururu|Takehito Koyasu
+11 Lance Cpl. Dororo|Takeshi Kusao
+13 Fuyuki Hinata|Houko Kuwashima
+14 Vinter|Houko Kuwashima
+15 Natsumi Hinata|Chiwa Saito
+01
+0 Summer|Chiwa Saito
+1 Angol Mois|Mamiko Noto
+2 Moano|Mamiko Noto
+3 Moana|Mamiko Noto
+4 Moanne|Mamiko Noto
+5 Momoel|Haruna Ikezawa
+6 Sannojo|Akira Ishida
+7 Oyuki|Ryo Hirohashi
+9 Narrator|Keiji Fujiwara
+11 Gemumu (Agon)|Ryotaro Okiayu
+12 Alea|Kana Asumi
+13 Ilinx|Aki Toyosaki
+14 Mimicry|Haruka Tomatsu
+02
+0 Kawazuhiko|Sachiko Nagai
+1 Capt. Frog|Hidefumi Takemoto
+2 Rain|Hikaru Midorikawa
+3 Kerulos|Ryotaro Okiayu
+5 |Keiji Hirai
+6 |Miwa Yasuda
+7 |Yasuhiko Kawazu
+8 |Tamotsu Nishiwaki
+12 seventh chord Co., Ltd.
+13 Director / Main Programmer
+14 Masanori Minami
+03
+0 Battle Programmer
+1 Kazuki Tsumura
+3 Programmers
+4 Hiromasa Inada
+5 Ikuo Saito
+8 Planning Director
+9 Yasumi Aoki
+11 Main Planner
+12 Keita Takagi
+14 Battle Planner
+15 Hiroshi Ogino
+04
+1 Scenario / Event Planner
+2 Miho Sasaki
+4 Level Design Adviser
+5 Yoshihide Hayakawa
+8 Chief Designer
+9 Daisuke Totani
+11 2D Designers
+12 Masashi So
+13 Ryo Katori
+15 2D Pixel Artists
+05
+0 Shunpei Arisaka
+1 Hisashi Asukama
+2 Koki Hirotani
+3 Hiroyuki Sato
+4 Chiaki Kojima
+7 Chief Scripter
+8 Masaki Shimizu
+10 Scripters
+11 Yuji Arai
+12 Masakazu Hirose
+13 Shinya Tsujii
+14 Yuki Aihara
+15 Keigo Matsunaga
+06
+0 Joji Higuchi
+1 Keisuke Matsumura
+2 Akihiro Kanamori
+6 Sound Designer
+7 Yugen Umemura
+10 Scenario Produced by
+11 Takashi Shigema (Scenario Kobo Gekko)
+13 Main Scenario
+14 Keishi Maeda (Scenario Kobo Gekko)
+07
+0 Scenario Assistance
+1 Takayoshi Kakehashi (Scenario Kobo Gekko)
+4 Production Assistance
+5 Argyle Ltd.
+6 Actual Brain Co., Ltd.
+7 E-Smile Co., Ltd.
+8 Ancient Corp.
+9 Scenario Kobo Gekko
+10 Noise Inc.
+13 Product Manager
+14 Koichi Komizo
+08
+2 Sound Production
+3 Rakuonsha
+4 Sound Production Manager: Yoshimi Sugiyama
+7 Recording Studio
+8 Studio Gong
+11 Recording Assistants
+12 Mai Sunaba
+13 Fumiaki Tanaka
+15 Sound Direction / Recording Engineer
+09
+0 Ton Fabrique Co., Ltd.
+1 Masanori Tsuchiya
+5 Sunrise Inc.
+7 Supervision
+8 Katsumi Mochizuki
+9 Jun Harada
+11 Key Visual
+13 Artwork
+14 Yuki Morimoto
+10
+0 Finishing
+1 Keiichi Funada
+3 Special Effects
+4 Asahi Production
+8 Namco Tales Studio Ltd.
+10 Planning Supervisor
+11 Hidenori Yamauchi
+14 Sound Management
+15 Shuji Ikegami
+11
+2 Music Composers
+3 Hibiki Aoyama
+4 Hiroshi Tamura
+5 Kenta Yabe
+8 Special Thanks
+9 Eiji Kikuchi
+10 Kiyoshi Nagai
+13 Layup Co., Ltd.
+14 Kenji Nakamura
+15 Tomoe Higano
+12
+0 Tomoe Imai
+1 Mariko Yamashita
+2 Nobuya Tajiri
+5 NAMCO BANDAI Games Inc.
+6 Production
+7 Kaname Iuchi
+8 Mika Murakita
+11 Promotion Video Production
+12 Taketoshi Inagaki
+15 Quality Management
+13
+0 Yasuhiro Fukaya
+1 Hajime Igarashi
+4 Promotion
+5 Hirotaka Watanabe
+6 Go Kurosawa
+7 Rie Mukoyama
+8 Tomoko Miyagawa
+11 Sales
+12 Kazuhiro Takabayashi
+13 Masaki Hoshiai
+14 Wakako Hazama
+15 ...and many more people in Sales
+14
+2 Rights
+3 Kuninori Yoshizaki
+4 Tadanari Ishida
+7 Special Thanks
+8 Daisuke Masui
+9 Yuka Mitsuoka
+10 Eriko Bansho
+11 Shinichiro Okamoto
+12 Yoshito Higuchi
+13 Minoru Iwamoto
+14 Tomoyuki Honda
+15 Yuko Sekine
+15
+0 Junichi Nakatsuru
+1 Tsuyoshi Kihara
+2 Yoshihiko Arawi
+3 Hiroshi Igarashi
+4 Shigenori Kanai
+5 Takehito Sasaoka
+6 Minoru Sashida
+7 Takashi Satsukawa
+8 Manabu Sugiyama
+9 Hideki Tanaami
+10 Nobutaka Nakajima
+11 Ken Nakadate
+12 Naoko Metoki
+13 Hideo Yoshizawa
+14 Satoko Asanuma
+16
+1 PAC-MAN
+2 (PAC-MAN ©1980 NBGI)
+4 DIG DUG
+5 (DIG DUG ©1982 NBGI)
+7 Andor Genesis
+8 (XEVIOUS ©1982 NBGI)
+10 MAPPY
+11 (MAPPY ©1983 1984 NBGI)
+13 Gilgamesh
+14 (The Tower of Druaga ©1984 NBGI)
+17
+1 Ki
+2 (The Tower of Druaga ©1984 NBGI)
+4 Clovis
+5 (Dragon Buster ©1984 NBGI)
+7 Red Baron
+8 (Sky Kid ©1985 NBGI)
+10 Battered Runner
+11 (Metro-Cross ©1985 NBGI)
+13 Taira no Kagekiyo
+14 (Genpei Toma Den ©1986 NBGI)
+18
+0 Valkyrie
+1 (The Adventure of Valkyrie ©1986 NBGI)
+3 Sandra
+4 (The Adventure of Valkyrie ©1986 NBGI)
+6 Tarosuke
+7 (Yokai Dochuki ©1987 NBGI)
+9 Wonder Momo
+10 (Wonder Momo ©1987 NBGI)
+12 Beraboh Man
+13 (Bravoman ©1988 NBGI)
+15 Wagan
+19
+0 (Wagan Land ©1987 1989 NBGI)
+2 Richard Miller
+3 (Time Crisis ©1995 NBGI)
+5 Klonoa
+6 (Klonoa: door to phantomile
+7 ©1997 2008 NBGI)
+9 Guntz
+10 (Klonoa Heroes: Densetsu no Star Medal
+11 ©1997 2002 NBGI)
+13 Susumu Hori
+14 (Sakutto Hamareru Hori Hori Action
+15 Mr. DRILLER ©1999-2009 NBGI)
+20
+1 Don Wada
+2 (Taiko no Tatsujin DS: Touch de Dokodon!
+3 ©2000-2007 NBGI)
+5 The Prince
+6 (We Love Katamari ©2003 2005 NBGI)
+8 The King of All Cosmos
+9 (We Love Katamari ©2003 2005 NBGI)
+11 Haseo
+12 (.hack//G.U. ©.hack Conglomerate)
+21
+0 Production Assistance
+1 Kadokawa Shoten Co., Ltd.
+2 Hiroyuki Watanabe
+3 Hideyuki Hitomi
+4 Yukio Hayashi
+6 Kadokawa Pictures, Inc.
+7 Jun Chiba
+8 Kazunari Ishii
+10 Kadokawa Media House Inc.
+11 Akira Tamatsuchi
+12 Hironori Komori
+14 BANDAI Co., Ltd.
+15 Media Department
+22
+0 Yuichiro Takako
+1 Satoshi Kobayashi
+2 Kanako Ishibashi
+3 Nozomi Matsuura
+5 Card Division
+6 Shinnosuke Fukuhara
+7 Kiyohito Nishizawa
+8 Seiichiro Kawamoto
+9 Seiko Yamazaki
+11 Hobby Division
+12 Tsutomu Noguchi
+13 Kenichi Minami
+23
+0 Pole To Win Co., Ltd.
+3 CyberConnect2 Co., Ltd.
+6 Quad Elements Co., Ltd.
+9 Chara-Ani Corporation
+12 Sun-Star Stationery Co., Ltd.
+15 Movic Co., Ltd.
+24
+4 Director
+5 Mamiya Yamada
+9 Production Producer
+10 Takashi Odate
+14 Producer
+15 Shinya Satake
+25
+0 Tomoteru Nanjo
+4 General Producers
+5 Makoto Yoshizumi
+6 Naoki Yanagisawa
+10 Product Managers
+11 Tomoaki Imanishi
+12 Yoshihisa Kanesaka
+13 Ryo Mito
+26
+1 Executive Producers
+2 Shin Unozawa
+3 Toshihiro Nada
+4 Etsuki Sawada
+27
+4 Produced by
+5 NAMCO BANDAI Games Inc.

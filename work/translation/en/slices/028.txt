@@ -1,0 +1,80 @@
+2240|Well, now that you've come this far, there's nothing for it but to do it!
+2241|The peace of {x03}Royal City{x01} rests in your hands!
+2242|Come, Sergeant! The mage is just ahead!
+2243|It seems you're all done seeing the sights in {x03}Vacance City{x01}.
+2244|In that case, let's head for {x03}Royal City{x01}, north of {x03}Vacance City{x01}.
+2245|You're finally here! Let's keep right on going!
+2246|Phew... They don't call it {x03}Thunder Mountain{x01} for nothing, do they?
+2247|I lost count of how many times I was nearly struck by lightning...
+2248|But never mind that. East of {x03}Thunder Mountain{x01}, it seems you'll find {x03}Roughneck Town{x01}.
+2249|First, let's head there.
+2250|It seems {x03}Roughneck Town{x01} is to the east of {x03}Thunder Mountain{x01}.
+2251|My, my. Whatever is the matter, Sergeant?
+2252|You got over {x03}Thunder Mountain{x01}, and now you're going back? Did you forget something?
+2253|Let's do as Rain said, and go to {x03}Roughneck Town{x01} first.
+2254|So this is {x03}Roughneck Town{x01}.
+2255|It looks like quite a gathering place for adventurers.
+2256|Then let's start asking about Princess Summer right away.
+2257|Now, if you're going to join the volunteer army...
+2258|...you'll have to find a {x06}Sacred Bird's egg{x01} somewhere on this mountain.
+2259|Pfft... I've got sand in my mouth... My, what an awful sandstorm.
+2260|Oh, that's right. Sergeant, do keep an eye on your water gauge.
+2261|It's the gauge at the top left of the top screen.
+2262|If it runs out, something dreadful will happen...
+2263|...so please watch how much you have left.
+2264|If your water gauge runs low, look for the oases dotted around this {x03}desert{x01}.
+2265|Stop at one, and your gauge will be refilled.
+2266|Truly the water of life!
+2267|Also, I hear there are monsters that set traps for travelers...
+2268|...so please be careful. Well then, I'll be off!
+2269|Sergeant, do keep an eye on your water gauge.
+2270|You're out of the {x03}desert{x01} at last! Whew, that was hot!
+2271|I very nearly dried up.
+2272|Now that you're out of the {x03}desert{x01}, let's go northeast of the {x03}desert{x01}...
+2273|...to the {x03}Desert Oasis{x01}. You can stock up on items and take a break.
+2274|Ahh, there's nothing like an oasis, is there?
+2275|By the way, Sergeant, are you all stocked up on items?
+2276|Your next stop is the {x03}Mage's Tower{x01}, after all...
+2277|...so please make sure you're good and ready.
+2278|By the way, it seems the {x03}Mage's Tower{x01} is north of the oasis.
+2279|They say that the more you fight, the closer you are...
+2280|...but this is no time for fighting!
+2281|You have all the legendary gear, so there's only one thing left to do!
+2282|Come, Sergeant! Let's head for the {x03}Demon Castle{x01}!
+2283|He came out to give you a proper welcome. What a nice Demon King!
+2284|Now, to get back to your own world, you'll first have to go and see the Demon King.
+2285|To get back to your own world, you'll first have to go and see the Demon King.
+2286|My, this is getting exciting, isn't it?
+2287|I've watched over you all this time, Sergeant, and I'm a little moved myself... *sniff*
+2288|Now then! Let's pull ourselves together and head for the Demon King!
+2289|Back to the world where you belong!
+2290|Now then! Let's head for the Demon King! Back to the world where you belong!
+2291|Just when you thought you could go home, something terrible had to happen.
+2292|Your problems are piling up, but let's take what's in front of you one thing...
+2293|...at a time. To start with, let's head for the {x03}Hinata House{x01}.
+2294|As Sergeant Major Kururu says, let's head for the {x03}Hinata House{x01} first.
+2295|It seems Sergeant Major Kururu has something in mind.
+2296|I'd expect no less of him.
+2297|Now, about the shutters on the way to the lab. When you press a switch...
+2298|...it seems the shutters with red and blue lines take turns opening and closing.
+2299|Open and close them just right, and let's get to Sergeant Major Kururu's lab.
+2300|My, my, whatever is the matter?
+2301|If you're going to the {x03}Platoon Base{x01}, the way in is in the Sergeant's room, remember?
+2302|It's that thing like a refrigerator, with a star on it.
+2303|I understand if your head can't keep up with this sudden turn of events...
+2304|...but this is no time to stand around.
+2305|Come now, let's press on.
+2306|Come on, come on, let's press on.
+2307|A radar AND a ship! Sergeant Major Kururu certainly knows how to arrange things.
+2308|I'd like to learn to be that efficient myself.
+2309|Now, before you go rushing off to where the legendary gear is...
+2310|...let's sail southwest from the {x03}Hinata House{x01} and gather some information.
+2311|You've reached the {x03}Demon Castle{x01} at last! Then let's head for the door at the back.
+2312|Fancy meeting the Mountain God again in {x03}Castle Town{x01}! It's a small world, isn't it?
+2313|At this rate, you may just run into yet another...
+2314|...lookalike of someone you know!
+2315|*ahem* But never mind that. For now, let's ask around about those three.
+2316|There's a meeting hall in {x03}Castle Town{x01}, too, so you may well learn something useful.
+2317|He wants you to talk Sannojo round? That sounds like quite a job.
+2318|Now, for the time being, let's go and look for Sannojo.
+2319|I'm sure he's somewhere inside the castle.

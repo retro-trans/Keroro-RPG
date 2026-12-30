@@ -1,0 +1,80 @@
+160|This is the end of what you can play in this ROM version.
+161|The tree branches are tangled together. It doesn't look like you can go any farther.
+162|Grrrrrrrrrr...
+163|{x09}{x01}KYAAAAAAH!!
+164|...!!
+165|Here they come!!
+166|Eeeeek!
+167|It's a dead end up ahead, you know.
+168|That gave me a fright, sir...
+169|Didn't we take a wrong turn somewhere?!
+170|Looks like it's a dead end from here.
+171|Let's go back and check!
+172|Lend your ear to the children's song, and the way shall open.
+173|I'm one of the Mountain God's messengers. Tama the cat, at your service, meow.
+174|Want to hear what I've got to say, meow?
+175|About Difficulty
+176|About the map
+177|Never mind
+178|Has your journey been hard so far, meow?
+179|Meow... Then there's nothing more I can do for you. You lot hang in there, meow.
+180|Have hope, meow. Give up on life and that's when the game's over, meow.
+181|Then I'll go easy on you, meow. Be grateful, meow.
+182|Difficulty has been set to {x06}Easy{x01}.
+183|That should do it, meow. Good luck, meow.
+184|You lot are amazing, meow. Keep it up, meow.
+185|But in case it gets too hard along the way, I'll tell you about {x06}Difficulty{x01}, meow.
+186|You can change the Difficulty from Options in the System menu, meow.
+187|There are three levels of Difficulty: {x06}Easy{x01}, {x06}Normal{x01} and {x06}Hard{x01}.
+188|The foes get stronger in that order, meow.
+189|As the story goes on, even higher Difficulty levels might show up, meow.
+190|Find the play style that suits you, meow.
+191|Looks like you already know, but you can change the {x06}Difficulty{x01}, meow.
+192|If you'd like to get rid of the map on the bottom screen...
+193|...I can wipe it from your memories, meow. ...What'll it be, meow?
+194|There, it's gone, meow. Come back if you want it wiped again, meow.
+195|Uncle, {x03}Shirayuki Village{x01} isn't this way!
+196|It's southeast of here. Let's go straight there, no detours!
+197|...Or should I say, no rest day or night?
+198|Gero?! When did I wander all the way out here...?
+199|Right now, we need to gather info on the Sacred Treasure in {x03}Shirayuki Village{x01}, sir!
+200|Tama... Where are we...? There's nothing here.
+201|Let's go back to {x03}Shirayuki Village{x01} and gather info on the Sacred Treasure!
+202|We've got no time to loaf around in a place like this.
+203|Right now, we should be gathering info on the Sacred Treasure in {x03}Shirayuki Village{x01}.
+204|Well, isn't this a chilly little place?
+205|For now, how about we gather info on the Sacred Treasure in {x03}Shirayuki Village{x01}...?
+206|What a desolate place this is...
+207|But for now, we must gather information on the Sacred Treasure in {x03}Shirayuki Village{x01}.
+208|For now, we shall gather information on the Sacred Treasure in {x03}Shirayuki Village{x01}.
+209|Gero! Look, over there!
+210|Lady Oyuki! I shall lend you my aid! Nin!
+211|Oh, for...! I told you not to get in my way!
+212|Gero? In your way? How so? We thought we were coming to your rescue, sir.
+213|I was this close to getting them to tell me where the Mountain God is!
+214|Where the Mountain God is? Lady Oyuki, what are you saying?
+215|That's quite enough!
+216|So you've shown yourself, Mountain God!
+217|That's the Mountain God? He looks like a teeny little boy!
+218|That kid's the Mountain God who takes brides as sacrifices...?
+219|Sacrifices? Don't go giving folks the wrong idea.
+220|The bride just can't leave the mountain, 'cause she guards the village's protection with me.
+221|My familiars never came back, so I got to wondering... You there, girl!
+222|Trying to learn where I live, were you? ...After the village's Sacred Treasure, eh?
+223|Gulp!!
+224|B-But you're too late! I'm not going to be your bride!
+225|You're going to tell me how to break the village's protection!
+226|So with the protection gone, you'd let your friends in and steal the Sacred Treasure.
+227|Double gulp!!
+228|He looks like a shrimp, but isn't he crazy smart?
+229|Once the protection's gone, anyone can enter the village...
+230|...and the Sacred Treasure can be carried right out of the shrine grounds!
+231|I see. But there's no need for me to tell you a thing.
+232|When you refused to be the bride, the protection was already...
+233|Wh-What is that?!
+234|This is terrible, sir! The village is on fire!
+235|At this rate, some of the villagers may lose their lives!
+236|Are you content with that, Lady Oyuki?!
+237|What do you want from me? I'm a ninja, and this is my job!
+238|Besides, from what I was told, it shouldn't get all that bad...
+239|Everyone, back to the village! You are coming with us, Lady Oyuki!

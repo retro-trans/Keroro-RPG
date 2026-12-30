@@ -1,0 +1,80 @@
+640|Then while Kururu works on that, we'll get ready for the enemy attack, sir!
+641|Are you ready?
+642|Uncle! There's a new intruder in the underground base!
+643|An intruder in our underground base?! Who the...?
+644|Hee hee! Look at you, building a hideout in a place like thiiis!
+645|Trying to sneak around behind the great Mimicry's back? What aaare you plotting?
+646|Y-You're...
+647|You think you can get the jump on us? The great Mimicry won't allow it!
+648|Come on out, everyone!
+649|Minions, get theeem!
+650|It's sad, but this is war!
+651|The barrage is too thin! What are you people doing?!
+652|Uncle, there's one enemy left!
+653|You have to fight by always thinking two or three moves ahead, sir!
+654|You won't get us! We won't let you get us, sir!
+655|Gero... Is it over, sir?
+656|Rrraaagh!! Where'd that little brat go?!
+657|She is nowhere to be seen. As ever, she is quick to flee.
+658|Yo, sorry to keep you waiting.
+659|Kururu! What were you doing?! We had a terrible time out here!
+660|Ku ku kuuu. What are you on about? I rushed to finish this for you.
+661|Don't fall over when you see it. First up, ta-da!
+662|It's a radar that can track the faint radio waves given off by legendary gear.
+663|There's new legendary gear wherever this arrow points.
+664|Is that so?! That is amazing!
+665|But it doesn't look like we can get out there without a ship, sir.
+666|Ku ku kuuu. Thought you'd say that, so out of our old ship's wreckage... here, ta-da!
+667|Gero?! Wh-What's this...?!
+668|I call it the King Kero Ship. Building it out of scraps wasn't easy, you know.
+669|It handles pretty much the same as the Captain's ship.
+670|It's a bit smaller than the Captain's, though.
+671|Kururu, you're amazing!
+672|I'm not done yet. And last, a little bonus. Here, ta-da!
+673|The Support system's performance has improved!
+674|I bumped up the battery capacity and the number of people you can call.
+675|A radar that picks up new legendary gear, a ship, and an upgraded Support system...
+676|With this much work done, you've got no complaints, right, Captain?
+677|Then, Uncle, here's a present from me, too!
+678|Received the {v1} from Mois!
+679|Mois has been added to your Supports!
+680|Oh, and Uncle, I've kept on analyzing this world, and I found something out.
+681|I'll explain about Super Moves, too.
+682|During battle, press the L Button while Blazing Rise is active to use a Super Move.
+683|Super Moves are very powerful, so save them for the moments that count.
+684|...Or should I say, maximum firepower?
+685|A new entry has been added to the {v1}.
+686|Super Moves?! Roger that, Miss Mois!
+687|Then first, let's test out the King Kero Ship, sir!
+688|In that case, the ship's anchored off the coast south of the Hinata House.
+689|South it is, sir!
+690|To get the new legendary gear, let's go! Out to the great wide sea!
+691|Along with Super Moves, you can now set up two skill sets.
+692|Under {x06}Skills{x01} in the menu, press left or right on the +Control Pad to switch between them.
+693|By default, the new skills are assigned to the A Button, normally used for basic attacks.
+694|By pressing START on the top page of the menu...
+695|...you can change this so they are assigned to L Button + B Button instead.
+696|For details, open the {v1} and read the pages called...
+697|...{x06}Extra Skill Set{x01} and {x06}Input Mode{x01}.
+698|You are about to leave the {x03}Platoon Base{x01}. Is that all right?
+699|To get through here, we need to find a stone tablet carved with a spell.
+700|All we have to do is look for a tablet with writing on it, so it's nothing hard.
+701|Well, I'm counting on you.
+702|Ah, yeah, this is it. This is the tablet with the spell. You stand in front of it, and...
+703|"We, by the leave of all the noble spirits who sleep upon this battlefield...
+704|...do here and now desire to set foot within." ...There we go!
+705|Gero!
+706|Okay, let's go.
+707|The power of the earth runs through here. They say the dragon vein comes up near the surface.
+708|It's supposed to bring good luck, so my family has always held the coming-of-age rite here.
+709|The power of the earth, huh... So that's got something to do with those three...
+710|If I bring back the Proof of Lordship from the very back of this place...
+711|...I'll be recognized as the next lord, and that's the end of the coming-of-age rite.
+712|The thing is, there are three trials in the {x03}Dragon Vein Grotto{x01}.
+713|The first is the Path of Silence.
+714|It's a trial where you must keep silent before the statues of the gods.
+715|Whatever you do, stay quiet in front of the statues. Got it?
+716|Roger that, sir! Now, let's go!
+717|Oh, hold on... Looks like we haven't stopped by the {x03}Mountain Temple{x01} yet.
+718|It's northeast of here, so let's head there first.
+719|The {x03}Mountain Temple{x01} is northeast of here, so let's head there.

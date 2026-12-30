@@ -1,0 +1,80 @@
+5680|Spending time with you youngsters makes me feel young again myself ♪
+5681|Hmph! Young folk these days are so stingy.
+5682|Will you trade with me again sometime?
+5683|I wonder if anyone would trade 2 {v1} for 1 {v2}...
+5684|Youngster, if you have 2 {v1}...
+5685|...would you trade them for 1 {v1}?
+5686|They're both just Normal cards, mind you. Well? Will you trade?
+5687|1 {v1} and 2 {v2}...
+5688|Thank you kindly!
+5689|Now then, time to go play with the neighborhood children again today.
+5690|Time to go play with the neighborhood children again today.
+5691|I'll show them what I'm made of ♪
+5692|You there... Might I have a moment? Yes, yes, you, the green gentleman.
+5693|You mean me, sir?
+5694|Yes, you. I see the shadow of death upon your face.
+5695|You are going to die very soon.
+5696|Gero?! N-No way...! What's going to become of me?!
+5697|Have no fear. There is still time.
+5698|First, please purchase this lucky vase and this crystal ball of good fortune.
+5699|Do that, and you should be able to avoid the worst.
+5700|Ohh! I simply must have those, sir!
+5701|How much are they, by the way?
+5702|That will be 999,999 gold.
+5703|Geroooo?! Th-That's expensive! Can't you make it any cheaper?
+5704|Then how about 99,999 gold?
+5705|Even with one less digit, it's expensive, sir! And... of course I'm not buying it!
+5706|I thought not. I was only joking. By the way, won't you consider changing your name?
+5707|For a limited time only, I'm slashing prices till it hurts, so this reading is free of charge!
+5708|Whether I change it or not, what sort of name would be good for me, sir?
+5709|How about Kerol Kapel? I highly recommend it.
+5710|It's a fine name, but I don't intend to change mine, sir.
+5711|Still, for some reason, I feel a tremendous connection to that name...
+5712|Is it just my imagination?
+5713|I'm sure that's because the name suits you.
+5714|Why not go ahead and change it? A wonderful life awaits you!
+5715|Hmm, you may have a point. Well, maybe just for a second...
+5716|Ohh! I feel like I'm overflowing with power, sir!
+5717|It's like, full force, full power, full speed ahead, sir!
+5718|But I really am better off just being me, sir.
+5719|And on that note, we'll be on our way now, sir!
+5720|I see. Well then, farewell.
+5721|May good fortune await you on the road you walk.
+5722|You there, the gentleman with the tail. Might I have a moment?
+5723|Yes, yes, you. I mean you.
+5724|You... really must be careful not to overeat.
+5725|Tama? I'm the only one who doesn't get changed?
+5726|Ahaha! Well, these things happen.
+5727|That is all I have to say. Take care!
+5728|You there, the red gentleman. Can you spare a moment?
+5729|What is it? We're in a hurry...
+5730|Now, now, I won't take up much of your time.
+5731|You use guns at the moment, don't you?
+5732|Won't you trade them for a sword, and take on an apprentice?
+5733|If you do, you'll walk the path to a brilliant future.
+5734|What's this, all of a sudden? I have no intention of trading them in.
+5735|What a shame. Hmm... It seems your mind is made up.
+5736|Is that all? Then I'll be going.
+5737|Yes, yes. Bye-bye now!
+5738|You there, with the glasses... Might I have a moment?
+5739|Whaaat? I'm a busy guy. If you're selling something, go sell it somewhere else.
+5740|I'm not selling anything. I am but a simple fortune teller.
+5741|Ku ku kuuu. You're saying it yourself? That's one shady fortune teller...
+5742|Shady? How very unkind...
+5743|...So, what do you want?
+5744|Has anyone ever called you "the Necromancer"?
+5745|Who knows? That all you wanted? Then I'm outta here...
+5746|You there, the blue gentleman. Might I have a moment?
+5747|Do you mean me?
+5748|Yes, yes, that's right, that's right.
+5749|...So, blue gentleman, are you always telling terrible jokes?
+5750|No... Not particularly...
+5751|Oh? How odd... Could my reading have been wrong, for once...?
+5752|Is that all you wished to say?
+5753|Yes. I'm sorry to have taken up your time.
+5754|Fortunes may hit, fortunes may miss. Well, sir? Care for a reading?
+5755|Yes, please
+5756|Today doesn't look like a very good day for you.
+5757|It might be best to lie low.
+5758|Oh! It says you're in top form. Something good may be about to happen.
+5759|My, my... This is... No... I couldn't possibly say it out loud...

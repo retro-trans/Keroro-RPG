@@ -1,0 +1,80 @@
+1760|Gerooo...... ..................
+1761|Getting carried away at a time like this! I told you it was dangerous!
+1762|Everybody's fine, so what's the big deal?!
+1763|Now, now, both of you, please calm down...
+1764|We shouldn't fight before the final battle.
+1765|Ku ku ku... Sorry for the wait. I've pinned down exactly where we are.
+1766|We're still a long way from the Demon Castle!
+1767|All the more reason to stop quarreling and make haste to the Demon Castle.
+1768|Dororo's right! Off to the Demon Castle!
+1769|So this is the entrance to the {x03}Elven Forest{x01}.
+1770|Let's use the password right away, sir! "Tnaegres Dna Orfa"!
+1771|Keroro and the others put the {v1} together and held it up to the door!
+1772|Okay, everyone! Let's go!
+1773|I-It's not opening, sir...
+1774|There must be some trick to it. Let's go ask around in the {x03}Town of Learning{x01}.
+1775|You guys have things to do, right?
+1776|I should be getting home soon, too. Hmm, what to do...
+1777|I can't have you leaving me here all alone, either...
+1778|W-Well... If it's just seeing a princess home, I wouldn't mind...
+1779|Princeeeess!!
+1780|Oh? Isn't that Rain? What's the matter?
+1781|It's all come out! His Majesty knows everything! Please return to the castle at once!
+1782|Oh, really? Perfect timing! I was just wishing I had a bodyguard.
+1783|Gero... That's Miss Summer for you. Wild plot twists, as always...
+1784|Well, good luck, you guys. I'll be rooting for you from afar!
+1785|Roger that! You take care too, Miss Summer!
+1786|All right, Keroro Platoon, move ouuut!
+1787|You can see the crater of the undersea volcano.
+1788|Gero... I've had enough of going in by sea, sir...
+1789|Hm? Fog... We might want to slow down a bit.
+1790|Gero? Is sea fog always this scary? I can't see a thing! Yikes!
+1791|For some reason, there seems to be a cliff in the middle of the sea.
+1792|Gero? A cliff in the middle of the sea? How does that work?
+1793|Well, that's what it says on the map, so I guess there's a cliff.
+1794|Gero? The fog suddenly cleared up! What a relief, sir!
+1795|Not really. The helm stopped responding ages ago...
+1796|What?! We can't steer?! Why didn't you say so sooner?!
+1797|Mr. Sergeant... Th-Th-That... Look at that!
+1798|So this is the cliff Kururu was talking about! I mean, seriously...
+1799|Why is there a waterfall in the middle of the sea?! Does anything go around here?!
+1800|Everybody, hold on tight! Gero!
+1801|Geeerooooooooooooooohhh...
+1802|Gerooo! What a spectacular view from the back of the Sacred Bird!
+1803|Ooh, I just had a great idea, sir!
+1804|What is it, Mr. Sergeant?
+1805|While we're at it, how about a tour of all the places we've been so far?
+1806|That's my Mr. Sergeant! What a nice idea!
+1807|Hold it! We don't have time to take it easy like that!
+1808|Even as we speak, who knows what's happening to Natsumi back in our world...
+1809|She's fine, she's fine! No way Miss Natsumi'd lose to a bunch of monsters, right?
+1810|W-Well... You may have a point there...
+1811|Besides, looking back on your journey right before the last boss...
+1812|...is a grand old RPG tradition, sir.
+1813|You're not supposed to say that, Sergeant.
+1814|And so, our first stop is {x03}Royal City{x01}! Off we go, sir!
+1815|We've arrived at {x03}Royal City{x01}, sir!
+1816|It looks so teeny from up here!
+1817|Ha ha! Look! The people are like garbage!
+1818|Looks like Princess Summer and Rain aren't back yet.
+1819|I hope they make it home safely...
+1820|The princess has Sir Rain at her side.
+1821|I am sure they will reach {x03}Royal City{x01} safely.
+1822|Heh... You're right.
+1823|That man would protect the princess with his life.
+1824|...Princess Summer...
+1825|...Honestly, grown-ups are always getting so sentimental. What a pain, sir.
+1826|But Mr. Sergeant, aren't you the same age as Giroro and Dororo?
+1827|Huh?! W-Well, you see, in my case...
+1828|I've got the body of a grown-up, but the mind of a child, sir!
+1829|Isn't that kind of a problem...?
+1830|Nooow then, where shall we go next?
+1831|I wanna go to {x03}Mermaid Cove{x01}, where Momocchi is!
+1832|Then we're off to {x03}Mermaid Cove{x01}, sir!!
+1833|Yaaay!!
+1834|But before that, why don't we drop by Miss Moanne's caravan?
+1835|Grrraaaah!! That womaaaan!!
+1836|How dare she latch onto Mr. Sergeant's teeny-tiny brain cells!!
+1837|I hate her!! I'm so jealouuus!!
+1838|Tamama, my boy... Did you just slip in something rather harsh?
+1839|You're just imagining it, Mr. Sergeant! Come on, on to the next place!

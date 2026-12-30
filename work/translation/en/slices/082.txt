@@ -1,0 +1,80 @@
+6560|Oh! Sannojo! Come play with me!!
+6561|Hmm, sorry, but today's no good. Next time, okay?
+6562|Okay! But next time you've gotta play with me, promise!
+6563|Sannojo! Play with me, play with meee!
+6564|I wonder if Sannojo's not going to play with me today...
+6565|Now, where shall I go today? ♪
+6566|Maybe I'll drop by the gathering hall and see Sannojo.
+6567|Oh, Sannojo! What is it today? Going out? Then take care!
+6568|That son of mine is forever hanging around the gathering hall. What a layabout...
+6569|If that's how it is, mine's the same. He's there day in, day out.
+6570|We both have our troubles, don't we...?
+6571|You couldn't get a word in edgewise!
+6572|Ah, Sannojo. Off somewhere?
+6573|What's come over Sannojo, I wonder? He's gotten so dashing lately.
+6574|I know! It gave me quite a surprise. Did something happen to him?
+6575|Oh, Sannojo. How was that stew I shared with you the other day?
+6576|Mommy talks for so looong. I'm booored...
+6577|I wish Sannojo would come and see me...
+6578|Sannojo! Huh? Are you going out?
+6579|Oh? I don't know your faces. Where did you come from?
+6580|One {v1} and one {v2}...
+6581|Isn't there anyone who'd trade me for those...?
+6582|Your one {v1}...
+6583|...for my one {v1}. Won't you trade?
+6584|Thank you! Let's do this again!
+6585|Awww... Too bad. And I'd finally found someone who has it...
+6586|Thank you! Heehee...! Now I've got the full set!
+6587|Oh? What's the matter? Is there something on my face?
+6588|Step right up! Fresh fish! Caught this very morning!
+6589|I've simply got to make a success of today's business talks.
+6590|Maybe I'll go check out the gathering hall. Hm? If you're curious, go have a look.
+6591|It's the place with the dice on the sign.
+6592|Vegetables, picked fresh this morning! First come, first served!
+6593|You there! Care for a KeroCard battle with me? 3 vs 3, Knockout rules!
+6594|Bah. This is what's wrong with young folks today...
+6595|Hm? What's this? You haven't got any KeroCards...
+6596|Bring some KeroCards, and I'll battle you under Knockout rules.
+6597|Hmm... Beaten by a youngster... I suppose I've still got a ways to go myself...
+6598|Heh... I won't lose to a youngster yet. I'm staying in the game till the day I die!
+6599|Mister, you're in the way there. Can you move?
+6600|Sannojo! Teach me lots of stuff again today!
+6601|Huh? You're not with Sannojo today.
+6602|My mom says I'm not supposed to talk to strangers.
+6603|Oh! Sannojo! What are we gonna play today?
+6604|I wonder if Sannojo's not coming today...
+6605|I mean to stay in this town for a while.
+6606|You lot seem to have your hands full, but take care of yourselves.
+6607|My mom told me to watch out for {x06}Petrify{x01} in battle.
+6608|When you're petrified, an icon shows up above your HP gauge.
+6609|And then you can't do anything at all, she said.
+6610|If your whole party gets petrified, it's game over...
+6611|But you can cure it with magic or an item, or by finishing the battle.
+6612|Oh, and she said there are Ex Skills that can prevent it, too!
+6613|Got {v1} x6? I'll give you 970 gold for the lot.
+6614|Got {v1} x6? I'll buy the lot for 820 gold.
+6615|Got 970 gold!
+6616|Got 820 gold!
+6617|Hey there. So, how was it, meeting my old man face-to-face?
+6618|He was lamenting that you won't take over the castle, sir.
+6619|Hmm, I see... I feel bad for him, but I'm no good at walking a path laid out for me.
+6620|He said he wants you to at least go through the coming-of-age rite.
+6621|All I want is to live free and enjoy my painting and poetry. What a pain...
+6622|Well, I'll do the coming-of-age rite one of these days, when I'm in the mood.
+6623|You sure you can afford to be that laid-back? Your old man's hiding something from you.
+6624|Something was bugging me, so I ran a little scan on your old man's body.
+6625|That old man of yours... there's no telling how long he's got to live.
+6626|Really...?
+6627|Well, it's up to you whether you believe it or not. But...
+6628|He went and asked total strangers like us for help. Normally, you'd figure something's up.
+6629|I see... My old man...
+6630|...All right.
+6631|I'll do the coming-of-age rite. And you'll all help me, of course. Right?
+6632|Gero! So you're up for it?! We'd be delighted to help, sir!
+6633|Wait, hold on. We're in the middle of our search for the legendary gear...
+6634|You just don't get it, do you, Giroro? Sannojo's going to be the next lord!
+6635|If we lend him a hand, we might just get a great big fat reward later!
+6636|So that's what you were after. I knew it...
+6637|Well, duh! Do good things for others, and good things come back to you, sir!
+6638|For the coming-of-age rite, I go here, umm... to the {x03}Dragon Vein Grotto{x01}...
+6639|...and bring back the Proof of Lordship.

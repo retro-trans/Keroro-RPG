@@ -1,0 +1,80 @@
+7360|All right, I'll tell you. Don't be too shocked, okay?
+7361|I love handicrafts. I'd make things myself...
+7362|...and come to this town to sell them now and then, partly for some pocket money.
+7363|That's how I met the old man. He said he'd support me, so I could stay at his place...
+7364|...and polish my craft as much as I like. Well? Pretty amazing, huh?
+7365|Aren't I amazing?
+7366|This is the {x03}Mystic Island{x01}. If you do not have permission, please go home.
+7367|If you keep pestering me, I'll sing, you know.
+7368|...Oh, that's the {v1}. Please forgive me.
+7369|So you have the princess's permission. Please, go on through.
+7370|What a colorful island! It's just like a fairy-tale land, sir!
+7371|It feels like we're at a resort!
+7372|Wow! This is amazing! I had no idea there was a place like this!
+7373|Now then, let us ask about {v1} at once.
+7374|Let's gather information on {v1}, sir!
+7375|Let's ask the mermaids about {v1}!
+7376|We need to gather information on {v1}.
+7377|Well, it can't hurt to hear what they've got to say about {v1}.
+7378|First, let us ask about {v1}.
+7379|Welcome to the {x03}Mystic Island{x01}.
+7380|It has been such a long time since anyone but our own kind came here.
+7381|You have the princess's permission, so I'm sure it will be fine...
+7382|...but please don't do anything to spoil the island.
+7383|If even this place were ruined, it would truly be the end of the island...
+7384|It's you...!
+7385|I hear you defeated the monster that was nesting in the jungle.
+7386|Thank you so very much.
+7387|Now I can stand guard with an easy mind.
+7388|Nothing out of the ordinary so far. That's thanks to you, too.
+7389|............I'll give you one warning. You'd better stay away from the {x03}Jungle{x01}.
+7390|It's a dangerous place, even for us...
+7391|......Don't go near the {x03}Jungle{x01}.
+7392|.........You beat... the monster......... ........................Thank you...
+7393|.........You're getting in the way... of my guard duty...... Don't talk to me.........
+7394|Hm? All done? Want to board the ship, then?
+7395|I still have things to do
+7396|Yeah? Then give me a shout when you're finished.
+7397|Huh? {x06}Mermaid Grass{x01}?
+7398|Let me see... I'm afraid there isn't any left around here...
+7399|If there's any at all, it would be in the {x03}Jungle{x01}, to the north of here.
+7400|But lately, monsters have been gobbling it up, so there's less and less of it.
+7401|There may not be any left there, either...
+7402|Hmm. Sounds like {v1} grows in the {x03}Jungle{x01}.
+7403|Then the Keroro Platoon is moving out, sir!
+7404|There may be some {x06}Mermaid Grass{x01} in the {x03}Jungle{x01}, north of here.
+7405|But... there are dangerous monsters there, too, so I can't recommend it...
+7406|I'm glad you found the {x06}Mermaid Grass{x01}.
+7407|But how did you ever make it back safely?
+7408|Huh? You defeated that monster? Incredible...
+7409|Ah... No, more importantly, thank you!
+7410|That monster was giving us trouble, too.
+7411|Thank you so much!
+7412|Hello! Lovely weather again today, isn't it?
+7413|I hear Lady Momoel gave you her permission?
+7414|Here, have this! A little something to mark our new friendship!
+7415|It's a traditional dish of ours. It makes your body feel light.
+7416|I don't know if you'll like it, but give it a try at least once♪
+7417|Gooey Soup is a traditional dish of ours. It makes your body feel light.
+7418|Welcome! It's 120 gold a night!
+7419|So, how was it, falling asleep to the sound of the waves?
+7420|Doesn't it feel great? Okay, have a nice trip!
+7421|Um, it looks like you don't have enough money.
+7422|Oh? You don't want to? Then please keep an eye on your health!
+7423|Weeelcome! Take your time and look around!
+7424|Wooow, what a beautiful place! Looks like we're finally out of the forest.
+7425|Let us go around and ask the elves about the Sacred Bird.
+7426|I am indeed the mayor. You wish to meet the Sacred Bird, you say?
+7427|You came all the way through that forest just for that...? Very well.
+7428|As a special favor, I grant you entry to the {x03}Valley of Wind{x01}!
+7429|Gero! That's a big help, sir!
+7430|Overcome the elves' trial, and claim the {v1}.
+7431|Do that, and the Sacred Bird will surely lend you its power.
+7432|How unusual, for people to come all the way out here.
+7433|This is the {x03}Sacred Bird's Nest{x01}. Please be careful not to trample it.
+7434|Also... I'll mention this just in case. If you get tired, try drinking from the spring there.
+7435|It'll wash your fatigue away and leave you feeling refreshed.
+7436|This is the {x03}Sacred Bird's Nest{x01}. Please don't trample it.
+7437|Also... If you get tired, try drinking from the spring there.
+7438|It'll wash your fatigue away and leave you refreshed.
+7439|Welcome. If anything catches your eye, just give me a shout.

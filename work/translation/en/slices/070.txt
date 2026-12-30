@@ -1,0 +1,80 @@
+5600|Well, being a princess is so boring.
+5601|Besides, in my experience, whenever I'm in trouble, somebody always comes to help.
+5602|Oh, hello, everyone! Is something the matter?
+5603|Seeee? What did I tell you?
+5604|Wh-What kind of crazy plot twist is this?! The princess's special power is terrifying!
+5605|My, my, some people really are born lucky, aren't they? That's a princess for you!
+5606|Well, if it isn't Miss Moanne! Thank you for all your help the other day, sir!
+5607|It's been a while, Uncle! Is something wrong?
+5608|We want to go to the {x03}Town of Learning{x01}, but we don't know how to get there...
+5609|Oh, in that case, why not have the Sacred Bird carry you there?
+5610|The bird that saved us at the {x03}Mage's Tower{x01}!
+5611|The Sacred Bird has been friends with the elves since long ago...
+5612|They say it lives in the {x03}Sacred Bird's Nest{x01}, deep in the {x03}Elven Forest{x01}.
+5613|That's Miss Moanne for you! You know so much, sir!
+5614|You just pick these things up when you're always traveling.
+5615|But I'm pretty sure outsiders aren't allowed into the {x03}Sacred Bird's Nest{x01}...
+5616|That's right. But you'll be fine if you use the password passed down among us wanderers.
+5617|"Tnaegres Dna Orfa"! Please say this at the entrance to the forest.
+5618|Oh, and the {x03}Elven Forest{x01} is just north of here, {x03}Royal City{x01}.
+5619|Well then, Uncle, I'll be praying for your safe journey.
+5620|...Or should I say, bon voyage?
+5621|You've been a great help, sir! Take care, Miss Moanne!
+5622|Now then, Keroro Platoon, moving out! To the {x03}Elven Forest{x01}!
+5623|Geeero gero gero gero gero!
+5624|For yours truly, that was a piece of cake, sir!
+5625|Wait, my name's been changed, sir!
+5626|This is bad! I have to put the goods back, and fast!
+5627|This is {x03}Royal City{x01}, dears. Have you come to see the sights?
+5628|Welcome, Keroro and friends. This is {x03}Royal City{x01}.
+5629|You can see the castle and the fountain both from here. It's so pretty!
+5630|If only Sir Rain were here too, it would be perfect...
+5631|There she is, standing by the fountain... Ah... She's beautiful again today...
+5632|Ugh... I want to talk to her, but I just can't do it...
+5633|A reward for finding the princess, huh...? Now that's a sweet deal!!
+5634|They already found the princess?! Damn it... My reward...!!
+5635|The one who saved the princess is a hero, you say?
+5636|By rights, that should've been me...!
+5637|Have you heard, my dear? They say Princess Summer has been kidnapped!
+5638|First that mage the other day, and now this... These are dangerous times, aren't they?
+5639|Have you heard, my dear? They say Princess Summer has been found safe and sound.
+5640|I say, my dear, have you heard?
+5641|They say the heroes who saved Princess Summer are in our kingdom right now!
+5642|Princess Summer, kidnapped! Isn't it frightening, my dear?
+5643|Princess Summer was found safe and sound! Isn't it wonderful, my dear?
+5644|I do wonder what the heroes who saved Princess Summer are like, my dear!
+5645|It seems Sir Rain is back. Oh, I can't wait to see him...!
+5646|Sir Rain, coming to the princess's rescue... Ahh! How dreamy...!
+5647|I don't care who these heroes are. Sir Rain is dreamier, and that's that!
+5648|Of course they made Sir Rain the head knight. Who else could it be?
+5649|If you have business here, please go to the guard post.
+5650|Welcome! Please, go right through.
+5651|Ahead are the castle and the guard post. Don't try anything funny, got it?
+5652|Welcome! You'll find Sir Rain inside.
+5653|The princess, kidnapped... Still, that reward sure is tempting...
+5654|Shame about the reward, but I'm glad the princess is safe.
+5655|Save the princess and you're a hero, huh? Damn... I'm so jealous.
+5656|I'm gonna save the princess! So don't you get in my way!!
+5657|I'm gonna be a cool knight, too, so I can protect the princess!
+5658|I'm gonna be a hero!
+5659|But how do you get to be a hero, anyway?
+5660|Is it true that Summer's gone missing...?
+5661|I'm so glad Summer came back!
+5662|They say somebody called Hero saved our kingdom!
+5663|But who's this Hero person, I wonder?
+5664|Hey, mister! Play a 3 vs 3 KeroCard battle with me!
+5665|Aww... You meanie... Fine, then! Hmph!
+5666|Okay, ready? Here I go!
+5667|Wait, what...? You don't have any KeroCards, mister.
+5668|Who doesn't have KeroCards these days? You're so behind the times.
+5669|These are just my spares, but here, you can have them.
+5670|When you buy some KeroCards, come and have a KeroCard battle with me!
+5671|Huh? Mister, you still haven't bought any KeroCards?
+5672|Hurry up and buy some, so we can have a KeroCard battle!
+5673|Aww, man... I thought I could win... I gotta get Mommy to buy me more KeroCards...!
+5674|Yaaay! You're pretty bad at this, mister! Heh heh!
+5675|I wonder if anyone would trade 3 {v1} for 1 {v2}...
+5676|Is there nobody out there who'll trade with me...?
+5677|Youngster, if you happen to have 3 {v1}...
+5678|...would you trade them for 1 {v1} of mine?
+5679|You have my thanks!

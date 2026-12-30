@@ -1,0 +1,706 @@
+[
+ {
+  "id": 0,
+  "en": "Yes"
+ },
+ {
+  "id": 1,
+  "en": "No"
+ },
+ {
+  "id": 2,
+  "en": "Grrrrrrrrrr..."
+ },
+ {
+  "id": 3,
+  "en": "About Difficulty"
+ },
+ {
+  "id": 4,
+  "en": "About the map"
+ },
+ {
+  "id": 5,
+  "en": "Never mind"
+ },
+ {
+  "id": 6,
+  "en": "Close the floodgate"
+ },
+ {
+  "id": 7,
+  "en": "Open the floodgate"
+ },
+ {
+  "id": 8,
+  "en": "Don't turn it"
+ },
+ {
+  "id": 9,
+  "en": "Which exit would your friend pick?"
+ },
+ {
+  "id": 10,
+  "en": "Is the exit ahead the right one?"
+ },
+ {
+  "id": 11,
+  "en": "Isn't the elf at the gate a jerk?"
+ },
+ {
+  "id": 12,
+  "en": "Point it \"↑\""
+ },
+ {
+  "id": 13,
+  "en": "Point it \"→\""
+ },
+ {
+  "id": 14,
+  "en": "Point it \"↓\""
+ },
+ {
+  "id": 15,
+  "en": "Point it \"←\""
+ },
+ {
+  "id": 16,
+  "en": "Leave it alone"
+ },
+ {
+  "id": 17,
+  "en": "Pull it"
+ },
+ {
+  "id": 18,
+  "en": "Don't pull it"
+ },
+ {
+  "id": 19,
+  "en": "Light it"
+ },
+ {
+  "id": 20,
+  "en": "Don't light it"
+ },
+ {
+  "id": 21,
+  "en": "Take it back"
+ },
+ {
+  "id": 22,
+  "en": "Leave it there"
+ },
+ {
+  "id": 23,
+  "en": "Set the Fire Orb"
+ },
+ {
+  "id": 24,
+  "en": "Never mind"
+ },
+ {
+  "id": 25,
+  "en": "Set the Water Orb"
+ },
+ {
+  "id": 26,
+  "en": "Set the Wind Orb"
+ },
+ {
+  "id": 27,
+  "en": "Set the Earth Orb"
+ },
+ {
+  "id": 28,
+  "en": "Hand over the Angel Bell"
+ },
+ {
+  "id": 29,
+  "en": "Hand over the Devil Bell"
+ },
+ {
+  "id": 30,
+  "en": "Light"
+ },
+ {
+  "id": 31,
+  "en": "Darkness"
+ },
+ {
+  "id": 32,
+  "en": "Attack"
+ },
+ {
+  "id": 33,
+  "en": "Defense"
+ },
+ {
+  "id": 34,
+  "en": "Speed"
+ },
+ {
+  "id": 35,
+  "en": "Weapons"
+ },
+ {
+  "id": 36,
+  "en": "Muscle"
+ },
+ {
+  "id": 37,
+  "en": "King of the Sky"
+ },
+ {
+  "id": 38,
+  "en": "King of the Land"
+ },
+ {
+  "id": 39,
+  "en": "King of the Sea"
+ },
+ {
+  "id": 40,
+  "en": "Stay"
+ },
+ {
+  "id": 41,
+  "en": "Don't stay"
+ },
+ {
+  "id": 42,
+  "en": "Stay"
+ },
+ {
+  "id": 43,
+  "en": "Take the tour"
+ },
+ {
+  "id": 44,
+  "en": "Turn it down"
+ },
+ {
+  "id": 45,
+  "en": "Got it"
+ },
+ {
+  "id": 46,
+  "en": "Explain it one more time!"
+ },
+ {
+  "id": 47,
+  "en": "6 Masks"
+ },
+ {
+  "id": 48,
+  "en": "6 Shinobi Garb"
+ },
+ {
+  "id": 49,
+  "en": "Don't hand anything over"
+ },
+ {
+  "id": 50,
+  "en": "Give it"
+ },
+ {
+  "id": 51,
+  "en": "Ignore it"
+ },
+ {
+  "id": 52,
+  "en": "Report him to the Captain"
+ },
+ {
+  "id": 53,
+  "en": "Keep quiet"
+ },
+ {
+  "id": 54,
+  "en": "Isn't anything fine?"
+ },
+ {
+  "id": 55,
+  "en": "Curry"
+ },
+ {
+  "id": 56,
+  "en": "Make nothing, on purpose"
+ },
+ {
+  "id": 57,
+  "en": "Board"
+ },
+ {
+  "id": 58,
+  "en": "Don't board"
+ },
+ {
+  "id": 59,
+  "en": "Board the ship"
+ },
+ {
+  "id": 60,
+  "en": "Don't board"
+ },
+ {
+  "id": 61,
+  "en": "Stay a pirate"
+ },
+ {
+  "id": 62,
+  "en": "Become a bandit"
+ },
+ {
+  "id": 63,
+  "en": "Be a good son"
+ },
+ {
+  "id": 64,
+  "en": "6 Soul Stones"
+ },
+ {
+  "id": 65,
+  "en": "6 Rusty Swords"
+ },
+ {
+  "id": 66,
+  "en": "Go to another town"
+ },
+ {
+  "id": 67,
+  "en": "Get off the ship"
+ },
+ {
+  "id": 68,
+  "en": "Don't go anywhere"
+ },
+ {
+  "id": 69,
+  "en": "City of Water"
+ },
+ {
+  "id": 70,
+  "en": "Never mind"
+ },
+ {
+  "id": 71,
+  "en": "Town of Joy"
+ },
+ {
+  "id": 72,
+  "en": "Port Town"
+ },
+ {
+  "id": 73,
+  "en": "6 Black Notebooks"
+ },
+ {
+  "id": 74,
+  "en": "4 Wrestling Pants"
+ },
+ {
+  "id": 75,
+  "en": "6 Magical Wands"
+ },
+ {
+  "id": 76,
+  "en": "6 Farm Shovels"
+ },
+ {
+  "id": 77,
+  "en": "4 Luxury Pelts"
+ },
+ {
+  "id": 78,
+  "en": "4 Super Alloys"
+ },
+ {
+  "id": 79,
+  "en": "Enter"
+ },
+ {
+  "id": 80,
+  "en": "Hear the rules"
+ },
+ {
+  "id": 81,
+  "en": "Never mind"
+ },
+ {
+  "id": 82,
+  "en": "Keroro"
+ },
+ {
+  "id": 83,
+  "en": "Tamama"
+ },
+ {
+  "id": 84,
+  "en": "Giroro"
+ },
+ {
+  "id": 85,
+  "en": "Kururu"
+ },
+ {
+  "id": 86,
+  "en": "Dororo"
+ },
+ {
+  "id": 87,
+  "en": "Go back"
+ },
+ {
+  "id": 88,
+  "en": "Normal"
+ },
+ {
+  "id": 89,
+  "en": "Extra"
+ },
+ {
+  "id": 90,
+  "en": "Rank 1"
+ },
+ {
+  "id": 91,
+  "en": "Rank 2"
+ },
+ {
+  "id": 92,
+  "en": "Rank 3"
+ },
+ {
+  "id": 93,
+  "en": "Rank 4"
+ },
+ {
+  "id": 94,
+  "en": "Rank 5"
+ },
+ {
+  "id": 95,
+  "en": "Yes, please"
+ },
+ {
+  "id": 96,
+  "en": "What's KeroCard battle?"
+ },
+ {
+  "id": 97,
+  "en": "What are the battle rules?"
+ },
+ {
+  "id": 98,
+  "en": "Other"
+ },
+ {
+  "id": 99,
+  "en": "What's a KeroCard battler?"
+ },
+ {
+  "id": 100,
+  "en": "What's a KeroCard vending machine?"
+ },
+ {
+  "id": 101,
+  "en": "What's a KeroCard practice machine?"
+ },
+ {
+  "id": 102,
+  "en": "Never mind"
+ },
+ {
+  "id": 103,
+  "en": "Yes"
+ },
+ {
+  "id": 104,
+  "en": "No, that's all"
+ },
+ {
+  "id": 105,
+  "en": "6 Orb Fragments"
+ },
+ {
+  "id": 106,
+  "en": "6 Rusty Spears"
+ },
+ {
+  "id": 107,
+  "en": "You bet!"
+ },
+ {
+  "id": 108,
+  "en": "I could never do that!"
+ },
+ {
+  "id": 109,
+  "en": "Leave it alone"
+ },
+ {
+  "id": 110,
+  "en": "Pet it"
+ },
+ {
+  "id": 111,
+  "en": "Cook it"
+ },
+ {
+  "id": 112,
+  "en": "Tell the truth"
+ },
+ {
+  "id": 113,
+  "en": "Don't give it"
+ },
+ {
+  "id": 114,
+  "en": "6 Rusty Axes"
+ },
+ {
+  "id": 115,
+  "en": "6 Dirty Bandanas"
+ },
+ {
+  "id": 116,
+  "en": "They're suspicious. Report them"
+ },
+ {
+  "id": 117,
+  "en": "They're suspicious. Steer clear"
+ },
+ {
+  "id": 118,
+  "en": "Unlock it"
+ },
+ {
+  "id": 119,
+  "en": "Don't unlock it"
+ },
+ {
+  "id": 120,
+  "en": "Cho (even)"
+ },
+ {
+  "id": 121,
+  "en": "Han (odd)"
+ },
+ {
+  "id": 122,
+  "en": "Play"
+ },
+ {
+  "id": 123,
+  "en": "100 G"
+ },
+ {
+  "id": 124,
+  "en": "500 G"
+ },
+ {
+  "id": 125,
+  "en": "1000 G"
+ },
+ {
+  "id": 126,
+  "en": "Cho!! (even)"
+ },
+ {
+  "id": 127,
+  "en": "Han!! (odd)"
+ },
+ {
+  "id": 128,
+  "en": "6 Leather Gloves"
+ },
+ {
+  "id": 129,
+  "en": "6 Leather Boots"
+ },
+ {
+  "id": 130,
+  "en": "6 Amida Stones"
+ },
+ {
+  "id": 131,
+  "en": "6 Demon Passports"
+ },
+ {
+  "id": 132,
+  "en": "All set, sir!"
+ },
+ {
+  "id": 133,
+  "en": "Not yet, sir!"
+ },
+ {
+  "id": 134,
+  "en": "Keep it a secret"
+ },
+ {
+  "id": 135,
+  "en": "Tell his wife"
+ },
+ {
+  "id": 136,
+  "en": "Keep his secret"
+ },
+ {
+  "id": 137,
+  "en": "Flatly refuse"
+ },
+ {
+  "id": 138,
+  "en": "6 Cursed Axes"
+ },
+ {
+  "id": 139,
+  "en": "6 Cursed Spears"
+ },
+ {
+  "id": 140,
+  "en": "I still have things to do"
+ },
+ {
+  "id": 141,
+  "en": "6 Orb Lumps"
+ },
+ {
+  "id": 142,
+  "en": "6 Master Shovels"
+ },
+ {
+  "id": 143,
+  "en": "Accept the challenge"
+ },
+ {
+  "id": 144,
+  "en": "I'm not ready yet..."
+ },
+ {
+  "id": 145,
+  "en": "True"
+ },
+ {
+  "id": 146,
+  "en": "False"
+ },
+ {
+  "id": 147,
+  "en": "Moanne"
+ },
+ {
+  "id": 148,
+  "en": "Moano"
+ },
+ {
+  "id": 149,
+  "en": "Moana"
+ },
+ {
+  "id": 150,
+  "en": "Winter"
+ },
+ {
+  "id": 151,
+  "en": "Vinter"
+ },
+ {
+  "id": 152,
+  "en": "Bender"
+ },
+ {
+  "id": 153,
+  "en": "Yukinojo"
+ },
+ {
+  "id": 154,
+  "en": "Sannojo"
+ },
+ {
+  "id": 155,
+  "en": "Sanojo"
+ },
+ {
+  "id": 156,
+  "en": "Geemu"
+ },
+ {
+  "id": 157,
+  "en": "Gemumu"
+ },
+ {
+  "id": 158,
+  "en": "Gegemu"
+ },
+ {
+  "id": 159,
+  "en": "Gald"
+ },
+ {
+  "id": 160,
+  "en": "Gold"
+ },
+ {
+  "id": 161,
+  "en": "Gil"
+ },
+ {
+  "id": 162,
+  "en": "Keparou's"
+ },
+ {
+  "id": 163,
+  "en": "Geparou's"
+ },
+ {
+  "id": 164,
+  "en": "Gebaro's"
+ },
+ {
+  "id": 165,
+  "en": "Left!"
+ },
+ {
+  "id": 166,
+  "en": "Middle!"
+ },
+ {
+  "id": 167,
+  "en": "Right!"
+ },
+ {
+  "id": 168,
+  "en": "6 Fairy Treasures"
+ },
+ {
+  "id": 169,
+  "en": "4 Mage's Cloaks"
+ },
+ {
+  "id": 170,
+  "en": "Of course"
+ },
+ {
+  "id": 171,
+  "en": "No way"
+ },
+ {
+  "id": 172,
+  "en": "Oh, all right"
+ },
+ {
+  "id": 173,
+  "en": "I want it"
+ },
+ {
+  "id": 174,
+  "en": "I might want it"
+ },
+ {
+  "id": 175,
+  "en": "I want it, please!"
+ }
+]

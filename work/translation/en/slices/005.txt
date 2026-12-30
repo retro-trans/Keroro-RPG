@@ -1,0 +1,80 @@
+400|That's right, Mr. Sergeant. All's well that ends well!
+401|You two are way too nice, sir.
+402|Next time I see the Captain, I'm going to give him a piece of my mind, sir!
+403|Keroro, quit your grumbling and get moving!
+404|Haaah... Of all the places to get lost...
+405|Hey, you. Since you're here, why not buy something?
+406|Welcome. Care to buy something?
+407|You'd better take a rest soon, for your own good.
+408|There's a town called {x03}Roughneck Town{x01} just before the {x03}Mage's Tower{x01}.
+409|It isn't that far. Right now, I want to press on as fast as we can.
+410|Ku ku kuuu. By my calculations, you blew past your limit ages ago...
+411|Hmph... If you want to rest so badly, then rest. I'll go on ahead.
+412|Ugh............ Damn it... Not... here... Princess...
+413|Rain?!
+414|Kuuu ku ku. Told you so. He hasn't slept in days.
+415|Going by his build and his fatigue, he could've keeled over at any moment.
+416|Kururuuu, you need to say these things sooner, sir!
+417|Well, even if I had, you think a guy like him would've listened?
+418|Hmm, can't be helped. Let's take a short break.
+419|That is why I urged you so strongly to rest at the guard post.
+420|Think hard on what would have become of you, had they not been with us.
+421|......... ............
+422|Now, now, he's safe, so all's well, sir.
+423|This forced march was all for the princess's sake! I'm deeply moved, sir!
+424|...So, what's this Princess Summer like?
+425|The princess is...
+426|Always cheerful and endlessly kind. She is like the sun that shines on our kingdom.
+427|Always cheerful, endlessly kind... So she's just like Natsumi inside as well as out?
+428|So in other words, you've got the hots for the princess. Ku ku kuuu.
+429|Wh-What nonsense! I'm merely doing my duty as a knight of the Royal Guard...
+430|It is not nonsense in the least.
+431|You were ready to go and save the princess all on your own.
+432|Most people call that being in love, you know. Kuuu ku ku.
+433|......... ............
+434|Th-That's enough rest! Come on, we're going!
+435|Here they come!
+436|Mission complete. Let's head back to Princess Summer... Hm?
+437|You guys! You're all safe!
+438|Princess Summer?!
+439|Sigh...
+440|Rain tried to stop her again and again, but she would not listen.
+441|I can just imagine what Sir Rain goes through, sir.
+442|Princess Summer, you were supposed to be waiting at the guard post...
+443|...Didn't you trust us?
+444|Huh? No, that's not it. I was just worried, so...
+445|By rights, someone of your standing, Princess Summer...
+446|...should never even set foot in a place like this.
+447|Leave this sort of thing to us. Trust us, and wait at the guard post.
+448|Do that, and we'll always come back to you, Princess.
+449|I'm sure Rain and the rest of the knights feel the same way.
+450|So trust us, no matter what.
+451|Giroro...
+452|All right. I'll be more careful from now on.
+453|Well then, let's go home! I'm counting on you to guard me, okay, Giroro?
+454|Roger that! I'll guard you with everything I've got!
+455|Giroro got the Code Name {v1}!
+456|We have no business here.
+457|First, let's gather information in {x03}Roughneck Town{x01}.
+458|Script for after the battle with the Sacred Bird.
+459|Look at that!
+460|That's gotta be the Sacred Bird's egg! It's huge!
+461|We bring that back and it's mission complete! We'll be full-fledged volunteers, sir!
+462|Wait a moment, everyone. A bird that hatches from an egg like that would be...
+463|......? Why did the sun suddenly go dark...?
+464|I did a little math based on the size of that egg...
+465|Kyeeeeeeeeeeeeh!!
+466|Rain! Above you!
+467|The parent bird should be just about this big.
+468|Gyaaah!! Isn't this bird just WAY too big?!
+469|Um, birdie? Nice birdie? Please wait just a second, sir!
+470|We were only admiring your nest. Steal an egg? We'd never do anything so rude...
+471|It's not falling for it at all, sir!
+472|Kyeeeeeeeeeh! Kyeeeeeeeeeh!
+473|That parent bird means to protect its egg with its very life...
+474|Kyeeeeeeeeeh!
+475|Now this is a parent bird's love for its chick! It brings a tear to the eye...
+476|I truly cannot bring myself to take the egg from that parent bird...
+477|The poor thing...
+478|Gero... But what about our entrance test...?
+479|This piece of eggshell should be enough. I'm sure Natsumi would... No...

@@ -1,0 +1,80 @@
+8000|Aww... I lost. But it was fun.
+8001|Let's fight again sometime. Hee hee! See you later!
+8002|Hee hee! I win. Let's fight again when you've gotten stronger.
+8003|Well, well. I commend you for making it this far.
+8004|But this is where it ends... A 3 vs 3 battle!
+8005|Have you come to challenge me again? Then how about 3 vs 3?
+8006|Knowing when to act is also vital for a soldier. You understand that well.
+8007|Oh...? You came all this way, and yet you have no KeroCards.
+8008|You are not worth fighting. Leave.
+8009|I have lost. I admit my defeat. It was a splendid battle.
+8010|The victory in this battle is yours. Be proud that you defeated me.
+8011|You novice! Did you think you could win with skills like that?
+8012|Do you know why you cannot win? Come back when you do.
+8013|Hey, you came to see this little guy! Thanks.
+8014|Th-This is, um...! I'm so sorry!
+8015|...Wait, who are you? You don't work here, do you?
+8016|Phew... If you'd been someone from here, I don't know what I'd have done.
+8017|By the way, I have a favor to ask. I'm keeping a dog in here...
+8018|...and could you please not tell anyone?
+8019|There's a rule here against keeping dogs...
+8020|...but I just can't bring myself to abandon the little guy...
+8021|So please, I'm begging you! Don't tell anyone!
+8022|Of course
+8023|No way
+8024|Thank you! You're a good person.
+8025|There's not much here, but from now on, anytime you like...
+8026|...feel free to come and visit this room.
+8027|I think this little guy will be happy, too.
+8028|Woof woof!
+8029|...Hey, shh! Be quiet!
+8030|Whiiine...
+8031|Well, come and visit again.
+8032|Oh, come on, please! Don't tell anyone!
+8033|Come on, I'm begging you! Don't tell anyone!
+8034|F-Fine, you leave me no choice. Let's make a deal.
+8035|If you keep this quiet... you can come into my room whenever you like.
+8036|How does that sound?
+8037|Oh, all right
+8038|...Hey, whichever one I pick, I have to keep quiet!
+8039|Tama?! No way to say no... This person's pretty sharp...
+8040|Ngh... What is this pressure?!
+8041|Up against this, it's no wonder we can't say no...
+8042|What's this? You're not trying to make me, of all people...
+8043|...play the straight man and point out the joke, are you?
+8044|Like I'd fall for that. Ku ku kuuu.
+8045|So this is what they mean by "not taking no for an answer."
+8046|Phew... Now I can relax. Thank you.
+8047|Lovely weather again today. It lifts the spirits.
+8048|Our sons have all left home, and now it's just the two of us in this house.
+8049|But lately, I hear a cat meowing from the room upstairs.
+8050|I wonder if one has gotten in...
+8051|Mrrrow.
+8052|This cat seems to be the boss cat.
+8053|Woof!
+8054|Gero?! This cat... I could've sworn it just said "woof"...
+8055|Meow meow♪
+8056|So it was just my imagination. Whew, that gave me a shock, sir.
+8057|Tama?! This cat just said "woof"!
+8058|Mr. Kitty, please say it one more time!
+8059|Huh? Did I just hear it wrong?
+8060|That's weird...
+8061|Wha...?! You... You're not a cat...?
+8062|Meow? Meow meow♪
+8063|So I only imagined that it barked just now...
+8064|Hey, hey. You think a little thing like that's gonna surprise a guy like me...?
+8065|Meooow...
+8066|...?! Hey, did you just go "woof"?
+8067|How strange. Did I mishear it?
+8068|Purr purr... Meooow♪
+8069|Meow!
+8070|Mrow...
+8071|The bed has been taken over by cats.
+8072|Keroro got some {x06}Trash{x01}!
+8073|...Hey, why am I picking up trash?!
+8074|Trash goes in the trash can, sir.
+8075|There, that takes care of it!
+8076|Tamama got some {x06}Trash{x01}!
+8077|The maids ought to clean up the trash for us...
+8078|...so I'll just put it back.
+8079|Giroro got some {x06}Trash{x01}!

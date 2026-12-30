@@ -1,0 +1,80 @@
+2720|Heeey! Stupid frooog...
+2721|Hah! That voice...!
+2722|How DARE you make me clean up after your monsters...!
+2723|Clean up after our monsters...? Th-Then that means...
+2724|GEROOOO!! So it wasn't a dream after all!
+2725|Gemumu! Just this once, please summon me back to your world!
+2726|Help me! Gemumuuu!
+2727|Mmm, a lot has happened, but a peaceful Hinata House really is best, isn't it?
+2728|There's nothing peaceful about this!
+2729|Stupid frog! As punishment, you're cleaning the bath for a week! No, make that two weeks!
+2730|GEEEROOOO!!
+2731|If you want to get through here, let's see your travel pass.
+2732|Gero? Travel pass?
+2733|It is a permit that lets one through a checkpoint such as this.
+2734|We don't have anything like that, sir.
+2735|Then you could always pay the toll instead.
+2736|Now you're talking! Corporal Giroro, pay the toll, on the double!
+2737|Why do I have to pay?! We've got an invasion budget for that!
+2738|Well, y'see, things are a little tight this month...
+2739|Because YOU buy too much Gunpla!
+2740|If it's money you need, I've got some!
+2741|Gero... Private Tamama, where did that money come from......?
+2742|It's the allowance Momocchi gave me!
+2743|Seriously...? Still living the good life, I see...
+2744|What's with these scraps of paper?
+2745|This still isn't enough? Isn't that a total rip-off?
+2746|In this world, money means gold.
+2747|What's with that currency? It's straight out of every game ever!
+2748|So how much of this gold do we have to pay before you let us through?
+2749|The price is set at one million gold...
+2750|Whoa, whoa! That's more digits than we can even carry!
+2751|Well, it's the higher-ups who decided that. No use complaining to me.
+2752|They say the {x06}buried gold{x01} in the {x03}Mountain Pass{x01} is worth about that much, though.
+2753|Gero? So we have to hunt for buried gold... Doesn't this reek of an RPG fetch quest?
+2754|Hey now, Sergeant! We agreed not to say that!
+2755|It cannot be helped. If we are to return to our own world...
+2756|...we have no choice but to seek the {x06}buried gold{x01} in this {x03}Mountain Pass{x01}.
+2757|It does look that way, sir.
+2758|Hunting for buried gold sounds kinda fun!
+2759|All right, Keroro Platoon!
+2760|To the {x03}Mountain Pass{x01}! Move ooout!
+2761|Hey, it's you lot again. Did you find the {x06}buried gold{x01}?
+2762|Ha ha ha! You don't just go and find {x06}buried gold{x01} that easily...
+2763|Would this be that {x06}buried gold{x01} of yours, sir?!
+2764|They slammed the {v1} down in front of the gatekeepers!
+2765|Th-This dazzling golden light... It really is the {x06}buried gold{x01}!
+2766|Well, I take my hat off to you! I can't believe you actually found it.
+2767|Go on, don't be shy! Walk right through with your heads held high!
+2768|Oh, that's right! I've got something good for you.
+2769|It's a map. Enter a password, and it shows you where treasure is hidden.
+2770|Thing is, they say you can't get the passwords from inside this world alone.
+2771|If you see or hear something that sounds like a password, why not give it a try?
+2772|Oh yeah, rumor has it the first password...
+2773|...is in that important booklet you've got.
+2774|You know the one, right? That important booklet you read before you play.
+2775|Why not go read it now and give it a try?
+2776|Gero... Is he telling us to read the manual...?
+2777|Well, sounds like there's treasure in it for us. Can't hurt to try, right?
+2778|Well, take care on the road!
+2779|Gero? Was that Miss Mois just now...?
+2780|Nufuuu! That womaaan! What's she doing here?!
+2781|Miss Mois should be at the secret base...
+2782|But that definitely looked like Miss Mois just now...
+2783|I bet she's plotting something to get your attention, Mr. Sergeant!
+2784|Let's hurry up and get going!
+2785|You folks look like you're in a bind. If you like, I'll sell you some items.
+2786|...............
+2787|If you want to get through here, bring us one million gold...
+2788|...or the {x06}buried gold{x01} from the {x03}Mountain Pass{x01}.
+2789|Oh, hey, while you're here, take this. It'll come in handy if you're heading on.
+2790|I believe you lot can find the treasure shown on that map.
+2791|We're counting on you.
+2792|It's the higher-ups who decided it, so there's nothing we can do. Sorry.
+2793|I can't believe you really found it... That gave me a shock.
+2794|Oh yeah, if you're traveling, watch out for {x06}Poison{x01}.
+2795|If you're traveling, watch out for {x06}Poison{x01}.
+2796|When you're poisoned, an icon appears above your HP gauge.
+2797|It's poison, so of course your HP goes down as time passes.
+2798|You can cure it with magic or items, and some Ex Skills can prevent it, too.
+2799|It also wears off by itself after a while, or when the battle ends.

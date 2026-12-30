@@ -1,0 +1,14497 @@
+[
+ {
+  "f": "_Data/Menu/Main/Cooking/MenuInterface_09_01_m",
+  "t": {
+   "0": "Main Dish",
+   "1": "Dessert",
+   "2": "Curry"
+  },
+  "clean": 70,
+  "box": [
+   3,
+   3,
+   70,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Custom/MenuInterface_08_01_m",
+  "t": {
+   "0": "Msg. Speed",
+   "1": "Sound",
+   "2": "Difficulty",
+   "3": "Battle Camera",
+   "4": "Delete Data",
+   "5": "Delete Data"
+  },
+  "clean": 3,
+  "font": "g",
+  "outline": 1,
+  "box": [
+   3,
+   3,
+   92,
+   17
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Custom/MenuInterface_08_01_m",
+  "t": {
+   "17": "Easy",
+   "18": "Normal",
+   "19": "Hard",
+   "20": "Mania",
+   "21": "Unknown",
+   "22": "Target",
+   "23": "All",
+   "24": "Enemy",
+   "25": "Party"
+  },
+  "clean": 7,
+  "light": 0,
+  "box": [
+   7,
+   1,
+   55,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Custom/MenuInterface_08_01_m",
+  "t": {
+   "27": "SFX",
+   "28": "Voice"
+  },
+  "clean": [
+   0
+  ],
+  "outline": 1,
+  "box": [
+   0,
+   1,
+   46,
+   15
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Custom/MenuInterface_08_01_m",
+  "t": {
+   "29": "Default",
+   "30": "Default"
+  },
+  "clean": 15,
+  "box": [
+   15,
+   1,
+   60,
+   13
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/GradeShop/MenuInterface_22_01_m",
+  "t": {
+   "0": "Trade",
+   "1": "Leave"
+  },
+  "clean": 8,
+  "font": "b13",
+  "outline": 1,
+  "box": [
+   8,
+   6,
+   98,
+   25
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_16_01_m",
+  "t": {
+   "0": "Buy",
+   "1": "Sell",
+   "2": "Customize",
+   "3": "Leave"
+  },
+  "clean": 6,
+  "font": "b13",
+  "outline": 1,
+  "box": [
+   6,
+   5,
+   94,
+   21
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopItem/MenuInterface_10_01_m",
+  "t": {
+   "0": "Buy",
+   "1": "Sell",
+   "2": "Leave"
+  },
+  "clean": 6,
+  "font": "b13",
+  "outline": 1,
+  "box": [
+   6,
+   5,
+   94,
+   21
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopWeapon/MenuInterface_13_01_m",
+  "t": {
+   "0": "Buy",
+   "1": "Sell",
+   "2": "Leave"
+  },
+  "clean": 6,
+  "font": "b13",
+  "outline": 1,
+  "box": [
+   6,
+   5,
+   94,
+   21
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/GradeShop/MenuInterface_22_01_m",
+  "t": {
+   "3": "Strategy",
+   "4": "Items",
+   "5": "Weapons",
+   "6": "Recipes"
+  },
+  "clean": 7,
+  "box": [
+   7,
+   3,
+   53,
+   15
+  ],
+  "vy": 14
+ },
+ {
+  "f": "_Data/Menu/Main/GradeShop/MenuInterface_22_01_m",
+  "t": {
+   "9": "Sold Out"
+  },
+  "clean": 2,
+  "font": "n10",
+  "box": [
+   2,
+   3,
+   38,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/GradeShop/MenuInterface_23_01_m",
+  "t": {
+   "0": "Strategy",
+   "1": "Items",
+   "2": "Weapons",
+   "3": "Recipes"
+  },
+  "clean": 7,
+  "box": [
+   7,
+   3,
+   53,
+   15
+  ],
+  "vy": 14
+ },
+ {
+  "f": "_Data/Menu/Main/GradeShop/MenuInterface_23_01_m",
+  "t": {
+   "6": "Sold Out"
+  },
+  "clean": 2,
+  "font": "n10",
+  "box": [
+   2,
+   3,
+   38,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Item/MenuInterface_02_01_m",
+  "t": {
+   "1": "Items",
+   "2": "Weapons",
+   "3": "Guardians",
+   "4": "Ingredients",
+   "5": "Key Items"
+  },
+  "clean": [
+   0
+  ],
+  "edge": null,
+  "box": [
+   0,
+   2,
+   64,
+   16
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_17_01_m",
+  "t": {
+   "0": "Sold Out"
+  },
+  "clean": 2,
+  "font": "n10",
+  "box": [
+   2,
+   3,
+   38,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_18_01_m",
+  "t": {
+   "0": "Customize",
+   "1": "Remove Ex Skill"
+  },
+  "clean": 8,
+  "box": [
+   8,
+   3,
+   102,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_19_01_m",
+  "t": {
+   "3": "Customize",
+   "4": "Customize"
+  },
+  "clean": 19,
+  "box": [
+   19,
+   4,
+   72,
+   16
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_19_01_m",
+  "t": {
+   "5": "Remove Ex",
+   "6": "Remove Ex",
+   "7": "Remove Ex"
+  },
+  "clean": 19,
+  "box": [
+   19,
+   4,
+   74,
+   16
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_20_01_m",
+  "t": {
+   "0": "Items",
+   "1": "Weapons",
+   "2": "Guardians",
+   "3": "Ingred."
+  },
+  "clean": 7,
+  "box": [
+   6,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopItem/MenuInterface_11_01_m",
+  "t": {
+   "0": "Items",
+   "1": "Ingred."
+  },
+  "clean": 7,
+  "box": [
+   7,
+   3,
+   53,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopItem/MenuInterface_12_01_m",
+  "t": {
+   "0": "Items",
+   "1": "Weapons",
+   "2": "Guardians",
+   "3": "Ingred."
+  },
+  "clean": 7,
+  "box": [
+   6,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopWeapon/MenuInterface_15_01_m",
+  "t": {
+   "0": "Items",
+   "1": "Weapons",
+   "2": "Guardians",
+   "3": "Ingred."
+  },
+  "clean": 7,
+  "box": [
+   6,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_00_m",
+  "t": {
+   "5": "Set1"
+  },
+  "clean": 36,
+  "font": "n11",
+  "outline": 1,
+  "box": [
+   9,
+   0,
+   35,
+   11
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_00_m",
+  "t": {
+   "5": "Set2"
+  },
+  "clean": 44,
+  "outline": 1,
+  "font": "n11",
+  "box": [
+   45,
+   0,
+   71,
+   11
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_00_m",
+  "t": {
+   "6": "Set1"
+  },
+  "clean": 7,
+  "font": "n11",
+  "box": [
+   8,
+   0,
+   34,
+   10
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_00_m",
+  "t": {
+   "7": "Set2"
+  },
+  "clean": 1,
+  "font": "n11",
+  "box": [
+   2,
+   0,
+   31,
+   10
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_00_m",
+  "t": {
+   "10": "Set1",
+   "11": "Set2"
+  },
+  "clean": 2,
+  "outline": 1,
+  "font": "n11",
+  "box": [
+   2,
+   2,
+   27,
+   12
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_00_m",
+  "t": {
+   "12": "Set 1",
+   "13": "Set 2"
+  },
+  "clean": 0,
+  "outline": 1,
+  "font": "n9",
+  "box": [
+   1,
+   0,
+   18,
+   8
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_01_00_m",
+  "t": {
+   "1": "Attack",
+   "2": "Defense",
+   "3": "Assist",
+   "4": "Other"
+  },
+  "clean": [
+   0
+  ],
+  "box": [
+   0,
+   1,
+   64,
+   16
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_01_m",
+  "t": {
+   "5": "Set1"
+  },
+  "clean": 36,
+  "font": "n11",
+  "outline": 1,
+  "box": [
+   9,
+   0,
+   35,
+   11
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_01_m",
+  "t": {
+   "5": "Set2"
+  },
+  "clean": 44,
+  "outline": 1,
+  "font": "n11",
+  "box": [
+   45,
+   0,
+   71,
+   11
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_01_m",
+  "t": {
+   "6": "Set1"
+  },
+  "clean": 7,
+  "font": "n11",
+  "box": [
+   8,
+   0,
+   34,
+   10
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_01_m",
+  "t": {
+   "7": "Set2"
+  },
+  "clean": 1,
+  "font": "n11",
+  "box": [
+   2,
+   0,
+   31,
+   10
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_01_m",
+  "t": {
+   "10": "Set1",
+   "11": "Set2"
+  },
+  "clean": 2,
+  "outline": 1,
+  "font": "n11",
+  "box": [
+   2,
+   2,
+   27,
+   12
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_01_m",
+  "t": {
+   "12": "Set 1",
+   "13": "Set 2"
+  },
+  "clean": 0,
+  "outline": 1,
+  "font": "n9",
+  "box": [
+   1,
+   0,
+   18,
+   8
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_01_01_m",
+  "t": {
+   "1": "Attack",
+   "2": "Defense",
+   "3": "Assist",
+   "4": "Other"
+  },
+  "clean": [
+   0
+  ],
+  "box": [
+   0,
+   1,
+   64,
+   16
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_02_m",
+  "t": {
+   "5": "Set1"
+  },
+  "clean": 36,
+  "font": "n11",
+  "outline": 1,
+  "box": [
+   9,
+   0,
+   35,
+   11
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_02_m",
+  "t": {
+   "5": "Set2"
+  },
+  "clean": 44,
+  "outline": 1,
+  "font": "n11",
+  "box": [
+   45,
+   0,
+   71,
+   11
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_02_m",
+  "t": {
+   "6": "Set1"
+  },
+  "clean": 7,
+  "font": "n11",
+  "box": [
+   8,
+   0,
+   34,
+   10
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_02_m",
+  "t": {
+   "7": "Set2"
+  },
+  "clean": 1,
+  "font": "n11",
+  "box": [
+   2,
+   0,
+   31,
+   10
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_02_m",
+  "t": {
+   "10": "Set1",
+   "11": "Set2"
+  },
+  "clean": 2,
+  "outline": 1,
+  "font": "n11",
+  "box": [
+   2,
+   2,
+   27,
+   12
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_02_m",
+  "t": {
+   "12": "Set 1",
+   "13": "Set 2"
+  },
+  "clean": 0,
+  "outline": 1,
+  "font": "n9",
+  "box": [
+   1,
+   0,
+   18,
+   8
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_01_02_m",
+  "t": {
+   "1": "Attack",
+   "2": "Defense",
+   "3": "Assist",
+   "4": "Other"
+  },
+  "clean": [
+   0
+  ],
+  "box": [
+   0,
+   1,
+   64,
+   16
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_03_m",
+  "t": {
+   "5": "Set1"
+  },
+  "clean": 36,
+  "font": "n11",
+  "outline": 1,
+  "box": [
+   9,
+   0,
+   35,
+   11
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_03_m",
+  "t": {
+   "5": "Set2"
+  },
+  "clean": 44,
+  "outline": 1,
+  "font": "n11",
+  "box": [
+   45,
+   0,
+   71,
+   11
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_03_m",
+  "t": {
+   "6": "Set1"
+  },
+  "clean": 7,
+  "font": "n11",
+  "box": [
+   8,
+   0,
+   34,
+   10
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_03_m",
+  "t": {
+   "7": "Set2"
+  },
+  "clean": 1,
+  "font": "n11",
+  "box": [
+   2,
+   0,
+   31,
+   10
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_03_m",
+  "t": {
+   "10": "Set1",
+   "11": "Set2"
+  },
+  "clean": 2,
+  "outline": 1,
+  "font": "n11",
+  "box": [
+   2,
+   2,
+   27,
+   12
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_03_m",
+  "t": {
+   "12": "Set 1",
+   "13": "Set 2"
+  },
+  "clean": 0,
+  "outline": 1,
+  "font": "n9",
+  "box": [
+   1,
+   0,
+   18,
+   8
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_01_03_m",
+  "t": {
+   "1": "Attack",
+   "2": "Defense",
+   "3": "Assist",
+   "4": "Other"
+  },
+  "clean": [
+   0
+  ],
+  "box": [
+   0,
+   1,
+   64,
+   16
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_04_m",
+  "t": {
+   "5": "Set1"
+  },
+  "clean": 36,
+  "font": "n11",
+  "outline": 1,
+  "box": [
+   9,
+   0,
+   35,
+   11
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_04_m",
+  "t": {
+   "5": "Set2"
+  },
+  "clean": 44,
+  "outline": 1,
+  "font": "n11",
+  "box": [
+   45,
+   0,
+   71,
+   11
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_04_m",
+  "t": {
+   "6": "Set1"
+  },
+  "clean": 7,
+  "font": "n11",
+  "box": [
+   8,
+   0,
+   34,
+   10
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_04_m",
+  "t": {
+   "7": "Set2"
+  },
+  "clean": 1,
+  "font": "n11",
+  "box": [
+   2,
+   0,
+   31,
+   10
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_04_m",
+  "t": {
+   "10": "Set1",
+   "11": "Set2"
+  },
+  "clean": 2,
+  "outline": 1,
+  "font": "n11",
+  "box": [
+   2,
+   2,
+   27,
+   12
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_01_04_m",
+  "t": {
+   "12": "Set 1",
+   "13": "Set 2"
+  },
+  "clean": 0,
+  "outline": 1,
+  "font": "n9",
+  "box": [
+   1,
+   0,
+   18,
+   8
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_01_04_m",
+  "t": {
+   "1": "Attack",
+   "2": "Defense",
+   "3": "Assist",
+   "4": "Other"
+  },
+  "clean": [
+   0
+  ],
+  "box": [
+   0,
+   1,
+   64,
+   16
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_01_m",
+  "t": {
+   "1": "Formation"
+  },
+  "clean": 3,
+  "box": [
+   3,
+   3,
+   52,
+   16
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_03_m",
+  "t": {
+   "2": "Keroro",
+   "4": "Tamama",
+   "6": "Giroro",
+   "8": "Kururu",
+   "10": "Dororo"
+  },
+  "clean": 4,
+  "box": [
+   4,
+   2,
+   41,
+   13
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_03_m",
+  "t": {
+   "3": "Keroro",
+   "5": "Tamama",
+   "7": "Giroro",
+   "9": "Kururu",
+   "11": "Dororo"
+  },
+  "clean": 4,
+  "fill": [
+   47,
+   8
+  ],
+  "box": [
+   4,
+   2,
+   41,
+   13
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Top/MenuInterface_01_01_m",
+  "t": {
+   "0": "Items",
+   "1": "Skills",
+   "2": "Strategy",
+   "3": "Party",
+   "4": "Equip",
+   "5": "Support",
+   "6": "Cooking",
+   "7": "System"
+  },
+  "ext": 3,
+  "clean": [
+   0
+  ],
+  "box": [
+   5,
+   2,
+   50,
+   13
+  ]
+ },
+ {
+  "f": "_Data/Backup/BackupObj_D",
+  "t": {
+   "0": "File 1",
+   "1": "File 2",
+   "2": "File 3"
+  },
+  "clean": 7,
+  "box": [
+   7,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Backup/BackupObj_U",
+  "t": {
+   "22": "Yes",
+   "23": "No"
+  },
+  "clean": 6,
+  "box": [
+   6,
+   3,
+   42,
+   13
+  ]
+ },
+ {
+  "f": "_Data/Field/SubDisplay/SubDispObj",
+  "t": {
+   "38": "Switch",
+   "39": "Towns",
+   "40": "Dungeon",
+   "41": "All"
+  },
+  "clean": [
+   1,
+   0
+  ],
+  "font": "n9",
+  "box": [
+   0,
+   0,
+   32,
+   8
+  ]
+ },
+ {
+  "f": "_Data/Field/SubDisplay/SubDispObj",
+  "t": {
+   "42": "E",
+   "43": "W",
+   "44": "S",
+   "45": "N"
+  },
+  "clean": [
+   0
+  ],
+  "font": "b14",
+  "outline": 1,
+  "box": [
+   0,
+   0,
+   16,
+   16
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/MenuInterface_00_00_s",
+  "t": {
+   "28": "Superb",
+   "29": "Great",
+   "30": "Good",
+   "31": "OK",
+   "32": "So-so",
+   "33": "Poor",
+   "34": "Bad",
+   "35": "Awful"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "font": "nb11",
+  "box": [
+   0,
+   3,
+   64,
+   16
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/EquipItemParam/MenuInterface_18_01_s",
+  "t": {
+   "0": "Ex Skills"
+  },
+  "clean": 3,
+  "font": "n11",
+  "box": [
+   3,
+   1,
+   40,
+   10
+  ]
+ },
+ {
+  "f": "_Data/Password/PasswordList/PasswordListObject",
+  "t": {
+   "19": "OK",
+   "20": "Back"
+  },
+  "clean": [
+   24,
+   6
+  ],
+  "font": "b12",
+  "light": 0,
+  "box": [
+   4,
+   5,
+   43,
+   26
+  ]
+ },
+ {
+  "f": "_Data/Password/PasswordList/PasswordListSprite",
+  "t": {
+   "18": "Keparou's Map"
+  },
+  "clean": 8,
+  "box": [
+   8,
+   2,
+   84,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Password/PasswordList/PasswordListSprite",
+  "t": {
+   "19": "Code"
+  },
+  "clean": 8,
+  "box": [
+   8,
+   2,
+   52,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Password/PasswordList/PasswordListSprite",
+  "t": {
+   "23": "Easter Island"
+  },
+  "clean": [
+   20,
+   99
+  ],
+  "box": [
+   18,
+   95,
+   86,
+   106
+  ]
+ },
+ {
+  "f": "_Data/Password/PasswordList/PasswordListSprite",
+  "t": {
+   "24": "Pages"
+  },
+  "clean": 5,
+  "light": 0,
+  "box": [
+   6,
+   3,
+   56,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Password/PasswordList/PasswordListSprite",
+  "t": {
+   "25": "Treasure"
+  },
+  "clean": [
+   0,
+   7
+  ],
+  "font": "n9",
+  "box": [
+   0,
+   0,
+   32,
+   8
+  ]
+ },
+ {
+  "f": "_Data/Password/PasswordList/PasswordListSprite",
+  "t": {
+   "25": "Key"
+  },
+  "clean": [
+   132,
+   7
+  ],
+  "font": "n10",
+  "box": [
+   133,
+   0,
+   150,
+   8
+  ]
+ },
+ {
+  "f": "_Data/Title/obj/TITLE_MO_SELECT",
+  "t": {
+   "0": "New Game",
+   "1": "Continue",
+   "2": "Collection",
+   "3": "Options",
+   "4": "KeroCard Album",
+   "5": "Guardian Guide",
+   "6": "Sound Select"
+  },
+  "clean": 8,
+  "font": "b14",
+  "outline": 1,
+  "box": [
+   7,
+   4,
+   135,
+   22
+  ]
+ },
+ {
+  "f": "_Data/Title/obj/TITLE_SO_SELECT",
+  "t": {
+   "0": "New Game"
+  },
+  "clean": 8,
+  "box": [
+   8,
+   2,
+   69,
+   16
+  ]
+ },
+ {
+  "f": "_Data/Title/obj/TITLE_SO_SELECT",
+  "t": {
+   "1": "Continue"
+  },
+  "clean": 8,
+  "box": [
+   8,
+   2,
+   69,
+   16
+  ]
+ },
+ {
+  "f": "_Data/Title/obj/TITLE_SO_SELECT",
+  "t": {
+   "2": "Collection"
+  },
+  "clean": 8,
+  "box": [
+   8,
+   2,
+   85,
+   16
+  ]
+ },
+ {
+  "f": "_Data/Title/obj/TITLE_SO_SELECT",
+  "t": {
+   "3": "Options"
+  },
+  "clean": 8,
+  "box": [
+   8,
+   2,
+   61,
+   16
+  ]
+ },
+ {
+  "f": "_Data/Title/obj/TITLE_SO_SELECT",
+  "t": {
+   "4": "KeroCard Album"
+  },
+  "clean": 8,
+  "box": [
+   8,
+   2,
+   107,
+   16
+  ]
+ },
+ {
+  "f": "_Data/Title/obj/TITLE_SO_SELECT",
+  "t": {
+   "5": "Guardian Guide"
+  },
+  "clean": 8,
+  "box": [
+   8,
+   2,
+   117,
+   16
+  ]
+ },
+ {
+  "f": "_Data/Title/obj/TITLE_SO_SELECT",
+  "t": {
+   "6": "Sound Select"
+  },
+  "clean": 8,
+  "box": [
+   8,
+   2,
+   104,
+   16
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Cooking/MenuInterface_09_00_m",
+  "t": "Cooking",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Cooking/MenuInterface_09_00_m",
+  "t": "Main Dish",
+  "c": "scr",
+  "vy": 47,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   18,
+   31,
+   86,
+   43
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Cooking/MenuInterface_09_00_m",
+  "t": "Dessert",
+  "c": "scr",
+  "vy": 47,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   91,
+   31,
+   133,
+   43
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Cooking/MenuInterface_09_00_m",
+  "t": "Curry",
+  "c": "scr",
+  "vy": 47,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   137,
+   31,
+   181,
+   43
+  ],
+  "ext": 2
+ },
+ {
+  "f": "_Data/Menu/Main/Custom/MenuInterface_08_00_m",
+  "t": "Options",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Custom/MenuInterface_08_00_m",
+  "t": "Default",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   206,
+   1,
+   253,
+   13
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Custom/MenuInterface_08_00_m",
+  "t": "Msg. Speed",
+  "c": "scr",
+  "outline": 1,
+  "clean": 14,
+  "box": [
+   14,
+   27,
+   103,
+   40
+  ],
+  "vy": 38
+ },
+ {
+  "f": "_Data/Menu/Main/Custom/MenuInterface_08_00_m",
+  "t": "Sound",
+  "c": "scr",
+  "outline": 1,
+  "clean": 14,
+  "box": [
+   14,
+   57,
+   103,
+   70
+  ],
+  "vy": 68
+ },
+ {
+  "f": "_Data/Menu/Main/Custom/MenuInterface_08_00_m",
+  "t": "Difficulty",
+  "c": "scr",
+  "outline": 1,
+  "clean": 14,
+  "box": [
+   14,
+   124,
+   103,
+   135
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Custom/MenuInterface_08_00_m",
+  "t": "Battle Camera",
+  "c": "scr",
+  "outline": 1,
+  "clean": 14,
+  "box": [
+   14,
+   145,
+   103,
+   156
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Custom/MenuInterface_08_00_m",
+  "t": "SFX",
+  "c": "scr",
+  "clean": 77,
+  "fill": [
+   81,
+   78
+  ],
+  "edge": [
+   80,
+   78
+  ],
+  "al": "l",
+  "box": [
+   78,
+   89,
+   98,
+   101
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Custom/MenuInterface_08_00_m",
+  "t": "Voice",
+  "c": "scr",
+  "clean": 76,
+  "fill": [
+   81,
+   78
+  ],
+  "edge": [
+   80,
+   78
+  ],
+  "al": "l",
+  "box": [
+   77,
+   103,
+   113,
+   117
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Equip/MenuInterface_04_00_00_m",
+  "t": "Equip",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Equip/MenuInterface_04_00_00_m",
+  "t": "Keroro",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   22,
+   70,
+   32
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Equip/MenuInterface_04_02_00_m",
+  "t": "Equip",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Equip/MenuInterface_04_02_00_m",
+  "t": "Keroro",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   22,
+   70,
+   32
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_00_00_m",
+  "t": "Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   2,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_00_00_m",
+  "t": "Keroro",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   27,
+   69,
+   37
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_00_00_m",
+  "t": "Skill Set",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   25,
+   39,
+   73,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_00_00_m",
+  "t": "Auto-Use",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   89,
+   39,
+   150,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_03_00_m",
+  "t": "Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   2,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_03_00_m",
+  "t": "Keroro",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   27,
+   69,
+   37
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_03_00_m",
+  "t": "Skill Set",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   25,
+   39,
+   73,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_03_00_m",
+  "t": "Auto-Use",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   89,
+   39,
+   150,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_02_00_m",
+  "t": "Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   2,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_00_m",
+  "t": "Strategy",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_00_m",
+  "t": "Keroro",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   25,
+   69,
+   35
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_00_m",
+  "t": "Basic Action",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   12,
+   45,
+   76,
+   56
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_00_m",
+  "t": "Priority Action",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   12,
+   65,
+   84,
+   75
+  ],
+  "ext": 2
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_00_m",
+  "t": "Formation",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   19,
+   171,
+   67,
+   185
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_00_m",
+  "t": "Strategy",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_00_m",
+  "t": "Attack",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   20,
+   28,
+   71,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_00_m",
+  "t": "Defense",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   75,
+   28,
+   111,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_00_m",
+  "t": "Assist",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   116,
+   28,
+   151,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_00_m",
+  "t": "Other",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   156,
+   28,
+   191,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_00_s",
+  "t": "Keroro",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   9,
+   4,
+   64,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_00_s",
+  "t": "Attack",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "ext": 2,
+  "box": [
+   8,
+   101,
+   49,
+   111
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_00_s",
+  "t": "Defense",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "ext": 2,
+  "box": [
+   8,
+   117,
+   49,
+   127
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_00_s",
+  "t": "Speed",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "ext": 2,
+  "box": [
+   8,
+   133,
+   49,
+   143
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_00_s",
+  "t": "Luck",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "ext": 2,
+  "box": [
+   8,
+   149,
+   49,
+   159
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_00_s",
+  "t": "Code Name",
+  "c": "scr",
+  "font": "n9",
+  "clean": "auto",
+  "box": [
+   145,
+   144,
+   183,
+   152
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaSkill/MenuInterface_03_00_00_s",
+  "t": "Keroro",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   9,
+   4,
+   64,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaSkillDetail/MenuInterface_04_00_00_s",
+  "t": "Character Skills",
+  "c": "scr",
+  "font": "g",
+  "clean": "auto",
+  "box": [
+   25,
+   3,
+   105,
+   15
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaSkillDetail/MenuInterface_04_00_00_s",
+  "t": "Guardian Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   155,
+   3,
+   232,
+   15
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_00_s",
+  "t": "Ex Skills",
+  "c": "scr",
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   7,
+   109,
+   43,
+   116
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Equip/MenuInterface_04_00_01_m",
+  "t": "Equip",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Equip/MenuInterface_04_00_01_m",
+  "t": "Tamama",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   22,
+   70,
+   32
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Equip/MenuInterface_04_02_01_m",
+  "t": "Equip",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Equip/MenuInterface_04_02_01_m",
+  "t": "Tamama",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   22,
+   70,
+   32
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_00_01_m",
+  "t": "Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   2,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_00_01_m",
+  "t": "Tamama",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   27,
+   69,
+   37
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_00_01_m",
+  "t": "Skill Set",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   25,
+   39,
+   73,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_00_01_m",
+  "t": "Auto-Use",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   89,
+   39,
+   150,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_03_01_m",
+  "t": "Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   2,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_03_01_m",
+  "t": "Tamama",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   27,
+   69,
+   37
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_03_01_m",
+  "t": "Skill Set",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   25,
+   39,
+   73,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_03_01_m",
+  "t": "Auto-Use",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   89,
+   39,
+   150,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_02_01_m",
+  "t": "Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   2,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_01_m",
+  "t": "Strategy",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_01_m",
+  "t": "Tamama",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   25,
+   69,
+   35
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_01_m",
+  "t": "Basic Action",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   12,
+   45,
+   76,
+   56
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_01_m",
+  "t": "Priority Action",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   12,
+   65,
+   84,
+   75
+  ],
+  "ext": 2
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_01_m",
+  "t": "Formation",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   19,
+   171,
+   67,
+   185
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_01_m",
+  "t": "Strategy",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_01_m",
+  "t": "Attack",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   20,
+   28,
+   71,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_01_m",
+  "t": "Defense",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   75,
+   28,
+   111,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_01_m",
+  "t": "Assist",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   116,
+   28,
+   151,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_01_m",
+  "t": "Other",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   156,
+   28,
+   191,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_01_s",
+  "t": "Tamama",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   9,
+   4,
+   64,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_01_s",
+  "t": "Attack",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "ext": 2,
+  "box": [
+   8,
+   101,
+   49,
+   111
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_01_s",
+  "t": "Defense",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "ext": 2,
+  "box": [
+   8,
+   117,
+   49,
+   127
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_01_s",
+  "t": "Speed",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "ext": 2,
+  "box": [
+   8,
+   133,
+   49,
+   143
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_01_s",
+  "t": "Luck",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "ext": 2,
+  "box": [
+   8,
+   149,
+   49,
+   159
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_01_s",
+  "t": "Code Name",
+  "c": "scr",
+  "font": "n9",
+  "clean": "auto",
+  "box": [
+   145,
+   144,
+   183,
+   152
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaSkill/MenuInterface_03_00_01_s",
+  "t": "Tamama",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   9,
+   4,
+   64,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaSkillDetail/MenuInterface_04_00_01_s",
+  "t": "Character Skills",
+  "c": "scr",
+  "font": "g",
+  "clean": "auto",
+  "box": [
+   25,
+   3,
+   105,
+   15
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaSkillDetail/MenuInterface_04_00_01_s",
+  "t": "Guardian Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   155,
+   3,
+   232,
+   15
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_01_s",
+  "t": "Ex Skills",
+  "c": "scr",
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   7,
+   109,
+   43,
+   116
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Equip/MenuInterface_04_00_02_m",
+  "t": "Equip",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Equip/MenuInterface_04_00_02_m",
+  "t": "Giroro",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   22,
+   70,
+   32
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Equip/MenuInterface_04_02_02_m",
+  "t": "Equip",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Equip/MenuInterface_04_02_02_m",
+  "t": "Giroro",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   22,
+   70,
+   32
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_00_02_m",
+  "t": "Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   2,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_00_02_m",
+  "t": "Giroro",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   27,
+   69,
+   37
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_00_02_m",
+  "t": "Skill Set",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   25,
+   39,
+   73,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_00_02_m",
+  "t": "Auto-Use",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   89,
+   39,
+   150,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_03_02_m",
+  "t": "Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   2,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_03_02_m",
+  "t": "Giroro",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   27,
+   69,
+   37
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_03_02_m",
+  "t": "Skill Set",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   25,
+   39,
+   73,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_03_02_m",
+  "t": "Auto-Use",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   89,
+   39,
+   150,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_02_02_m",
+  "t": "Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   2,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_02_m",
+  "t": "Strategy",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_02_m",
+  "t": "Giroro",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   25,
+   69,
+   35
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_02_m",
+  "t": "Basic Action",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   12,
+   45,
+   76,
+   56
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_02_m",
+  "t": "Priority Action",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   12,
+   65,
+   84,
+   75
+  ],
+  "ext": 2
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_02_m",
+  "t": "Formation",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   19,
+   171,
+   67,
+   185
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_02_m",
+  "t": "Strategy",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_02_m",
+  "t": "Attack",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   20,
+   28,
+   71,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_02_m",
+  "t": "Defense",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   75,
+   28,
+   111,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_02_m",
+  "t": "Assist",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   116,
+   28,
+   151,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_02_m",
+  "t": "Other",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   156,
+   28,
+   191,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_02_s",
+  "t": "Giroro",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   9,
+   4,
+   64,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_02_s",
+  "t": "Attack",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "ext": 2,
+  "box": [
+   8,
+   101,
+   49,
+   111
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_02_s",
+  "t": "Defense",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "ext": 2,
+  "box": [
+   8,
+   117,
+   49,
+   127
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_02_s",
+  "t": "Speed",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "ext": 2,
+  "box": [
+   8,
+   133,
+   49,
+   143
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_02_s",
+  "t": "Luck",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "ext": 2,
+  "box": [
+   8,
+   149,
+   49,
+   159
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_02_s",
+  "t": "Code Name",
+  "c": "scr",
+  "font": "n9",
+  "clean": "auto",
+  "box": [
+   145,
+   144,
+   183,
+   152
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaSkill/MenuInterface_03_00_02_s",
+  "t": "Giroro",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   9,
+   4,
+   64,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaSkillDetail/MenuInterface_04_00_02_s",
+  "t": "Character Skills",
+  "c": "scr",
+  "font": "g",
+  "clean": "auto",
+  "box": [
+   25,
+   3,
+   105,
+   15
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaSkillDetail/MenuInterface_04_00_02_s",
+  "t": "Guardian Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   155,
+   3,
+   232,
+   15
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_02_s",
+  "t": "Ex Skills",
+  "c": "scr",
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   7,
+   109,
+   43,
+   116
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Equip/MenuInterface_04_00_03_m",
+  "t": "Equip",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Equip/MenuInterface_04_00_03_m",
+  "t": "Kururu",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   22,
+   70,
+   32
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Equip/MenuInterface_04_02_03_m",
+  "t": "Equip",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Equip/MenuInterface_04_02_03_m",
+  "t": "Kururu",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   22,
+   70,
+   32
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_00_03_m",
+  "t": "Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   2,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_00_03_m",
+  "t": "Kururu",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   27,
+   69,
+   37
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_00_03_m",
+  "t": "Skill Set",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   25,
+   39,
+   73,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_00_03_m",
+  "t": "Auto-Use",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   89,
+   39,
+   150,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_03_03_m",
+  "t": "Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   2,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_03_03_m",
+  "t": "Kururu",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   27,
+   69,
+   37
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_03_03_m",
+  "t": "Skill Set",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   25,
+   39,
+   73,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_03_03_m",
+  "t": "Auto-Use",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   89,
+   39,
+   150,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_02_03_m",
+  "t": "Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   2,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_03_m",
+  "t": "Strategy",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_03_m",
+  "t": "Kururu",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   25,
+   69,
+   35
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_03_m",
+  "t": "Basic Action",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   12,
+   45,
+   76,
+   56
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_03_m",
+  "t": "Priority Action",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   12,
+   65,
+   84,
+   75
+  ],
+  "ext": 2
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_03_m",
+  "t": "Formation",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   19,
+   171,
+   67,
+   185
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_03_m",
+  "t": "Strategy",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_03_m",
+  "t": "Attack",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   20,
+   28,
+   71,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_03_m",
+  "t": "Defense",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   75,
+   28,
+   111,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_03_m",
+  "t": "Assist",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   116,
+   28,
+   151,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_03_m",
+  "t": "Other",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   156,
+   28,
+   191,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_03_s",
+  "t": "Kururu",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   9,
+   4,
+   64,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_03_s",
+  "t": "Attack",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "ext": 2,
+  "box": [
+   8,
+   101,
+   49,
+   111
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_03_s",
+  "t": "Defense",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "ext": 2,
+  "box": [
+   8,
+   117,
+   49,
+   127
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_03_s",
+  "t": "Speed",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "ext": 2,
+  "box": [
+   8,
+   133,
+   49,
+   143
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_03_s",
+  "t": "Luck",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "ext": 2,
+  "box": [
+   8,
+   149,
+   49,
+   159
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_03_s",
+  "t": "Code Name",
+  "c": "scr",
+  "font": "n9",
+  "clean": "auto",
+  "box": [
+   145,
+   144,
+   183,
+   152
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaSkill/MenuInterface_03_00_03_s",
+  "t": "Kururu",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   9,
+   4,
+   64,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaSkillDetail/MenuInterface_04_00_03_s",
+  "t": "Character Skills",
+  "c": "scr",
+  "font": "g",
+  "clean": "auto",
+  "box": [
+   25,
+   3,
+   105,
+   15
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaSkillDetail/MenuInterface_04_00_03_s",
+  "t": "Guardian Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   155,
+   3,
+   232,
+   15
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_03_s",
+  "t": "Ex Skills",
+  "c": "scr",
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   7,
+   109,
+   43,
+   116
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Equip/MenuInterface_04_00_04_m",
+  "t": "Equip",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Equip/MenuInterface_04_00_04_m",
+  "t": "Dororo",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   22,
+   70,
+   32
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Equip/MenuInterface_04_02_04_m",
+  "t": "Equip",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Equip/MenuInterface_04_02_04_m",
+  "t": "Dororo",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   22,
+   70,
+   32
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_00_04_m",
+  "t": "Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   2,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_00_04_m",
+  "t": "Dororo",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   27,
+   69,
+   37
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_00_04_m",
+  "t": "Skill Set",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   25,
+   39,
+   73,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_00_04_m",
+  "t": "Auto-Use",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   89,
+   39,
+   150,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_03_04_m",
+  "t": "Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   2,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_03_04_m",
+  "t": "Dororo",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   27,
+   69,
+   37
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_03_04_m",
+  "t": "Skill Set",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   25,
+   39,
+   73,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_03_04_m",
+  "t": "Auto-Use",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   89,
+   39,
+   150,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Skill/MenuInterface_03_02_04_m",
+  "t": "Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   2,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_04_m",
+  "t": "Strategy",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_04_m",
+  "t": "Dororo",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   25,
+   69,
+   35
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_04_m",
+  "t": "Basic Action",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   12,
+   45,
+   76,
+   56
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_04_m",
+  "t": "Priority Action",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   12,
+   65,
+   84,
+   75
+  ],
+  "ext": 2
+ },
+ {
+  "f": "_Data/Menu/Main/Strategy/MenuInterface_05_00_04_m",
+  "t": "Formation",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   19,
+   171,
+   67,
+   185
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_04_m",
+  "t": "Strategy",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_04_m",
+  "t": "Attack",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   20,
+   28,
+   71,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_04_m",
+  "t": "Defense",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   75,
+   28,
+   111,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_04_m",
+  "t": "Assist",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   116,
+   28,
+   151,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_00_04_m",
+  "t": "Other",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   156,
+   28,
+   191,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_04_s",
+  "t": "Dororo",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   9,
+   4,
+   64,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_04_s",
+  "t": "Attack",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "ext": 2,
+  "box": [
+   8,
+   101,
+   49,
+   111
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_04_s",
+  "t": "Defense",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "ext": 2,
+  "box": [
+   8,
+   117,
+   49,
+   127
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_04_s",
+  "t": "Speed",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "ext": 2,
+  "box": [
+   8,
+   133,
+   49,
+   143
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_04_s",
+  "t": "Luck",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "ext": 2,
+  "box": [
+   8,
+   149,
+   49,
+   159
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaParam/MenuInterface_02_00_04_s",
+  "t": "Code Name",
+  "c": "scr",
+  "font": "n9",
+  "clean": "auto",
+  "box": [
+   145,
+   144,
+   183,
+   152
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaSkill/MenuInterface_03_00_04_s",
+  "t": "Dororo",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   9,
+   4,
+   64,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaSkillDetail/MenuInterface_04_00_04_s",
+  "t": "Character Skills",
+  "c": "scr",
+  "font": "g",
+  "clean": "auto",
+  "box": [
+   25,
+   3,
+   105,
+   15
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/CharaSkillDetail/MenuInterface_04_00_04_s",
+  "t": "Guardian Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   155,
+   3,
+   232,
+   15
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_04_s",
+  "t": "Ex Skills",
+  "c": "scr",
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   7,
+   109,
+   43,
+   116
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_00_s",
+  "t": "Max HP",
+  "c": "scr",
+  "clean": 45,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   8,
+   8,
+   46,
+   19
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_00_s",
+  "t": "Attack",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   39,
+   48,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_00_s",
+  "t": "Defense",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   54,
+   48,
+   64
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_00_s",
+  "t": "Speed",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   69,
+   48,
+   79
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_00_s",
+  "t": "Luck",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   84,
+   48,
+   94
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_01_s",
+  "t": "Max HP",
+  "c": "scr",
+  "clean": 45,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   8,
+   8,
+   46,
+   19
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_01_s",
+  "t": "Attack",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   39,
+   48,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_01_s",
+  "t": "Defense",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   54,
+   48,
+   64
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_01_s",
+  "t": "Speed",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   69,
+   48,
+   79
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_01_s",
+  "t": "Luck",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   84,
+   48,
+   94
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_02_s",
+  "t": "Max HP",
+  "c": "scr",
+  "clean": 45,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   8,
+   8,
+   46,
+   19
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_02_s",
+  "t": "Attack",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   39,
+   48,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_02_s",
+  "t": "Defense",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   54,
+   48,
+   64
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_02_s",
+  "t": "Speed",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   69,
+   48,
+   79
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_02_s",
+  "t": "Luck",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   84,
+   48,
+   94
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_03_s",
+  "t": "Max HP",
+  "c": "scr",
+  "clean": 45,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   8,
+   8,
+   46,
+   19
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_03_s",
+  "t": "Attack",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   39,
+   48,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_03_s",
+  "t": "Defense",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   54,
+   48,
+   64
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_03_s",
+  "t": "Speed",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   69,
+   48,
+   79
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_03_s",
+  "t": "Luck",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   84,
+   48,
+   94
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_04_s",
+  "t": "Max HP",
+  "c": "scr",
+  "clean": 45,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   8,
+   8,
+   46,
+   19
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_04_s",
+  "t": "Attack",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   39,
+   48,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_04_s",
+  "t": "Defense",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   54,
+   48,
+   64
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_04_s",
+  "t": "Speed",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   69,
+   48,
+   79
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/ComparativeParam/MenuInterface_06_00_04_s",
+  "t": "Luck",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   84,
+   48,
+   94
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/EquipItemParam/MenuInterface_18_00_s",
+  "t": "Max HP",
+  "c": "scr",
+  "clean": 45,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   8,
+   8,
+   46,
+   19
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/EquipItemParam/MenuInterface_18_00_s",
+  "t": "Attack",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   39,
+   48,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/EquipItemParam/MenuInterface_18_00_s",
+  "t": "Defense",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   54,
+   48,
+   64
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/EquipItemParam/MenuInterface_18_00_s",
+  "t": "Speed",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   69,
+   48,
+   79
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/EquipItemParam/MenuInterface_18_00_s",
+  "t": "Luck",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   84,
+   48,
+   94
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/EquipItemParam/MenuInterface_18_03_s",
+  "t": "Max HP",
+  "c": "scr",
+  "clean": 45,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   8,
+   8,
+   46,
+   19
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/EquipItemParam/MenuInterface_18_03_s",
+  "t": "Attack",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   39,
+   48,
+   49
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/EquipItemParam/MenuInterface_18_03_s",
+  "t": "Defense",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   54,
+   48,
+   64
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/EquipItemParam/MenuInterface_18_03_s",
+  "t": "Speed",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   69,
+   48,
+   79
+  ]
+ },
+ {
+  "f": "_Data/Menu/Sub/EquipItemParam/MenuInterface_18_03_s",
+  "t": "Luck",
+  "c": "scr",
+  "clean": 47,
+  "al": "l",
+  "dx": 0,
+  "ext": 2,
+  "box": [
+   7,
+   84,
+   48,
+   94
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/GradeShop/MenuInterface_22_00_m",
+  "t": "Grade Shop",
+  "c": "scr",
+  "fill": [
+   18,
+   8
+  ],
+  "clean": "auto",
+  "box": [
+   16,
+   2,
+   93,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/GradeShop/MenuInterface_22_00_m",
+  "t": "Trade",
+  "c": "scr",
+  "font": "b13",
+  "outline": 1,
+  "clean": 83,
+  "box": [
+   83,
+   49,
+   173,
+   66
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/GradeShop/MenuInterface_22_00_m",
+  "t": "Leave",
+  "c": "scr",
+  "font": "b13",
+  "outline": 1,
+  "clean": 83,
+  "box": [
+   83,
+   97,
+   173,
+   114
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/GradeShop/MenuInterface_23_00_m",
+  "t": "Grade Shop",
+  "c": "scr",
+  "fill": [
+   18,
+   8
+  ],
+  "clean": "auto",
+  "box": [
+   16,
+   2,
+   93,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/GradeShop/MenuInterface_23_00_m",
+  "t": "Strategy",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   18,
+   28,
+   70,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/GradeShop/MenuInterface_23_00_m",
+  "t": "Items",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   74,
+   28,
+   107,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/GradeShop/MenuInterface_23_00_m",
+  "t": "Weap.",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   110,
+   28,
+   143,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/GradeShop/MenuInterface_23_00_m",
+  "t": "Recipe",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   146,
+   28,
+   179,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/GuardianList/GUARDIANLIST_00_M",
+  "t": "Guardian Guide",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   8,
+   2,
+   102,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Item/MenuInterface_02_00_m",
+  "t": "Items",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Item/MenuInterface_02_00_m",
+  "t": "Items",
+  "c": "scr",
+  "vy": 43,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   18,
+   35,
+   69,
+   43
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Item/MenuInterface_02_00_m",
+  "t": "Weap.",
+  "c": "scr",
+  "vy": 43,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   73,
+   35,
+   100,
+   43
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Item/MenuInterface_02_00_m",
+  "t": "Grdn.",
+  "c": "scr",
+  "vy": 43,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   104,
+   35,
+   129,
+   43
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Item/MenuInterface_02_00_m",
+  "t": "Ingr.",
+  "c": "scr",
+  "vy": 43,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   132,
+   35,
+   161,
+   43
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Item/MenuInterface_02_00_m",
+  "t": "Key",
+  "c": "scr",
+  "vy": 43,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   163,
+   35,
+   191,
+   43
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_16_00_m",
+  "t": "Guardian Shop",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   17,
+   2,
+   106,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_17_00_m",
+  "t": "Guardian Shop",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   17,
+   2,
+   106,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_18_00_m",
+  "t": "Guardian Shop",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   17,
+   2,
+   106,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_19_00_m",
+  "t": "Guardian Shop",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   17,
+   2,
+   106,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_20_00_m",
+  "t": "Guardian Shop",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   17,
+   2,
+   106,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_21_00_m",
+  "t": "Guardian Shop",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   17,
+   2,
+   106,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_16_00_m",
+  "t": "Buy",
+  "c": "scr",
+  "font": "b13",
+  "outline": 1,
+  "clean": 83,
+  "box": [
+   83,
+   48,
+   173,
+   65
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_16_00_m",
+  "t": "Sell",
+  "c": "scr",
+  "font": "b13",
+  "outline": 1,
+  "clean": 83,
+  "box": [
+   83,
+   88,
+   173,
+   105
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_16_00_m",
+  "t": "Leave",
+  "c": "scr",
+  "font": "b13",
+  "outline": 1,
+  "clean": 83,
+  "box": [
+   83,
+   128,
+   173,
+   145
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopItem/MenuInterface_10_00_m",
+  "t": "Buy",
+  "c": "scr",
+  "font": "b13",
+  "outline": 1,
+  "clean": 83,
+  "box": [
+   83,
+   48,
+   173,
+   65
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopItem/MenuInterface_10_00_m",
+  "t": "Sell",
+  "c": "scr",
+  "font": "b13",
+  "outline": 1,
+  "clean": 83,
+  "box": [
+   83,
+   88,
+   173,
+   105
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopItem/MenuInterface_10_00_m",
+  "t": "Leave",
+  "c": "scr",
+  "font": "b13",
+  "outline": 1,
+  "clean": 83,
+  "box": [
+   83,
+   128,
+   173,
+   145
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopWeapon/MenuInterface_13_00_m",
+  "t": "Buy",
+  "c": "scr",
+  "font": "b13",
+  "outline": 1,
+  "clean": 83,
+  "box": [
+   83,
+   48,
+   173,
+   65
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopWeapon/MenuInterface_13_00_m",
+  "t": "Sell",
+  "c": "scr",
+  "font": "b13",
+  "outline": 1,
+  "clean": 83,
+  "box": [
+   83,
+   88,
+   173,
+   105
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopWeapon/MenuInterface_13_00_m",
+  "t": "Leave",
+  "c": "scr",
+  "font": "b13",
+  "outline": 1,
+  "clean": 83,
+  "box": [
+   83,
+   128,
+   173,
+   145
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_18_00_m",
+  "t": "Customize",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   18,
+   28,
+   121,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_18_00_m",
+  "t": "Remove Ex Skill",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   131,
+   28,
+   234,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_19_00_m",
+  "t": "Customize",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   48,
+   24,
+   102,
+   37
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_19_00_m",
+  "t": "Customize",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   48,
+   76,
+   102,
+   89
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_19_00_m",
+  "t": "Customize",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   48,
+   128,
+   102,
+   141
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_20_00_m",
+  "t": "Items",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   18,
+   28,
+   69,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_20_00_m",
+  "t": "Weapons",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   75,
+   28,
+   125,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_20_00_m",
+  "t": "Guardians",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   130,
+   28,
+   179,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopGuardian/MenuInterface_20_00_m",
+  "t": "Ingred.",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   185,
+   28,
+   234,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopItem/MenuInterface_12_00_m",
+  "t": "Items",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   18,
+   28,
+   69,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopItem/MenuInterface_12_00_m",
+  "t": "Weapons",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   75,
+   28,
+   125,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopItem/MenuInterface_12_00_m",
+  "t": "Guardians",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   130,
+   28,
+   179,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopItem/MenuInterface_12_00_m",
+  "t": "Ingred.",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   185,
+   28,
+   234,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopWeapon/MenuInterface_15_00_m",
+  "t": "Items",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   18,
+   28,
+   69,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopWeapon/MenuInterface_15_00_m",
+  "t": "Weapons",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   75,
+   28,
+   125,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopWeapon/MenuInterface_15_00_m",
+  "t": "Guardians",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   130,
+   28,
+   179,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopWeapon/MenuInterface_15_00_m",
+  "t": "Ingred.",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   185,
+   28,
+   234,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopItem/MenuInterface_11_00_m",
+  "t": "Items",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   18,
+   28,
+   69,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopItem/MenuInterface_11_00_m",
+  "t": "Ingred.",
+  "c": "scr",
+  "vy": 36,
+  "font": "n11",
+  "clean": "auto",
+  "box": [
+   76,
+   28,
+   128,
+   36
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopItem/MenuInterface_10_00_m",
+  "t": "Item Shop",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   18,
+   2,
+   73,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopItem/MenuInterface_11_00_m",
+  "t": "Item Shop",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   18,
+   2,
+   73,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopItem/MenuInterface_12_00_m",
+  "t": "Item Shop",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   18,
+   2,
+   73,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopWeapon/MenuInterface_13_00_m",
+  "t": "Weapons",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   14,
+   2,
+   67,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopWeapon/MenuInterface_14_00_m",
+  "t": "Weapons",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   14,
+   2,
+   67,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/ShopWeapon/MenuInterface_15_00_m",
+  "t": "Weapons",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   14,
+   2,
+   67,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/StrategyList/MenuInterface_06_02_m",
+  "t": "Formation",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Support/MenuInterface_07_00_m",
+  "t": "Support",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   2,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Support/MenuInterface_07_01_m",
+  "t": "Support",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   2,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Support/MenuInterface_07_02_m",
+  "t": "Support",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   2,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Support/MenuInterface_07_03_m",
+  "t": "Support",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   2,
+   54,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Menu/Main/Top/MenuInterface_01_00_m",
+  "t": "Items",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   14,
+   2,
+   63,
+   13
+  ],
+  "ext": 2
+ },
+ {
+  "f": "_Data/Menu/Main/Top/MenuInterface_01_00_m",
+  "t": "Skills",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   74,
+   2,
+   123,
+   13
+  ],
+  "ext": 2
+ },
+ {
+  "f": "_Data/Menu/Main/Top/MenuInterface_01_00_m",
+  "t": "Strategy",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   134,
+   2,
+   183,
+   13
+  ],
+  "ext": 2
+ },
+ {
+  "f": "_Data/Menu/Main/Top/MenuInterface_01_00_m",
+  "t": "Party",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   194,
+   2,
+   243,
+   13
+  ],
+  "ext": 2
+ },
+ {
+  "f": "_Data/Menu/Main/Top/MenuInterface_01_00_m",
+  "t": "Equip",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   21,
+   18,
+   70,
+   29
+  ],
+  "ext": 2
+ },
+ {
+  "f": "_Data/Menu/Main/Top/MenuInterface_01_00_m",
+  "t": "Support",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   81,
+   18,
+   130,
+   29
+  ],
+  "ext": 2
+ },
+ {
+  "f": "_Data/Menu/Main/Top/MenuInterface_01_00_m",
+  "t": "Cooking",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   140,
+   18,
+   189,
+   29
+  ],
+  "ext": 2
+ },
+ {
+  "f": "_Data/Menu/Main/Top/MenuInterface_01_00_m",
+  "t": "System",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   200,
+   18,
+   249,
+   29
+  ],
+  "ext": 2
+ },
+ {
+  "f": "_Data/Backup/BackupBg_U_Delete",
+  "t": "Delete Data",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   7,
+   3,
+   67,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Backup/BackupBg_U_Delete",
+  "t": "Delete All",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   199,
+   2,
+   250,
+   12
+  ]
+ },
+ {
+  "f": "_Data/Backup/BackupBg_U_Load",
+  "t": "Load",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   8,
+   3,
+   56,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Backup/BackupBg_U_Save",
+  "t": "Save",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   8,
+   3,
+   56,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Battle/System/SubResult/BattleResultSubWindow_0",
+  "t": "Items Obtained",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   57,
+   35,
+   153,
+   47
+  ]
+ },
+ {
+  "f": "_Data/Battle/System/SubResult/BattleResultSubWindow_1",
+  "t": "Items Obtained",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   57,
+   51,
+   153,
+   63
+  ]
+ },
+ {
+  "f": "_Data/Battle/System/SubResult/BattleResultSubWindow_2",
+  "t": "Items Obtained",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   57,
+   51,
+   153,
+   63
+  ]
+ },
+ {
+  "f": "_Data/Battle/System/SubResult/BattleResultSubWindow_3",
+  "t": "Items Obtained",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   57,
+   59,
+   153,
+   71
+  ]
+ },
+ {
+  "f": "_Data/CardList/bg/CarddasListBG_M",
+  "t": "Cards",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   5,
+   3,
+   42,
+   14
+  ]
+ },
+ {
+  "f": "_Data/CardList/bg/CarddasListBG_M",
+  "t": "All",
+  "c": "scr",
+  "vy": 47,
+  "font": "n10",
+  "clean": "auto",
+  "box": [
+   18,
+   32,
+   69,
+   43
+  ]
+ },
+ {
+  "f": "_Data/CardList/bg/CarddasListBG_M",
+  "t": "Characters",
+  "c": "scr",
+  "vy": 47,
+  "font": "n10",
+  "clean": "auto",
+  "box": [
+   74,
+   32,
+   120,
+   43
+  ]
+ },
+ {
+  "f": "_Data/CardList/bg/CarddasListBG_M",
+  "t": "Items",
+  "c": "scr",
+  "vy": 47,
+  "font": "n10",
+  "clean": "auto",
+  "box": [
+   125,
+   32,
+   173,
+   43
+  ]
+ },
+ {
+  "f": "_Data/CardList/bg/T_CarddasListBG_M",
+  "t": "KeroCard Album",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   8,
+   3,
+   104,
+   14
+  ]
+ },
+ {
+  "f": "_Data/CardList/bg/T_CarddasListBG_M",
+  "t": "All",
+  "c": "scr",
+  "vy": 47,
+  "font": "n10",
+  "clean": "auto",
+  "box": [
+   18,
+   32,
+   69,
+   43
+  ]
+ },
+ {
+  "f": "_Data/CardList/bg/T_CarddasListBG_M",
+  "t": "Characters",
+  "c": "scr",
+  "vy": 47,
+  "font": "n10",
+  "clean": "auto",
+  "box": [
+   74,
+   32,
+   120,
+   43
+  ]
+ },
+ {
+  "f": "_Data/CardList/bg/T_CarddasListBG_M",
+  "t": "Items",
+  "c": "scr",
+  "vy": 47,
+  "font": "n10",
+  "clean": "auto",
+  "box": [
+   125,
+   32,
+   173,
+   43
+  ]
+ },
+ {
+  "f": "_Data/GuideBook/bg/GUIDE_BG_UP",
+  "t": "Guidebook",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   26,
+   2,
+   104,
+   15
+  ]
+ },
+ {
+  "f": "_Data/MonsterBook/bg/MB_BG_LIST",
+  "t": "Monster Book",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   13,
+   2,
+   113,
+   15
+  ]
+ },
+ {
+  "f": "_Data/MonsterBook/bg/MB_BG_LIST",
+  "t": "Completion",
+  "c": "scr",
+  "outline": 1,
+  "clean": "auto",
+  "box": [
+   137,
+   11,
+   200,
+   26
+  ]
+ },
+ {
+  "f": "_Data/MonsterBook/bg/MB_BG_PARAM",
+  "t": "Element",
+  "c": "scr",
+  "light": 0,
+  "al": "l",
+  "dx": 1,
+  "clean": "auto",
+  "box": [
+   12,
+   72,
+   60,
+   85
+  ]
+ },
+ {
+  "f": "_Data/MonsterBook/bg/MB_BG_PARAM",
+  "t": "Drops",
+  "c": "scr",
+  "light": 0,
+  "al": "l",
+  "dx": 1,
+  "clean": "auto",
+  "box": [
+   12,
+   105,
+   72,
+   118
+  ]
+ },
+ {
+  "f": "_Data/MonsterBook/bg/MB_BG_PARAM",
+  "t": "Can Steal",
+  "c": "scr",
+  "light": 0,
+  "al": "l",
+  "dx": 1,
+  "clean": "auto",
+  "box": [
+   12,
+   153,
+   84,
+   166
+  ]
+ },
+ {
+  "f": "_Data/SoundSelect/bg/SOUND_BG_UP",
+  "t": "Sound Select",
+  "c": "scr",
+  "clean": "auto",
+  "box": [
+   8,
+   3,
+   104,
+   14
+  ]
+ },
+ {
+  "f": "_Data/Field/SubDisplay/FieldSubUnKnown",
+  "t": "ANALYSIS\nFAILED",
+  "c": "scr",
+  "clean": "grid",
+  "repal": 9,
+  "font": "b20",
+  "fill": [
+   65,
+   84
+  ],
+  "edge": [
+   70,
+   96
+  ],
+  "box": [
+   56,
+   48,
+   184,
+   112
+  ]
+ },
+ {
+  "f": "_Data/Battle/System/StatusWindow/BattleObject",
+  "t": {
+   "42": "Items",
+   "43": "Skills",
+   "44": "Strategy",
+   "55": "Elem."
+  },
+  "clean": [
+   0
+  ]
+ },
+ {
+  "f": "_Data/Battle/System/StatusWindow/BattleObject",
+  "t": {
+   "69": "Change Player"
+  },
+  "clean": 73,
+  "font": "n9",
+  "fill": "white",
+  "box": [
+   13,
+   3,
+   73,
+   13
+  ]
+ },
+ {
+  "f": "_Data/Battle/System/StatusWindow/BattleObject",
+  "t": {
+   "70": "Change Camera"
+  },
+  "clean": 4,
+  "font": "n9",
+  "fill": "white",
+  "box": [
+   4,
+   3,
+   64,
+   13
+  ]
+ },
+ {
+  "f": "_Data/Battle/System/StatusWindow/BattleObject",
+  "t": {
+   "72": "Manual"
+  },
+  "clean": 53,
+  "font": "t10",
+  "fill": "white",
+  "box": [
+   17,
+   3,
+   53,
+   13
+  ]
+ },
+ {
+  "f": "_Data/Battle/System/StatusWindow/BattleObject",
+  "t": {
+   "73": "Semi-Auto"
+  },
+  "clean": 53,
+  "font": "n10",
+  "fill": "white",
+  "box": [
+   13,
+   3,
+   53,
+   13
+  ]
+ },
+ {
+  "f": "_Data/Battle/System/StatusWindow/BattleObject",
+  "t": {
+   "74": "Auto"
+  },
+  "clean": 52,
+  "font": "t10",
+  "fill": "white",
+  "box": [
+   15,
+   3,
+   52,
+   13
+  ]
+ },
+ {
+  "f": "_Data/Battle/System/StatusWindow/BattleObject",
+  "t": {
+   "75": "Target"
+  },
+  "clean": 2,
+  "font": "t10",
+  "fill": "white",
+  "box": [
+   2,
+   3,
+   45,
+   13
+  ]
+ },
+ {
+  "f": "_Data/Battle/System/StatusWindow/BattleObject",
+  "t": {
+   "76": "Party"
+  },
+  "clean": 2,
+  "font": "t10",
+  "fill": "white",
+  "box": [
+   2,
+   3,
+   45,
+   13
+  ]
+ },
+ {
+  "f": "_Data/Battle/System/StatusWindow/BattleObject",
+  "t": {
+   "77": "Enemy"
+  },
+  "clean": 2,
+  "font": "t10",
+  "fill": "white",
+  "box": [
+   2,
+   3,
+   45,
+   13
+  ]
+ },
+ {
+  "f": "_Data/Battle/System/StatusWindow/BattleObject",
+  "t": {
+   "78": "All"
+  },
+  "clean": 2,
+  "font": "t10",
+  "fill": "white",
+  "box": [
+   2,
+   3,
+   45,
+   13
+  ]
+ },
+ {
+  "f": "_Data/CardGame/obj/CG_MO_LOSE",
+  "t": {
+   "0": "LO",
+   "1": "SE"
+  },
+  "clean": [
+   0
+  ],
+  "font": "i64",
+  "big": 1
+ },
+ {
+  "f": "_Data/CardGame/obj/CG_MO_WIN",
+  "t": {
+   "2": "WI",
+   "3": "N!"
+  },
+  "clean": [
+   0
+  ],
+  "font": "i56",
+  "big": 1
+ },
+ {
+  "f": "_Data/CardGame/obj/CG_MO_VS",
+  "t": {
+   "4": "KERORO"
+  },
+  "clean": [
+   0
+  ],
+  "font": "i36",
+  "big": 1
+ },
+ {
+  "f": "_Data/CardGame/obj/CG_MO_VS",
+  "t": {
+   "5": "CHALLENGER"
+  },
+  "clean": [
+   0
+  ],
+  "font": "i38",
+  "big": 1
+ },
+ {
+  "f": "_Data/CardGame/obj/CG_SO_MENU",
+  "t": {
+   "0": "Cards",
+   "1": "All",
+   "2": "Characters",
+   "3": "Items",
+   "4": "Left",
+   "5": "Done"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l"
+ },
+ {
+  "f": "_Data/CardGame/obj/CG_SO_ACCEPT_CATEGORY",
+  "t": {
+   "0": "Is this OK?",
+   "1": "Perfect!",
+   "2": "Redo",
+   "3": "Yes",
+   "4": "Rechoose",
+   "5": "You have no Item Cards."
+  },
+  "clean": [
+   0
+  ],
+  "al": "l"
+ },
+ {
+  "f": "_Data/CardGame/obj/CG_SO_SORT_CATEGORY",
+  "t": {
+   "0": "Sort",
+   "1": "Number",
+   "2": "Name",
+   "3": "HP/MP",
+   "4": "Series",
+   "5": "Type"
+  },
+  "clean": "auto",
+  "al": "l"
+ },
+ {
+  "f": "_Data/Battle/Effect/Effect_938",
+  "t": {
+   "1": "GY"
+  },
+  "clean": [
+   0
+  ],
+  "font": "i22",
+  "big": 1,
+  "ew": 2,
+  "fill": [
+   10,
+   16
+  ],
+  "edge": [
+   17,
+   13
+  ]
+ },
+ {
+  "f": "_Data/Battle/Effect/Effect_938",
+  "t": {
+   "2": "AH"
+  },
+  "clean": [
+   0
+  ],
+  "font": "i20",
+  "big": 1,
+  "ew": 2,
+  "fill": [
+   17,
+   14
+  ],
+  "edge": [
+   2,
+   17
+  ]
+ },
+ {
+  "f": "_Data/Battle/Effect/Effect_938",
+  "t": {
+   "3": "GYA"
+  },
+  "clean": [
+   0
+  ],
+  "font": "i34",
+  "big": 1,
+  "ew": 2,
+  "fill": [
+   19,
+   28
+  ],
+  "edge": [
+   28,
+   27
+  ]
+ },
+ {
+  "f": "_Data/Battle/Effect/Effect_938",
+  "t": {
+   "4": "AH!"
+  },
+  "clean": [
+   0
+  ],
+  "font": "i28",
+  "big": 1,
+  "ew": 2,
+  "fill": [
+   33,
+   23
+  ],
+  "edge": [
+   33,
+   25
+  ]
+ },
+ {
+  "f": "_Data/CardList/obj/CarddasList_MO",
+  "t": {
+   "5": "All",
+   "7": "Items"
+  },
+  "clean": "auto",
+  "box": [
+   4,
+   3,
+   55,
+   14
+  ]
+ },
+ {
+  "f": "_Data/CardList/obj/CarddasList_MO",
+  "t": {
+   "6": "Characters"
+  },
+  "clean": "auto",
+  "font": "n11",
+  "box": [
+   3,
+   3,
+   56,
+   14
+  ]
+ },
+ {
+  "f": "_Data/CardList/obj/CarddasList_MO",
+  "t": {
+   "10": "Chr",
+   "11": "Itm"
+  },
+  "clean": [
+   6,
+   5
+  ],
+  "font": "n8",
+  "box": [
+   1,
+   4,
+   15,
+   11
+  ]
+ },
+ {
+  "f": "_Data/CardList/obj/CarddasList_MO",
+  "t": {
+   "18": "Number"
+  },
+  "clean": 9,
+  "al": "l",
+  "box": [
+   9,
+   9,
+   55,
+   22
+  ]
+ },
+ {
+  "f": "_Data/CardList/obj/CarddasList_MO",
+  "t": {
+   "18": "Name"
+  },
+  "clean": 9,
+  "al": "l",
+  "box": [
+   9,
+   25,
+   55,
+   38
+  ]
+ },
+ {
+  "f": "_Data/CardList/obj/CarddasList_MO",
+  "t": {
+   "18": "Series"
+  },
+  "clean": 9,
+  "al": "l",
+  "box": [
+   9,
+   41,
+   55,
+   54
+  ]
+ },
+ {
+  "f": "_Data/CardList/obj/CarddasList_MO",
+  "t": {
+   "18": "HP/MP"
+  },
+  "clean": 9,
+  "al": "l",
+  "box": [
+   9,
+   57,
+   55,
+   70
+  ]
+ },
+ {
+  "f": "_Data/CardList/obj/CarddasList_MO",
+  "t": {
+   "18": "Type"
+  },
+  "clean": 9,
+  "al": "l",
+  "box": [
+   9,
+   73,
+   55,
+   86
+  ]
+ },
+ {
+  "f": "_Data/CardList/obj/CarddasList_MO",
+  "t": {
+   "20": "Type"
+  },
+  "clean": "auto",
+  "al": "l"
+ },
+ {
+  "f": "_Data/CardList/obj/T_CarddasList_MO",
+  "t": {
+   "5": "All",
+   "7": "Items"
+  },
+  "clean": "auto",
+  "box": [
+   4,
+   3,
+   55,
+   14
+  ]
+ },
+ {
+  "f": "_Data/CardList/obj/T_CarddasList_MO",
+  "t": {
+   "6": "Characters"
+  },
+  "clean": "auto",
+  "font": "n11",
+  "box": [
+   3,
+   3,
+   56,
+   14
+  ]
+ },
+ {
+  "f": "_Data/CardList/obj/T_CarddasList_MO",
+  "t": {
+   "10": "Chr",
+   "11": "Itm"
+  },
+  "clean": [
+   6,
+   5
+  ],
+  "font": "n8",
+  "box": [
+   1,
+   4,
+   15,
+   11
+  ]
+ },
+ {
+  "f": "_Data/CardList/obj/T_CarddasList_MO",
+  "t": {
+   "18": "Number"
+  },
+  "clean": 9,
+  "al": "l",
+  "box": [
+   9,
+   9,
+   55,
+   22
+  ]
+ },
+ {
+  "f": "_Data/CardList/obj/T_CarddasList_MO",
+  "t": {
+   "18": "Name"
+  },
+  "clean": 9,
+  "al": "l",
+  "box": [
+   9,
+   25,
+   55,
+   38
+  ]
+ },
+ {
+  "f": "_Data/CardList/obj/T_CarddasList_MO",
+  "t": {
+   "18": "Series"
+  },
+  "clean": 9,
+  "al": "l",
+  "box": [
+   9,
+   41,
+   55,
+   54
+  ]
+ },
+ {
+  "f": "_Data/CardList/obj/T_CarddasList_MO",
+  "t": {
+   "18": "HP/MP"
+  },
+  "clean": 9,
+  "al": "l",
+  "box": [
+   9,
+   57,
+   55,
+   70
+  ]
+ },
+ {
+  "f": "_Data/CardList/obj/T_CarddasList_MO",
+  "t": {
+   "18": "Type"
+  },
+  "clean": 9,
+  "al": "l",
+  "box": [
+   9,
+   73,
+   55,
+   86
+  ]
+ },
+ {
+  "f": "_Data/CardList/obj/T_CarddasList_MO",
+  "t": {
+   "20": "Type"
+  },
+  "clean": "auto",
+  "al": "l"
+ },
+ {
+  "f": "_Data/ScriptMovie/Sprite/ScriptMovie_00_00",
+  "t": {
+   "0": "When you play video games..."
+  },
+  "clean": 20,
+  "box": [
+   20,
+   38,
+   236,
+   58
+  ]
+ },
+ {
+  "f": "_Data/ScriptMovie/Sprite/ScriptMovie_00_11",
+  "t": {
+   "0": "GO\nECO!"
+  },
+  "clean": [
+   0
+  ],
+  "font": "a32",
+  "rot": 14,
+  "big": 1,
+  "ew": 2,
+  "fill": [
+   40,
+   20
+  ],
+  "edge": [
+   43,
+   20
+  ]
+ },
+ {
+  "f": "_Data/ScriptMovie/Sprite/ScriptMovie_00_11",
+  "t": {
+   "2": "CLICK!"
+  },
+  "clean": [
+   0
+  ],
+  "font": "i38",
+  "rot": 8,
+  "ew": 2,
+  "fill": [
+   17,
+   10
+  ],
+  "edge": [
+   13,
+   10
+  ]
+ },
+ {
+  "f": "_Data/ScriptMovie/Sprite/ScriptMovie_00_14",
+  "t": {
+   "2": "TRAU",
+   "4": "TRAU"
+  },
+  "clean": [
+   0
+  ],
+  "font": "nb16",
+  "rot": 8,
+  "ew": 1,
+  "light": 0,
+  "outline": 1
+ },
+ {
+  "f": "_Data/ScriptMovie/Sprite/ScriptMovie_00_14",
+  "t": {
+   "3": "MA",
+   "5": "MA"
+  },
+  "clean": [
+   0
+  ],
+  "font": "nb16",
+  "rot": 8,
+  "ew": 1,
+  "light": 0,
+  "outline": 1
+ },
+ {
+  "f": "_Data/Menu/Main/MenuInterface_00_00_m",
+  "c": "sheet",
+  "t": "AT",
+  "box": [
+   83,
+   59,
+   93,
+   69
+  ],
+  "pal": 11,
+  "clean": [
+   84,
+   60
+  ],
+  "font": "n10",
+  "fill": "white"
+ },
+ {
+  "f": "_Data/Menu/Main/MenuInterface_00_00_m",
+  "c": "sheet",
+  "t": "DF",
+  "box": [
+   99,
+   59,
+   109,
+   69
+  ],
+  "pal": 11,
+  "clean": [
+   84,
+   60
+  ],
+  "font": "n10",
+  "fill": "white"
+ },
+ {
+  "f": "_Data/Menu/Main/MenuInterface_00_00_m",
+  "c": "sheet",
+  "t": "AS",
+  "box": [
+   115,
+   59,
+   125,
+   69
+  ],
+  "pal": 11,
+  "clean": [
+   84,
+   60
+  ],
+  "font": "n10",
+  "fill": "white"
+ },
+ {
+  "f": "_Data/Menu/Main/MenuInterface_00_00_m",
+  "c": "sheet",
+  "t": "OT",
+  "box": [
+   131,
+   59,
+   141,
+   69
+  ],
+  "pal": 11,
+  "clean": [
+   84,
+   60
+  ],
+  "font": "n10",
+  "fill": "white"
+ },
+ {
+  "f": "_Data/Menu/Main/MenuInterface_00_00_m",
+  "c": "sheet",
+  "t": "Gold",
+  "box": [
+   107,
+   88,
+   133,
+   96
+  ],
+  "pal": 2,
+  "clean": 107,
+  "font": "n10"
+ },
+ {
+  "f": "_Data/Menu/Main/MenuInterface_00_00_m",
+  "c": "sheet",
+  "t": "No.",
+  "box": [
+   139,
+   88,
+   165,
+   96
+  ],
+  "pal": 2,
+  "clean": 139,
+  "font": "n10"
+ },
+ {
+  "f": "_Data/Menu/Main/MenuInterface_00_00_m",
+  "c": "sheet",
+  "t": "Grade",
+  "box": [
+   107,
+   104,
+   133,
+   112
+  ],
+  "pal": 2,
+  "clean": 107,
+  "font": "n10"
+ },
+ {
+  "f": "_Data/Menu/Main/MenuInterface_00_01_m",
+  "c": "sheet",
+  "t": "MANUAL",
+  "box": [
+   83,
+   17,
+   109,
+   23
+  ],
+  "pal": 2,
+  "clean": 83,
+  "font": "px",
+  "light": 0
+ },
+ {
+  "f": "_Data/Menu/Main/MenuInterface_00_01_m",
+  "c": "sheet",
+  "t": "SEMI",
+  "box": [
+   115,
+   17,
+   141,
+   23
+  ],
+  "pal": 2,
+  "clean": 115,
+  "font": "px",
+  "light": 0
+ },
+ {
+  "f": "_Data/Menu/Main/MenuInterface_00_01_m",
+  "c": "sheet",
+  "t": "AUTO",
+  "box": [
+   115,
+   25,
+   141,
+   31
+  ],
+  "pal": 2,
+  "clean": 115,
+  "font": "px",
+  "light": 0
+ },
+ {
+  "f": "_Data/Menu/Main/MenuInterface_00_01_m",
+  "c": "sheet",
+  "t": "MODE A",
+  "box": [
+   107,
+   249,
+   133,
+   255
+  ],
+  "pal": 2,
+  "clean": 107,
+  "font": "px",
+  "light": 0
+ },
+ {
+  "f": "_Data/Menu/Main/MenuInterface_00_01_m",
+  "c": "sheet",
+  "t": "MODE B",
+  "box": [
+   139,
+   249,
+   165,
+   255
+  ],
+  "pal": 2,
+  "clean": 139,
+  "font": "px",
+  "light": 0
+ },
+ {
+  "f": "_Data/Menu/Main/MenuInterface_00_01_m",
+  "c": "sheet",
+  "t": "Keroro",
+  "box": [
+   52,
+   50,
+   98,
+   60
+  ],
+  "pal": 3,
+  "clean": 52
+ },
+ {
+  "f": "_Data/Menu/Main/MenuInterface_00_01_m",
+  "c": "sheet",
+  "t": "Tamama",
+  "box": [
+   180,
+   50,
+   226,
+   60
+  ],
+  "pal": 6,
+  "clean": 180
+ },
+ {
+  "f": "_Data/Menu/Main/MenuInterface_00_01_m",
+  "c": "sheet",
+  "t": "Dororo",
+  "box": [
+   52,
+   106,
+   98,
+   116
+  ],
+  "pal": 4,
+  "clean": 52
+ },
+ {
+  "f": "_Data/Menu/Main/MenuInterface_00_01_m",
+  "c": "sheet",
+  "t": "Kururu",
+  "box": [
+   180,
+   106,
+   226,
+   116
+  ],
+  "pal": 7,
+  "clean": 180
+ },
+ {
+  "f": "_Data/Menu/Main/MenuInterface_00_01_m",
+  "c": "sheet",
+  "t": "Giroro",
+  "box": [
+   52,
+   162,
+   98,
+   172
+  ],
+  "pal": 5,
+  "clean": 52
+ },
+ {
+  "f": "_Data/Battle/System/BattleSystemSprite",
+  "c": "sheet",
+  "t": "Target",
+  "box": [
+   147,
+   189,
+   187,
+   200
+  ],
+  "pal": 2,
+  "clean": 147
+ },
+ {
+  "f": "_Data/Battle/System/BattleSystemSprite",
+  "c": "sheet",
+  "t": "Enemy",
+  "box": [
+   193,
+   189,
+   233,
+   200
+  ],
+  "pal": 2,
+  "clean": 193
+ },
+ {
+  "f": "_Data/Battle/System/BattleSystemSprite",
+  "c": "sheet",
+  "t": "Party",
+  "box": [
+   147,
+   204,
+   187,
+   215
+  ],
+  "pal": 2,
+  "clean": 147
+ },
+ {
+  "f": "_Data/Battle/System/BattleSystemSprite",
+  "c": "sheet",
+  "t": "All",
+  "box": [
+   193,
+   204,
+   233,
+   215
+  ],
+  "pal": 2,
+  "clean": 193
+ },
+ {
+  "f": "_Data/Battle/System/BattleSystemSprite",
+  "c": "sheet",
+  "t": "Manual",
+  "box": [
+   64,
+   220,
+   102,
+   230
+  ],
+  "pal": 2,
+  "clean": 64,
+  "font": "g"
+ },
+ {
+  "f": "_Data/Battle/System/BattleSystemSprite",
+  "c": "sheet",
+  "t": "Semi-Auto",
+  "box": [
+   119,
+   220,
+   157,
+   230
+  ],
+  "pal": 2,
+  "clean": 119,
+  "font": "n10"
+ },
+ {
+  "f": "_Data/Battle/System/BattleSystemSprite",
+  "c": "sheet",
+  "t": "Auto",
+  "box": [
+   176,
+   220,
+   214,
+   230
+  ],
+  "pal": 2,
+  "clean": 176,
+  "font": "g"
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": "~ Original Work ~"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": "Mine Yoshizaki"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": "(Monthly Shonen Ace, Kadokawa Shoten)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": "~ Cast ~"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": "Sgt. Keroro"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   126,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": "Kumiko Watanabe"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": "Private Tamama"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   126,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": "Etsuko Kozakura"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": "Cpl. Giroro"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   126,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": "Joji Nakata"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": "Sgt. Maj. Kururu"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   126,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": "Takehito Koyasu"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": "Lance Cpl. Dororo"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   126,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": "Takeshi Kusao"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": "Fuyuki Hinata"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   126,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": "Houko Kuwashima"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": "Vinter"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   126,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": "Houko Kuwashima"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": "Natsumi Hinata"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   126,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_00",
+  "t": {
+   "0": "Chiwa Saito"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Summer"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   126,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Chiwa Saito"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Angol Mois"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   126,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Mamiko Noto"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Moano"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   126,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Mamiko Noto"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Moana"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   126,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Mamiko Noto"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Moanne"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   126,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Mamiko Noto"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Momoel"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   126,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Haruna Ikezawa"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Sannojo"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   126,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Akira Ishida"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Oyuki"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   126,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Ryo Hirohashi"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Narrator"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   126,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Keiji Fujiwara"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Gemumu (Agon)"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   126,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Ryotaro Okiayu"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Alea"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   126,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Kana Asumi"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Ilinx"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   126,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Aki Toyosaki"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Mimicry"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   126,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": "Haruka Tomatsu"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_01",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": "Kawazuhiko"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   126,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": "Sachiko Nagai"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": "Capt. Frog"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   126,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": "Hidefumi Takemoto"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": "Rain"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   126,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": "Hikaru Midorikawa"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": "Kerulos"
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   126,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": "Ryotaro Okiayu"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   126,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": "Keiji Hirai"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   126,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": "Miwa Yasuda"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   126,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": "Yasuhiko Kawazu"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "al": "r",
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   126,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": "Tamotsu Nishiwaki"
+  },
+  "clean": [
+   0
+  ],
+  "al": "l",
+  "dx": 8,
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   126,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": "seventh chord Co., Ltd."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": "Director / Main Programmer"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": "Masanori Minami"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_02",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_03",
+  "t": {
+   "0": "Battle Programmer"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_03",
+  "t": {
+   "0": "Kazuki Tsumura"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_03",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_03",
+  "t": {
+   "0": "Programmers"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_03",
+  "t": {
+   "0": "Hiromasa Inada"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_03",
+  "t": {
+   "0": "Ikuo Saito"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_03",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_03",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_03",
+  "t": {
+   "0": "Planning Director"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_03",
+  "t": {
+   "0": "Yasumi Aoki"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_03",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_03",
+  "t": {
+   "0": "Main Planner"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_03",
+  "t": {
+   "0": "Keita Takagi"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_03",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_03",
+  "t": {
+   "0": "Battle Planner"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_03",
+  "t": {
+   "0": "Hiroshi Ogino"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_04",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_04",
+  "t": {
+   "0": "Scenario / Event Planner"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_04",
+  "t": {
+   "0": "Miho Sasaki"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_04",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_04",
+  "t": {
+   "0": "Level Design Adviser"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_04",
+  "t": {
+   "0": "Yoshihide Hayakawa"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_04",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_04",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_04",
+  "t": {
+   "0": "Chief Designer"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_04",
+  "t": {
+   "0": "Daisuke Totani"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_04",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_04",
+  "t": {
+   "0": "2D Designers"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_04",
+  "t": {
+   "0": "Masashi So"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_04",
+  "t": {
+   "0": "Ryo Katori"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_04",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_04",
+  "t": {
+   "0": "2D Pixel Artists"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_05",
+  "t": {
+   "0": "Shunpei Arisaka"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_05",
+  "t": {
+   "0": "Hisashi Asukama"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_05",
+  "t": {
+   "0": "Koki Hirotani"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_05",
+  "t": {
+   "0": "Hiroyuki Sato"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_05",
+  "t": {
+   "0": "Chiaki Kojima"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_05",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_05",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_05",
+  "t": {
+   "0": "Chief Scripter"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_05",
+  "t": {
+   "0": "Masaki Shimizu"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_05",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_05",
+  "t": {
+   "0": "Scripters"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_05",
+  "t": {
+   "0": "Yuji Arai"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_05",
+  "t": {
+   "0": "Masakazu Hirose"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_05",
+  "t": {
+   "0": "Shinya Tsujii"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_05",
+  "t": {
+   "0": "Yuki Aihara"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_05",
+  "t": {
+   "0": "Keigo Matsunaga"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_06",
+  "t": {
+   "0": "Joji Higuchi"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_06",
+  "t": {
+   "0": "Keisuke Matsumura"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_06",
+  "t": {
+   "0": "Akihiro Kanamori"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_06",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_06",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_06",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_06",
+  "t": {
+   "0": "Sound Designer"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_06",
+  "t": {
+   "0": "Yugen Umemura"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_06",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_06",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_06",
+  "t": {
+   "0": "Scenario Produced by"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_06",
+  "t": {
+   "0": "Takashi Shigema (Scenario Kobo Gekko)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_06",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_06",
+  "t": {
+   "0": "Main Scenario"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_06",
+  "t": {
+   "0": "Keishi Maeda (Scenario Kobo Gekko)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_06",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_07",
+  "t": {
+   "0": "Scenario Assistance"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_07",
+  "t": {
+   "0": "Takayoshi Kakehashi (Scenario Kobo Gekko)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_07",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_07",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_07",
+  "t": {
+   "0": "Production Assistance"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_07",
+  "t": {
+   "0": "Argyle Ltd."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_07",
+  "t": {
+   "0": "Actual Brain Co., Ltd."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_07",
+  "t": {
+   "0": "E-Smile Co., Ltd."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_07",
+  "t": {
+   "0": "Ancient Corp."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_07",
+  "t": {
+   "0": "Scenario Kobo Gekko"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_07",
+  "t": {
+   "0": "Noise Inc."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_07",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_07",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_07",
+  "t": {
+   "0": "Product Manager"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_07",
+  "t": {
+   "0": "Koichi Komizo"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_07",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_08",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_08",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_08",
+  "t": {
+   "0": "Sound Production"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_08",
+  "t": {
+   "0": "Rakuonsha"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_08",
+  "t": {
+   "0": "Sound Production Manager: Yoshimi Sugiyama"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_08",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_08",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_08",
+  "t": {
+   "0": "Recording Studio"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_08",
+  "t": {
+   "0": "Studio Gong"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_08",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_08",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_08",
+  "t": {
+   "0": "Recording Assistants"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_08",
+  "t": {
+   "0": "Mai Sunaba"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_08",
+  "t": {
+   "0": "Fumiaki Tanaka"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_08",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_08",
+  "t": {
+   "0": "Sound Direction / Recording Engineer"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_09",
+  "t": {
+   "0": "Ton Fabrique Co., Ltd."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_09",
+  "t": {
+   "0": "Masanori Tsuchiya"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_09",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_09",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_09",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_09",
+  "t": {
+   "0": "Sunrise Inc."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_09",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_09",
+  "t": {
+   "0": "Supervision"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_09",
+  "t": {
+   "0": "Katsumi Mochizuki"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_09",
+  "t": {
+   "0": "Jun Harada"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_09",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_09",
+  "t": {
+   "0": "Key Visual"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_09",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_09",
+  "t": {
+   "0": "Artwork"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_09",
+  "t": {
+   "0": "Yuki Morimoto"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_09",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_10",
+  "t": {
+   "0": "Finishing"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_10",
+  "t": {
+   "0": "Keiichi Funada"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_10",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_10",
+  "t": {
+   "0": "Special Effects"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_10",
+  "t": {
+   "0": "Asahi Production"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_10",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_10",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_10",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_10",
+  "t": {
+   "0": "Namco Tales Studio Ltd."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_10",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_10",
+  "t": {
+   "0": "Planning Supervisor"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_10",
+  "t": {
+   "0": "Hidenori Yamauchi"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_10",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_10",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_10",
+  "t": {
+   "0": "Sound Management"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_10",
+  "t": {
+   "0": "Shuji Ikegami"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_11",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_11",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_11",
+  "t": {
+   "0": "Music Composers"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_11",
+  "t": {
+   "0": "Hibiki Aoyama"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_11",
+  "t": {
+   "0": "Hiroshi Tamura"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_11",
+  "t": {
+   "0": "Kenta Yabe"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_11",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_11",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_11",
+  "t": {
+   "0": "Special Thanks"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_11",
+  "t": {
+   "0": "Eiji Kikuchi"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_11",
+  "t": {
+   "0": "Kiyoshi Nagai"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_11",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_11",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_11",
+  "t": {
+   "0": "Layup Co., Ltd."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_11",
+  "t": {
+   "0": "Kenji Nakamura"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_11",
+  "t": {
+   "0": "Tomoe Higano"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_12",
+  "t": {
+   "0": "Tomoe Imai"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_12",
+  "t": {
+   "0": "Mariko Yamashita"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_12",
+  "t": {
+   "0": "Nobuya Tajiri"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_12",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_12",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_12",
+  "t": {
+   "0": "NAMCO BANDAI Games Inc."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_12",
+  "t": {
+   "0": "Production"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_12",
+  "t": {
+   "0": "Kaname Iuchi"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_12",
+  "t": {
+   "0": "Mika Murakita"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_12",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_12",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_12",
+  "t": {
+   "0": "Promotion Video Production"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_12",
+  "t": {
+   "0": "Taketoshi Inagaki"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_12",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_12",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_12",
+  "t": {
+   "0": "Quality Management"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_13",
+  "t": {
+   "0": "Yasuhiro Fukaya"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_13",
+  "t": {
+   "0": "Hajime Igarashi"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_13",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_13",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_13",
+  "t": {
+   "0": "Promotion"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_13",
+  "t": {
+   "0": "Hirotaka Watanabe"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_13",
+  "t": {
+   "0": "Go Kurosawa"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_13",
+  "t": {
+   "0": "Rie Mukoyama"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_13",
+  "t": {
+   "0": "Tomoko Miyagawa"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_13",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_13",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_13",
+  "t": {
+   "0": "Sales"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_13",
+  "t": {
+   "0": "Kazuhiro Takabayashi"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_13",
+  "t": {
+   "0": "Masaki Hoshiai"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_13",
+  "t": {
+   "0": "Wakako Hazama"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_13",
+  "t": {
+   "0": "...and many more people in Sales"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_14",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_14",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_14",
+  "t": {
+   "0": "Rights"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_14",
+  "t": {
+   "0": "Kuninori Yoshizaki"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_14",
+  "t": {
+   "0": "Tadanari Ishida"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_14",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_14",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_14",
+  "t": {
+   "0": "Special Thanks"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_14",
+  "t": {
+   "0": "Daisuke Masui"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_14",
+  "t": {
+   "0": "Yuka Mitsuoka"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_14",
+  "t": {
+   "0": "Eriko Bansho"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_14",
+  "t": {
+   "0": "Shinichiro Okamoto"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_14",
+  "t": {
+   "0": "Yoshito Higuchi"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_14",
+  "t": {
+   "0": "Minoru Iwamoto"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_14",
+  "t": {
+   "0": "Tomoyuki Honda"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_14",
+  "t": {
+   "0": "Yuko Sekine"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_15",
+  "t": {
+   "0": "Junichi Nakatsuru"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_15",
+  "t": {
+   "0": "Tsuyoshi Kihara"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_15",
+  "t": {
+   "0": "Yoshihiko Arawi"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_15",
+  "t": {
+   "0": "Hiroshi Igarashi"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_15",
+  "t": {
+   "0": "Shigenori Kanai"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_15",
+  "t": {
+   "0": "Takehito Sasaoka"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_15",
+  "t": {
+   "0": "Minoru Sashida"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_15",
+  "t": {
+   "0": "Takashi Satsukawa"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_15",
+  "t": {
+   "0": "Manabu Sugiyama"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_15",
+  "t": {
+   "0": "Hideki Tanaami"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_15",
+  "t": {
+   "0": "Nobutaka Nakajima"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_15",
+  "t": {
+   "0": "Ken Nakadate"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_15",
+  "t": {
+   "0": "Naoko Metoki"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_15",
+  "t": {
+   "0": "Hideo Yoshizawa"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_15",
+  "t": {
+   "0": "Satoko Asanuma"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_15",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_16",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_16",
+  "t": {
+   "0": "PAC-MAN"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_16",
+  "t": {
+   "0": "(PAC-MAN ©1980 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_16",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_16",
+  "t": {
+   "0": "DIG DUG"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_16",
+  "t": {
+   "0": "(DIG DUG ©1982 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_16",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_16",
+  "t": {
+   "0": "Andor Genesis"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_16",
+  "t": {
+   "0": "(XEVIOUS ©1982 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_16",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_16",
+  "t": {
+   "0": "MAPPY"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_16",
+  "t": {
+   "0": "(MAPPY ©1983 1984 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_16",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_16",
+  "t": {
+   "0": "Gilgamesh"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_16",
+  "t": {
+   "0": "(The Tower of Druaga ©1984 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_16",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_17",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_17",
+  "t": {
+   "0": "Ki"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_17",
+  "t": {
+   "0": "(The Tower of Druaga ©1984 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_17",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_17",
+  "t": {
+   "0": "Clovis"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_17",
+  "t": {
+   "0": "(Dragon Buster ©1984 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_17",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_17",
+  "t": {
+   "0": "Red Baron"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_17",
+  "t": {
+   "0": "(Sky Kid ©1985 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_17",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_17",
+  "t": {
+   "0": "Battered Runner"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_17",
+  "t": {
+   "0": "(Metro-Cross ©1985 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_17",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_17",
+  "t": {
+   "0": "Taira no Kagekiyo"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_17",
+  "t": {
+   "0": "(Genpei Toma Den ©1986 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_17",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_18",
+  "t": {
+   "0": "Valkyrie"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_18",
+  "t": {
+   "0": "(The Adventure of Valkyrie ©1986 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_18",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_18",
+  "t": {
+   "0": "Sandra"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_18",
+  "t": {
+   "0": "(The Adventure of Valkyrie ©1986 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_18",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_18",
+  "t": {
+   "0": "Tarosuke"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_18",
+  "t": {
+   "0": "(Yokai Dochuki ©1987 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_18",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_18",
+  "t": {
+   "0": "Wonder Momo"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_18",
+  "t": {
+   "0": "(Wonder Momo ©1987 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_18",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_18",
+  "t": {
+   "0": "Beraboh Man"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_18",
+  "t": {
+   "0": "(Bravoman ©1988 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_18",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_18",
+  "t": {
+   "0": "Wagan"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_19",
+  "t": {
+   "0": "(Wagan Land ©1987 1989 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_19",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_19",
+  "t": {
+   "0": "Richard Miller"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_19",
+  "t": {
+   "0": "(Time Crisis ©1995 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_19",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_19",
+  "t": {
+   "0": "Klonoa"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_19",
+  "t": {
+   "0": "(Klonoa: door to phantomile"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_19",
+  "t": {
+   "0": "©1997 2008 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_19",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_19",
+  "t": {
+   "0": "Guntz"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_19",
+  "t": {
+   "0": "(Klonoa Heroes: Densetsu no Star Medal"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_19",
+  "t": {
+   "0": "©1997 2002 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_19",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_19",
+  "t": {
+   "0": "Susumu Hori"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_19",
+  "t": {
+   "0": "(Sakutto Hamareru Hori Hori Action"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_19",
+  "t": {
+   "0": "Mr. DRILLER ©1999-2009 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_20",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_20",
+  "t": {
+   "0": "Don Wada"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_20",
+  "t": {
+   "0": "(Taiko no Tatsujin DS: Touch de Dokodon!"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_20",
+  "t": {
+   "0": "©2000-2007 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_20",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_20",
+  "t": {
+   "0": "The Prince"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_20",
+  "t": {
+   "0": "(We Love Katamari ©2003 2005 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_20",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_20",
+  "t": {
+   "0": "The King of All Cosmos"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_20",
+  "t": {
+   "0": "(We Love Katamari ©2003 2005 NBGI)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_20",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_20",
+  "t": {
+   "0": "Haseo"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_20",
+  "t": {
+   "0": "(.hack//G.U. ©.hack Conglomerate)"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_20",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_20",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_20",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_21",
+  "t": {
+   "0": "Production Assistance"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_21",
+  "t": {
+   "0": "Kadokawa Shoten Co., Ltd."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_21",
+  "t": {
+   "0": "Hiroyuki Watanabe"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_21",
+  "t": {
+   "0": "Hideyuki Hitomi"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_21",
+  "t": {
+   "0": "Yukio Hayashi"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_21",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_21",
+  "t": {
+   "0": "Kadokawa Pictures, Inc."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_21",
+  "t": {
+   "0": "Jun Chiba"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_21",
+  "t": {
+   "0": "Kazunari Ishii"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_21",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_21",
+  "t": {
+   "0": "Kadokawa Media House Inc."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_21",
+  "t": {
+   "0": "Akira Tamatsuchi"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_21",
+  "t": {
+   "0": "Hironori Komori"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_21",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_21",
+  "t": {
+   "0": "BANDAI Co., Ltd."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_21",
+  "t": {
+   "0": "Media Department"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_22",
+  "t": {
+   "0": "Yuichiro Takako"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_22",
+  "t": {
+   "0": "Satoshi Kobayashi"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_22",
+  "t": {
+   "0": "Kanako Ishibashi"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_22",
+  "t": {
+   "0": "Nozomi Matsuura"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_22",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_22",
+  "t": {
+   "0": "Card Division"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_22",
+  "t": {
+   "0": "Shinnosuke Fukuhara"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_22",
+  "t": {
+   "0": "Kiyohito Nishizawa"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_22",
+  "t": {
+   "0": "Seiichiro Kawamoto"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_22",
+  "t": {
+   "0": "Seiko Yamazaki"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_22",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_22",
+  "t": {
+   "0": "Hobby Division"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_22",
+  "t": {
+   "0": "Tsutomu Noguchi"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_22",
+  "t": {
+   "0": "Kenichi Minami"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_22",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_22",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_23",
+  "t": {
+   "0": "Pole To Win Co., Ltd."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_23",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_23",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_23",
+  "t": {
+   "0": "CyberConnect2 Co., Ltd."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_23",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_23",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_23",
+  "t": {
+   "0": "Quad Elements Co., Ltd."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_23",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_23",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_23",
+  "t": {
+   "0": "Chara-Ani Corporation"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_23",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_23",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_23",
+  "t": {
+   "0": "Sun-Star Stationery Co., Ltd."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_23",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_23",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_23",
+  "t": {
+   "0": "Movic Co., Ltd."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_24",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_24",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_24",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_24",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_24",
+  "t": {
+   "0": "Director"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_24",
+  "t": {
+   "0": "Mamiya Yamada"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_24",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_24",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_24",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_24",
+  "t": {
+   "0": "Production Producer"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_24",
+  "t": {
+   "0": "Takashi Odate"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_24",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_24",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_24",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_24",
+  "t": {
+   "0": "Producer"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_24",
+  "t": {
+   "0": "Shinya Satake"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_25",
+  "t": {
+   "0": "Tomoteru Nanjo"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_25",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_25",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_25",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_25",
+  "t": {
+   "0": "General Producers"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_25",
+  "t": {
+   "0": "Makoto Yoshizumi"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_25",
+  "t": {
+   "0": "Naoki Yanagisawa"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_25",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_25",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_25",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_25",
+  "t": {
+   "0": "Product Managers"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_25",
+  "t": {
+   "0": "Tomoaki Imanishi"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_25",
+  "t": {
+   "0": "Yoshihisa Kanesaka"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_25",
+  "t": {
+   "0": "Ryo Mito"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_25",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_25",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_26",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_26",
+  "t": {
+   "0": "Executive Producers"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_26",
+  "t": {
+   "0": "Shin Unozawa"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_26",
+  "t": {
+   "0": "Toshihiro Nada"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_26",
+  "t": {
+   "0": "Etsuki Sawada"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_26",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_26",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_26",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_26",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_26",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_26",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_26",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_26",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_26",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_26",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_26",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_27",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   0,
+   256,
+   16
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_27",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   16,
+   256,
+   32
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_27",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   32,
+   256,
+   48
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_27",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   48,
+   256,
+   64
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_27",
+  "t": {
+   "0": "Produced by"
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   64,
+   256,
+   80
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_27",
+  "t": {
+   "0": "NAMCO BANDAI Games Inc."
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   80,
+   256,
+   96
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_27",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   96,
+   256,
+   112
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_27",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   112,
+   256,
+   128
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_27",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   128,
+   256,
+   144
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_27",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   144,
+   256,
+   160
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_27",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   160,
+   256,
+   176
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_27",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   176,
+   256,
+   192
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_27",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   192,
+   256,
+   208
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_27",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   208,
+   256,
+   224
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_27",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   224,
+   256,
+   240
+  ]
+ },
+ {
+  "f": "_Data/StaffRoll/obj/STAFFROLL_ROLL_27",
+  "t": {
+   "0": ""
+  },
+  "clean": [
+   0
+  ],
+  "opt": 1,
+  "fill": "white",
+  "box": [
+   0,
+   240,
+   256,
+   256
+  ]
+ }
+]

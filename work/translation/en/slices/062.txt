@@ -1,0 +1,80 @@
+4960|Yes! As much as you like! Take it! Please, take it!
+4961|Received {v1} from Momoel!
+4962|Yes! Thank you, Momoel!
+4963|Come on, Sergeant. Let's head for the {x03}Mystic Island{x01} right away!
+4964|Welcome back, Vinter. You weren't hurt, were you?
+4965|Nope, I'm fine. And we got {v1}, too...
+4966|...so I was hoping you'd make {v1} for us!
+4967|Of course! For you, Vinter, I'd gladly make a hundred, or even a thousand...
+4968|Ah ha ha, we don't need that many! You're a funny one, Momoel.
+4969|Somehow I feel like we're being left behind here...
+4970|It would appear Momoel has eyes for no one but Vinter.
+4971|With this, no trouble at sea will ever bother you again.
+4972|I'm so glad... I could be of help to Vinter...
+4973|Then shall we head for the {x03}Cursed Sea{x01}, Master Vinter?
+4974|Thank you, Momoel! See you later!
+4975|Yes! I'll be waiting for you, anytime!
+4976|Haah...
+4977|Momocchiii! I came to play! ...Momocchi?
+4978|Momocchi!! Momocchiii!!
+4979|Oh? Tama-chan, welcome.
+4980|What's wrong, Momocchi? Is something bothering you?
+4981|Um, you see... Tama-chan...
+4982|I-Is Vinter...keeping well...?
+4983|Vinter? Umm, I think he's doing fine!
+4984|I-I see... That's good to hear... ...............Haah...
+4985|Haah......
+4986|Momocchiii! You've got a visitor!
+4987|Oh, Tama-chan. A visitor...?
+4988|Ah...!?
+4989|Long time no see, Momoel!
+4990|I can breathe underwater! The mermaid's blessing really is amazing!
+4991|U-U-Uuuuum! I-It! It's been ages...!!
+4992|B-But never mind that... Why are you here...?
+4993|I heard you weren't feeling well, Momoel, so I came to see you.
+4994|But I guess it was nothing. I'm glad you seem so full of energy!
+4995|Vinter...!
+4996|Say, Momoel, is it okay if I come here every now and then?
+4997|HELL YEAH! Way to go, Tama!! You're not half bad!
+4998|All riiight! Let's keep this rolling and go for it!
+4999|O-Of course it is!
+5000|Not just now and then. You're welcome every single day, Vinter!!
+5001|Whoa...! Thank you!
+5002|What kind of place do mermaids live in, and what kind of lives do you lead?
+5003|I'm super interested! I've always wanted to study it nice and thoroughly!
+5004|I-Interested... S-So that's what you meant...
+5005|I get the feeling we've been left completely out in the cold, sir...
+5006|But I'm so glad Momocchi got her energy back!
+5007|Thanks, Kururu!
+5008|No thanks needed.
+5009|That's not like you to say.
+5010|Already got mine from Momoel. Ku ku kuuu...
+5011|Gero?! Kururu, when did you...? Hey, just for you? No fair!
+5012|I thought something was fishy. So that's what it was...
+5013|Now then, we are in the way of those two. Let us be going.
+5014|Ah! Tama-chan! Wait!
+5015|What is it, Momocchi?
+5016|...I've wanted to see Vinter this whole time.
+5017|But it's not as if I could just go and see him so easily...
+5018|So thank you, for letting me see Vinter!
+5019|For you, Momocchi, that's a piece of cake!
+5020|Hee hee...! Thank you.
+5021|Well, we've gotta go now! We'll come see you again!
+5022|See you later, Tama-chan!
+5023|Thank you for doing so much for us.
+5024|If you're tired, would you like to rest a little?
+5025|Thank you so much, everyone!
+5026|For the world above, go east to the {x03}Undersea Volcano{x01} on the sea floor...
+5027|...and climb all the way up its caverns. They say that will take you there.
+5028|Um, if you're tired, would you like to rest a little?
+5029|Hello, everyone. Would you like to rest a little?
+5030|If you're looking for the {x03}Mystic Island{x01}, it's southwest of here.
+5031|By the way, everyone...
+5032|If you're tired, would you like to rest a little?
+5033|Haah... Vinter...
+5034|Did you all rest well? Then please take care.
+5035|I see. Please don't push yourselves too hard.
+5036|Hee hee, welcome.
+5037|Hey, how about a 1 vs 1 KeroCard battle with me?
+5038|Come on, just a quick one! Geez!
+5039|Huh? You don't have any KeroCards...? Then we can't battle...

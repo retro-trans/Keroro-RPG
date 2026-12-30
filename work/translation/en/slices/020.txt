@@ -1,0 +1,80 @@
+1600|Help? You can do that? You're amazing, Kururu!
+1601|We draw out the feelings an owner leaves in an object, and use that power in battle.
+1602|I call it the Support System. It oughta make fights a whole lot easier.
+1603|You know that {v1} we got from Oyuki?
+1604|Let's try it out with that.
+1605|Oyuki was added as a Support!
+1606|In battle, touch a panel on the lower screen to use a Support skill.
+1607|Each Support skill uses up a certain amount of battery.
+1608|You can choose which Support skills to use from the Support menu.
+1609|Roger that! Let's try it out right away, sir!
+1610|Hey, you! What do you think you're doing there?!
+1611|By the way, Captain, I've been looking over that map we got from the Demon King...
+1612|Ah! That's...
+1613|So close! Too bad, Sergeant! They got away from you.
+1614|Were we a step too late?
+1615|Hmm... That monster must've been working for the pirates.
+1616|They were probably afraid of an attack from behind, so they let it loose in the aqueduct.
+1617|Looks like we've got some tough customers here. Ku ku kuuu...
+1618|Hm? Is that...?!
+1619|The pirates' leader is a woman...? And that bracelet!
+1620|Once the pirates have attacked, they don't come back for a while...
+1621|So we're safe for now. Thank you for guarding me, Uncle.
+1622|Gero? The job's done already? Then...
+1623|Yes! You are free to use the Captain's ship now.
+1624|Gerooo! Now we can go on with our search for the legendary gear!
+1625|You may use the ship, but that doesn't mean the debt has been wiped out.
+1626|I'll only wait a while longer for the payments. Please tell the Captain that.
+1627|...Or should I say, a grace period?
+1628|Captain! The leader of those pirates appeared to be a woman.
+1629|And what is more... You recall who appeared in the {x03}Shinobi Village{x01}?
+1630|The pirate woman wore the very same bracelet as Lady Alea.
+1631|Lady Alea is after the legendary gear. Perhaps this pirate woman is as well...
+1632|Hmm... Alea and that pirate woman might be connected.
+1633|Well, for now, let's go and give the Captain his ship back, sir!
+1634|I bet the Captain will be super happy!
+1635|Wow, this mermaid's blessing is handy! I really can breathe underwater!
+1636|We only give our blessing to special people. After all, you saved us.
+1637|And I'm so sorry I mistook you for that pirate woman's crew.
+1638|It isn't much of an apology, but please take this.
+1639|Momoel was added as a Support!
+1640|As long as the misunderstanding's cleared up, it's all right.
+1641|You see, a pirate woman turned up recently, and she keeps attacking our town.
+1642|I was singing to keep their ship from coming near, but...
+1643|In all that commotion, they finally stole the Sacred Treasure they were after...
+1644|The legendary gun, handed down among us mermaids.
+1645|The legendary gun!
+1646|This pirate woman... Did she by any chance wear a bracelet like this?
+1647|Yes! Yes, she did! She was wearing that very bracelet!
+1648|Looks like we've stumbled onto both a piece of legendary gear and the pirate woman.
+1649|You know, she looks just like the Momocchi from our world!
+1650|And this Momocchi has a tail, just like me!
+1651|Oh, you're right! We match! Tails! ♪ Tails! ♪ We've both got tails! ♪
+1652|As one would expect of Lady Momoka's double, she gets on well with Sir Tamama.
+1653|Taaails... Taaaaails... Aaaaails...
+1654|Sergeant, are you all right?! She's stealing your soul!
+1655|......Huh? Th-That was a close one, sir!
+1656|F-For a second there, I saw a Gunpla factory before my eyes!
+1657|I'm glad it wasn't a field of flowers on the other side.
+1658|But how did you and those pirates get to this town?
+1659|No one but mermaids should be able to enter this cove.
+1660|Maybe the pirates are getting in through the cave we washed up in, too.
+1661|Outsiders can come in here as they please...? Then our peaceful days are...
+1662|Private Tamama! The Keroro Platoon's going to lend Miss Momoel a hand!
+1663|That's my Mr. Sergeant! We'll protect all the mermaids!
+1664|Do you mean it?! Oh, please do!
+1665|Then it's settled! Back to the cave at once, to beat those pirates, sir!
+1666|We did it! We're finally above ground!
+1667|So we get to see the sun at last? I'm totally worn out, sir...
+1668|We do need to resupply soon.
+1669|Thought you'd say that, so I looked into it. There's a town to the north.
+1670|We have to walk MORE? Aaargh, what a drag...
+1671|Just a little further, Mr. Sergeant! You can do it!
+1672|When are we gonna get there? I don't wanna take another step...
+1673|I'm all tired out, too...
+1674|Pathetic! Whining over a little walk like this! It's because you slack off training...
+1675|...and do nothing but goof around! That's why, when it really matters, you...
+1676|I don't wanna hear a lecture... My ears are closed for the day, sir...
+1677|Oh, Uncle! Is something the matter?
+1678|Gero... It's another Miss Mois lookalike!
+1679|In truth, we have walked too far, and I doubt we can reach the nearest town.

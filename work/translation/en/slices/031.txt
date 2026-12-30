@@ -1,0 +1,80 @@
+2480|First, let's head for {x03}Royal City{x01}.
+2481|It seems there's some sort of reading from {x03}Royal City{x01}...
+2482|...so let's head for {x03}Royal City{x01}.
+2483|Good grief. Princess Summer never changes, does she?
+2484|Now, Sergeant...
+2485|I hear the legendary gear has been handed down in the {x03}Town of Learning{x01}...
+2486|...so let's head there first.
+2487|I hear the {x03}Town of Learning{x01} is northwest of {x03}Royal City{x01}.
+2488|I hear the legendary gear has been handed down in the {x03}Town of Learning{x01}...
+2489|If Moanne hadn't happened to pass by...
+2490|...I dread to think what would have become of you.
+2491|Now, first let's go north of {x03}Royal City{x01}, to the {x03}Elven Forest{x01}.
+2492|The {x03}Town of Learning{x01} can wait till after that!
+2493|Well then, do your best, Sergeant!
+2494|First, let's go north of {x03}Royal City{x01}, to the {x03}Elven Forest{x01}.
+2495|It looks like you've made it into the forest safely.
+2496|Now, the way is open, so let's press on.
+2497|You have to rack your brains? It sounds as if there are some tricky questions ahead.
+2498|This is your chance to show off how clever you are, Sergeant!!
+2499|Come, let's go and ask the elves some questions.
+2500|Let's go and ask the elves some questions.
+2501|Hmm... Telling lies from the truth looks like awfully hard work.
+2502|Now, Sergeant, think it over carefully before you go on.
+2503|I'm sure you can find the right path, Sergeant.
+2504|Sergeant, think it over carefully before you go on.
+2505|Come, Sergeant! Let's keep this up and forge right ahead.
+2506|Oh? Three exits this time? I don't think you'll get through on luck alone.
+2507|But you'll be just fine, won't you, Sergeant?
+2508|Then let's go and hear what the elves have to say.
+2509|Let's go and hear what the elves have to say.
+2510|I'm beginning to lose track of what's true and what isn't.
+2511|But you have plenty of time, so think it over carefully and find your answer.
+2512|This looks like the last one. Let's brace ourselves and go!
+2513|By now you must be an old hand at this, right?
+2514|Come, let's find the right exit.
+2515|Have you figured out who's lying?
+2516|I haven't the faintest idea, so I can't help you!
+2517|Hm? That's nothing to announce so proudly?
+2518|Oh, please don't be so cold!
+2519|But you've all made it this far, Sergeant, so this must be a breeze for you.
+2520|Do pardon me!
+2521|You've all made it this far, Sergeant, so this must be a breeze for you.
+2522|Well then, do your best.
+2523|You're here at last! You must be tired after such a long journey.
+2524|First, let's go around and ask the elves about the Sacred Bird.
+2525|I'm so glad you were given permission.
+2526|Then next, let's go to the {x03}Valley of Wind{x01}, north of here.
+2527|It seems there's a trial, so do check how many items you have left.
+2528|Then let's be off!
+2529|Next, let's go to the {x03}Valley of Wind{x01}, north of here.
+2530|"If you die, I'll bury your bones!" Goodness, what sort of trial could it be?
+2531|But whatever the trial is, I'm sure that all of you, Sergeant...
+2532|...can overcome it. Go in there with confidence!
+2533|Then first, let's go deeper into the {x03}Valley of Wind{x01}.
+2534|First, let's go deeper into the {x03}Valley of Wind{x01}.
+2535|You can call the Sacred Bird with the {v1}? How very convenient!
+2536|I'd like one of those myself.
+2537|Now you can finally get to the {x03}Town of Learning{x01}.
+2538|It seems the {x03}Town of Learning{x01} is west of the {x03}Valley of Wind{x01}.
+2539|Now, first let's head for the {x03}Town of Learning{x01}.
+2540|You've come all this way, and now you suddenly go your separate ways?
+2541|Whatever happened? I like a sudden twist, but this is TOO sudden.
+2542|I believed the bond between you all, Sergeant...
+2543|...wasn't as fragile as that... What a shame.
+2544|But it seems you're still going to look for the legendary gear...
+2545|...so first, let's ask the townspeople in the {x03}Town of Learning{x01}.
+2546|However it came about, I'm glad your friend is back, Sergeant.
+2547|Now let's look for the others. I'm sure they're somewhere in the {x03}Town of Learning{x01}.
+2548|Let's look for the others. I'm sure they're somewhere in the {x03}Town of Learning{x01}.
+2549|Honestly, this is no time to be squabbling among yourselves...
+2550|As Princess Summer says, let's head for the {x03}Ruins of the Gods{x01} first.
+2551|It seems the {x03}Ruins of the Gods{x01} are northeast of the {x03}Town of Learning{x01}.
+2552|I'm worried about what those three are up to as well, so let's hurry.
+2553|A clash of two hearts! A one-on-one battle! Now that's what I call passion!
+2554|Now that your friend has come back to you, let's look for the others.
+2555|I'm sure they're somewhere in the {x03}Town of Learning{x01}.
+2556|Your friend has come back to you, so let's look for the others.
+2557|I'm so glad your friend came back to you, Sergeant.
+2558|Now let's go and find the others. I'm sure they're somewhere in the {x03}Town of Learning{x01}.
+2559|Let's go and find the others. I'm sure they're somewhere in the {x03}Town of Learning{x01}.

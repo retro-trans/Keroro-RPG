@@ -1,0 +1,299 @@
+[
+ {
+  "jp": "ケロロ",
+  "en": "Keroro",
+  "nickname": "Sergeant (軍曹), Uncle/Mister (おじさま, from Mois)",
+  "gender": "male",
+  "position": "Leader, sword",
+  "voice": "Pompous, silly, cowardly, lovable. \"de arimasu\" -> occasional crisp soldier phrasing (\"sir!\", \"it is!\", \"Affirmative!\"). Laughs \"Gero gero\". Calls himself \"I\" / \"yours truly\" (我輩).",
+  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters"
+ },
+ {
+  "jp": "タママ",
+  "en": "Tamama",
+  "nickname": "Private Tamama, Tama-chan, \"Tama\" (タマ公)",
+  "gender": "male",
+  "position": "Private 2nd class, fists",
+  "voice": "Cute, childish, \"-desu\" sweetness; adores Keroro (\"Mr. Sergeant\" 軍曹さん); switches to violent jealousy. Laughs \"Tama tama\".",
+  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters"
+ },
+ {
+  "jp": "ギロロ",
+  "en": "Giroro",
+  "nickname": "Corporal (伍長), Red",
+  "gender": "male",
+  "position": "Corporal, guns",
+  "voice": "Gruff hard-boiled soldier, short sentences, short fuse, sweet on Natsumi. Laughs \"Giro giro\".",
+  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters"
+ },
+ {
+  "jp": "クルル",
+  "en": "Kururu",
+  "nickname": "Sergeant Major (曹長)",
+  "gender": "male",
+  "position": "Sergeant Major, ROM discs",
+  "voice": "Sly, lazy, sarcastic drawl; \"Ku ku ku...\" laugh. Never excited.",
+  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters"
+ },
+ {
+  "jp": "ドロロ",
+  "en": "Dororo",
+  "nickname": "Lance Corporal (兵長)",
+  "gender": "male",
+  "position": "Lance corporal, ninja knives",
+  "voice": "Formal samurai/ninja speech (\"de gozaru\" -> \"I am\", \"indeed\", mild archaism, no thee/thou). Gets forgotten; trauma mode.",
+  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters"
+ },
+ {
+  "jp": "モア",
+  "en": "Mois",
+  "nickname": "Angol Mois",
+  "gender": "female",
+  "position": "Supports the platoon from the real world",
+  "voice": "Polite schoolgirl. Verbal tic \"っていうか + 四字熟語\" -> \"Or should I say, <pithy phrase>?\". Calls Keroro \"Uncle\" (おじさま).",
+  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters"
+ },
+ {
+  "jp": "もあ乃",
+  "en": "Moano",
+  "nickname": "",
+  "gender": "female",
+  "position": "Mois of the warrior land",
+  "voice": "As Mois.",
+  "source": "game"
+ },
+ {
+  "jp": "モアーナ",
+  "en": "Moana",
+  "nickname": "",
+  "gender": "female",
+  "position": "Mois of the pirate land",
+  "voice": "As Mois.",
+  "source": "game"
+ },
+ {
+  "jp": "モアンヌ",
+  "en": "Moanne",
+  "nickname": "",
+  "gender": "female",
+  "position": "Mois of the knight land",
+  "voice": "As Mois.",
+  "source": "game"
+ },
+ {
+  "jp": "夏美",
+  "en": "Natsumi",
+  "nickname": "Natsumi Hinata",
+  "gender": "female",
+  "position": "Human girl",
+  "voice": "Bossy, blunt. \"Stupid frog!\" (ボケガエル).",
+  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters"
+ },
+ {
+  "jp": "冬樹",
+  "en": "Fuyuki",
+  "nickname": "Fuyuki Hinata",
+  "gender": "male",
+  "position": "Human boy",
+  "voice": "Gentle. Calls Keroro \"Sergeant\".",
+  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters"
+ },
+ {
+  "jp": "アレア",
+  "en": "Alea",
+  "nickname": "",
+  "gender": "female",
+  "position": "Demon King general (alea = dice games)",
+  "voice": "Elegant ojou-sama: \"My, my\", \"I shall\".",
+  "source": "game"
+ },
+ {
+  "jp": "イリンクス",
+  "en": "Ilinx",
+  "nickname": "",
+  "gender": "female",
+  "position": "Demon King general (ilinx = vertigo games)",
+  "voice": "Fiery, cocky, rough big-sister speech.",
+  "source": "game"
+ },
+ {
+  "jp": "ミミクリ",
+  "en": "Mimicry",
+  "nickname": "",
+  "gender": "female (card text: youngest of three sisters; says \"boku\")",
+  "position": "Demon King general (mimicry = role play)",
+  "voice": "Playful bratty kid, sing-song.",
+  "source": "game"
+ },
+ {
+  "jp": "魔王アゴン",
+  "en": "King Agon",
+  "nickname": "Agon",
+  "gender": "unknown; \"he\"/title as Demon King",
+  "position": "Demon King (agon = competition)",
+  "voice": "Grandiose.",
+  "source": "game"
+ },
+ {
+  "jp": "魔王ゲムム",
+  "en": "King Gemumu",
+  "nickname": "Gemumu",
+  "gender": "male",
+  "position": "Demon King, Keronian",
+  "voice": "Cold, grand; \"I\", \"fools\" (我/キサマ).",
+  "source": "game"
+ },
+ {
+  "jp": "お雪",
+  "en": "Oyuki",
+  "nickname": "",
+  "gender": "female",
+  "position": "Shinobi Village kunoichi (Koyuki counterpart)",
+  "voice": "Bright, sincere.",
+  "source": "game"
+ },
+ {
+  "jp": "参之丞",
+  "en": "Sannojo",
+  "nickname": "",
+  "gender": "male",
+  "position": "Young lord of the warrior land",
+  "voice": "Easy-going, then dignified.",
+  "source": "game"
+ },
+ {
+  "jp": "山神",
+  "en": "Mountain God",
+  "nickname": "Kawazuhiko (カワヅヒコ)",
+  "gender": "male",
+  "position": "God of the mountain",
+  "voice": "Crusty old man (わし, じゃ), comic arrogance.",
+  "source": "game"
+ },
+ {
+  "jp": "Ｃ･フロッグ",
+  "en": "Capt. Frog",
+  "nickname": "Captain Frog, Captain",
+  "gender": "male",
+  "position": "Pirate captain",
+  "voice": "Brash sailor, \"ya\", swagger.",
+  "source": "game"
+ },
+ {
+  "jp": "ヴィンター",
+  "en": "Vinter",
+  "nickname": "",
+  "gender": "male",
+  "position": "Boy who loves the occult (Fuyuki counterpart)",
+  "voice": "Curious, excited, kind.",
+  "source": "game"
+ },
+ {
+  "jp": "モモエル",
+  "en": "Momoel",
+  "nickname": "",
+  "gender": "female",
+  "position": "Mermaid princess (Momoka counterpart)",
+  "voice": "Split personality: shy polite / foul-mouthed delinquent. Keep both.",
+  "source": "game"
+ },
+ {
+  "jp": "サマー",
+  "en": "Summer",
+  "nickname": "",
+  "gender": "female",
+  "position": "Princess (Natsumi counterpart)",
+  "voice": "Strong, bossy, warm.",
+  "source": "game"
+ },
+ {
+  "jp": "レイン",
+  "en": "Rain",
+  "nickname": "",
+  "gender": "male",
+  "position": "Royal knight",
+  "voice": "Proud, cool, stiff; loyal to the princess.",
+  "source": "game"
+ },
+ {
+  "jp": "ケルロス",
+  "en": "Kerulos",
+  "nickname": "",
+  "gender": "male",
+  "position": "Knight captain",
+  "voice": "Archaic, solemn \"I\" (我).",
+  "source": "game"
+ },
+ {
+  "jp": "ダソヌマソ",
+  "en": "Dasonu Maso",
+  "nickname": "",
+  "gender": "male",
+  "position": "Balloon mini-game host",
+  "voice": "Disco MC, hair puns, \"Miaow-so!\"",
+  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters"
+ },
+ {
+  "jp": "556",
+  "en": "556",
+  "nickname": "Kogoro",
+  "gender": "male",
+  "position": "Space detective",
+  "voice": "Loud hot-blooded hero.",
+  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters"
+ },
+ {
+  "jp": "ラビィ",
+  "en": "Lavie",
+  "nickname": "",
+  "gender": "female",
+  "position": "556's little sister",
+  "voice": "Always apologising: \"I'm so sorry! I'm so sorry!\"",
+  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters"
+ },
+ {
+  "jp": "ガルル",
+  "en": "Garuru",
+  "nickname": "",
+  "gender": "male",
+  "position": "Giroro's elder brother, sniper",
+  "voice": "Calm soldier.",
+  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters"
+ },
+ {
+  "jp": "プルル",
+  "en": "Pururu",
+  "nickname": "",
+  "gender": "female",
+  "position": "Nurse, childhood friend",
+  "voice": "Friendly big sister.",
+  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters"
+ },
+ {
+  "jp": "アリサ",
+  "en": "Alisa",
+  "nickname": "Alisa Southerncross",
+  "gender": "female",
+  "position": "Dark-race hunter",
+  "voice": "Flat, quiet.",
+  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters"
+ },
+ {
+  "jp": "ネブラ",
+  "en": "Nebula",
+  "nickname": "",
+  "gender": "male",
+  "position": "Alisa's father (hair band)",
+  "voice": "Fatherly, grave.",
+  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters"
+ },
+ {
+  "jp": "ケロル・カペル",
+  "en": "Kerol Kapel",
+  "nickname": "",
+  "gender": "unknown",
+  "position": "Cameo (Tales of Vesperia Karol)",
+  "voice": "Boyish.",
+  "source": "game"
+ }
+]

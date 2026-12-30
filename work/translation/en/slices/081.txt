@@ -1,0 +1,80 @@
+6480|You don't haaave 'em... Go awaaay...
+6481|Stiiingy... I'm done with youuu... I haaate youuu...
+6482|I'm done with youuu... I haaate youuu...
+6483|You're a niiice one... You're my best frieeend...
+6484|Welcome! Must've been rough out there, eh? It's 50 gold a night.
+6485|Did you get a good rest? Then you'll have no trouble crossing the desert.
+6486|Looks like you're short on gold. Sorry, but I can't let you stay.
+6487|Oh? You sure? Well, come again.
+6488|Are you stuck here too, with this awful sandstorm?
+6489|Seriously, I wish that sandstorm would give it a rest already.
+6490|I'm so glad the sandstorm let up. Now I can get back to my travels.
+6491|Grrr... Woof! Woof!
+6492|I'm amazed you folks made it across that desert with those scrawny little bodies.
+6493|Riiight! We must've been fated to meet here!
+6494|I'm giving you folks this!
+6495|Here, I'll throw in the ingredients too, so you can eat it right away.
+6496|One bite of this dish, and even the weakest weakling...
+6497|...will perk right up in one shot! .........Probably.
+6498|Gahahahaha! Don't sweat the small stuff!
+6499|You'll find out when you eat it! See ya!
+6500|Skinny as ever, huh? Been eating your Mystery Hotpot?
+6501|Got {v1} x6? I'll give you 800 gold for the lot.
+6502|6 Rusty Axes
+6503|6 Dirty Bandanas
+6504|South of this town is where the radar picked up the legendary gear.
+6505|Gero, now this is one mighty fine town, sir.
+6506|There's a great big castle, too!
+6507|We might hear some rumors about that trio here.
+6508|Before we head for the legendary gear, let us gather information here.
+6509|Oh...? Well, if it isn't you lot. What're you doing in a place like this?
+6510|Oh! If it is not the Mountain God!
+6511|We're still on our journey, looking for more legendary gear, sir!
+6512|Hoh... Sounds like you lot have been having a hard time of it, too.
+6513|Then I'll give you this. It ought to be of some help.
+6514|Received {v1} from the Mountain God!
+6515|The Mountain God's Support has been added!
+6516|What about you, Mr. Mountain God? What are you doing in a place like this?
+6517|I'd been holed up on my mountain far too long, you see.
+6518|So I set out on a journey to learn about the world below.
+6519|It does a body good to get out now and then. I believe I'll travel a while longer.
+6520|You lot take care of yourselves.
+6521|Hey there, Sannojo! What's the deal? Draggin' a bunch of weirdos around with ya!
+6522|Ahaha, "weirdos" is a bit harsh. They're my new friends.
+6523|No kiddin'? Well, any pal of Sannojo's is a pal of mine!
+6524|Yo, weirdos! Nice to meet ya!
+6525|Well, here's my house. Come on in, make yourselves at home.
+6526|Sannojo, this is where we say goodbye, sir.
+6527|Sir Sannojo, will you go on living as a townsman for a while yet?
+6528|No, I've made up my mind. I'll take over the family line, tomorrow if I can.
+6529|As of today, it's goodbye to Sannojo the carefree artist.
+6530|Now that I know my old man... no, that my father doesn't have long to live...
+6531|There's a mountain of things that I must do.
+6532|Your old man doesn't have long? Hey, hey, don't go jinxing the guy.
+6533|Huh? But, Kururu, you're the one who said Father was ill...
+6534|Ill? I never said anything like that.
+6535|What I said was, there's no telling how long he's got to live.
+6536|How long somebody's gonna live... Nobody can tell you a thing like that, right?
+6537|Relax. Knowing that old man, he'll be fit as a fiddle at his great-grandkid's wedding.
+6538|............ Heh... Heh heh heh!
+6539|Ahahahaha! That's practically cheating! You got me good!
+6540|Ku ku kuuu... Sannojo, that's payback for our dice match.
+6541|Give up and hurry up and take over already.
+6542|Being lord of a castle's just like dice, too. No telling which way it'll roll.
+6543|You won't get to be carefree anymore, though. Ku ku kuuu...
+6544|Heh heh heh... Thank you, everyone. I'll be praying for your safe journey.
+6545|Take this. Think of it as a good luck charm.
+6546|Received {v1} from Sannojo!
+6547|Sannojo's Support has been added!
+6548|I'm going to make this an even better town than it is now. Much better.
+6549|So come and see how it's doing anytime. Well, this is where I leave you.
+6550|I'm sure Sannojo will make a great lord!
+6551|Yeah... I think so too.
+6552|All right, enough with the tearjerker. On to the next one.
+6553|The next radar reading is... Right here.
+6554|Geroo! That's smack in the middle of the ocean! We'll be relying on the Captain, sir.
+6555|Well then, off to sea for the next legendary gear! Keroro Platoon, move ooout!
+6556|Hey, welcome! This is {x03}Castle Town{x01}.
+6557|I am on patrol. I must ask you not to get in my way.
+6558|They say the most important person of all lives over there!
+6559|I wonder what kind of place an important person lives in...

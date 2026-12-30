@@ -1,0 +1,80 @@
+5520|Sergeant Major Kururuuuuu!!
+5521|Who will be left standing? Kururu, or the opponent?! Which will it be?!
+5522|Sergeant Major Kururu clears Round 1! But there's still a long, long way to go!
+5523|Sergeant Major Kururu clears Round 2! This is where it starts to get tough!
+5524|Whoooooa! Sergeant Major Kururu clears Round 3!
+5525|Sergeant Major Kururu clears Round 4!
+5526|Sergeant Major Kururu has conquered Rank 1!
+5527|Kururu's prize is... {v1}!
+5528|Kururu's prize is... 2,000 gold!
+5529|Sergeant Major Kururu has conquered Rank 2!
+5530|Kururu's prize is... 5,000 gold!
+5531|Sergeant Major Kururu has conquered Rank 3!
+5532|Kururu's prize is... 8,000 gold!
+5533|Sergeant Major Kururu has conquered Rank 4!
+5534|Kururu's prize is... 12,000 gold!
+5535|Sergeant Major Kururu has conquered Rank 5!
+5536|Kururu's prize is... 20,000 gold!
+5537|Sergeant Major Kururu has conquered the Extra Rank!
+5538|Kururu's prize is... 3 {v1}!
+5539|Kururu's prize is... 50,000 gold!
+5540|Lance Corporal Dororooooo!!
+5541|Who will be left standing? Dororo, or the opponent?! Which will it be?!
+5542|Lance Corporal Dororo clears Round 1! But there's still a long, long way to go!
+5543|Lance Corporal Dororo clears Round 2! This is where it starts to get tough!
+5544|Whoooooa! Lance Corporal Dororo clears Round 3!
+5545|Lance Corporal Dororo clears Round 4!
+5546|Lance Corporal Dororo has conquered Rank 1!
+5547|Dororo's prize is... {v1}!
+5548|Dororo's prize is... 2,000 gold!
+5549|Lance Corporal Dororo has conquered Rank 2!
+5550|Dororo's prize is... 5,000 gold!
+5551|Lance Corporal Dororo has conquered Rank 3!
+5552|Dororo's prize is... 8,000 gold!
+5553|Lance Corporal Dororo has conquered Rank 4!
+5554|Dororo's prize is... 12,000 gold!
+5555|Lance Corporal Dororo has conquered Rank 5!
+5556|Dororo's prize is... 20,000 gold!
+5557|Lance Corporal Dororo has conquered the Extra Rank!
+5558|Dororo's prize is... 3 {v1}!
+5559|Dororo's prize is... 50,000 gold!
+5560|So this is {x03}Royal City{x01}? Wow, it really is a big town!
+5561|Gero? What's this notice board for?
+5562|Th-This is Natsumi...! What's a portrait of Natsumi doing on a notice board?!
+5563|There's something written on it, sir.
+5564|Let us see... "Our kingdom's Princess Summer is currently missing."
+5565|"Whoever discovers her whereabouts shall be paid a reward of 1,000,000 gold."
+5566|Natsumi is missing?! We can't just stand around here!
+5567|No, no, this isn't Miss Natsumi. It's talking about this country's princess.
+5568|B-But... with a face like that, I can't believe she's a total stranger...
+5569|To let the princess be taken while I was away... How could I, of all people, let this happen?!
+5570|They must be the ones who kidnapped her. I'm sure of it!
+5571|What? The princess was kidnapped?
+5572|Rain, calm yourself.
+5573|I'm perfectly calm without you telling me, Kel.
+5574|Wow! That boy's sword just talked!
+5575|Excuse me... From the sound of it, would you happen to know the princess, sir?
+5576|Hmph... And what if I do?
+5577|I have no time to stand here talking to you right now.
+5578|First, we should hear the full story at the knights' guard post.
+5579|You're right, Kel. Come on, let's go.
+5580|Well, isn't he full of himself. What a creep.
+5581|He seems to know something about the kidnapping. The princess and Natsumi...
+5582|I can't believe they're just strangers. Keroro, we're going after him!
+5583|Tama? What's that...? There's a weird machine sitting there.
+5584|Gero? So there is. Let's go and have a little look, sir!
+5585|What in the world is this thing?
+5586|Do you play KeroCard battle, too?
+5587|KeroCard battle? What in the world is...
+5588|Huh? Don't tell me you've never heard of KeroCard battle?
+5589|It's a battle you fight with cards called KeroCards. You can buy them from that machine there.
+5590|Looks like it's your first time, so here, you can have these.
+5591|If you're interested, just ask. I'll teach you all about it!
+5592|"Our kingdom's Princess Summer is currently missing."
+5593|"Whoever discovers her whereabouts shall be paid a reward of 1,000,000 gold."
+5594|"Princess Summer has been found in {x03}Roughneck Town{x01}. The reward has already been paid."
+5595|Now then, the {x03}Town of Learning{x01}... What are we going to do?
+5596|Gero? What do you mean, what are we going to do?
+5597|Well, you see, the {x03}Town of Learning{x01} is surrounded by sheer cliffs.
+5598|It's not the kind of place you can just stroll up to.
+5599|S-So you left the castle without any plan at all...?

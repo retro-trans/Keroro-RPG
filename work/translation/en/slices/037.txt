@@ -1,0 +1,80 @@
+2960|H-Hey...! Dororo, who said you could decide that on your own?!
+2961|Huh? But you're all in a hurry too, aren't you, Dororo?
+2962|We can spare a little time. It is quite all right.
+2963|More importantly, what is it that we should fetch?
+2964|Um, 10 {v1} and 6 {v2}.
+2965|That's 9 {v1} and 3 {v2}.
+2966|That's a whole lot of stuff. This is gonna take a while, y'know?
+2967|But it'll make for good combat training. Let's use this chance to hone our skills.
+2968|I wanna go on a rampage, too! It's been ages!
+2969|Whoa... You're all raring to go, huh...? Then I guess there's no helping it.
+2970|I'll do it too, sir!
+2971|Then we shall be on our way, Lady Oyuki.
+2972|It's an awful lot, so I know it won't be easy... But I'm counting on you!
+2973|Wow...! You got them for me! Thank you!
+2974|10 {v1} and 6 {v2}...
+2975|9 {v1} and 3 {v2}...
+2976|You handed all of the items over to Oyuki!
+2977|With this much, I think we'll manage!
+2978|I am glad to hear it. Then we shall take our leave.
+2979|Ah! Wait!
+2980|Um, here... It isn't much, but will you take this?
+2981|This is... Lady Oyuki, I could not possibly accept it.
+2982|I did not gather those things in order to be paid.
+2983|But everybody said they wanted to thank you all, Dororo...
+2984|...and they each chipped in a little. So won't you please take it?
+2985|Is that so? Even so, the thought alone is more than enough.
+2986|I would like you to use that money for the good of this village.
+2987|Please tell everyone I said so.
+2988|Dororo... Okay. I'll tell them.
+2989|Then we shall take our leave. Take care, Lady Oyuki.
+2990|I will! You too, Dororo!
+2991|Oh? I haven't seen you around here before. How did you get into this village...?
+2992|You don't look like you know anybody here...
+2993|Huh? You came with Moano?
+2994|I see. So that's how you got in.
+2995|What do I mean by that?
+2996|Hee hee. You see, this village is under the Mountain God's protection.
+2997|Because of that protection, you can't get into the village without this talisman.
+2998|But if you come in just once with someone who has a talisman...
+2999|...then you're free to come and go as you please.
+3000|That's why it's so rare for anyone to come from outside. You surprised me.
+3001|Still, I wonder why Moano would bring you here.
+3002|What? But that means you're the ones who saved Moano!
+3003|Well, if that's how it is, you should've said so sooner!
+3004|Welcome to {x03}Shirayuki Village{x01}. We owe you one!
+3005|And thank you for saving her.
+3006|If you like, please take this.
+3007|I don't need it, and I want to thank you for saving Moano.
+3008|Welcome to {x03}Shirayuki Village{x01}! Take it easy while you're here!!
+3009|Welcome to {x03}Shirayuki Village{x01}.
+3010|The village is a complete mess right now, but... take it easy while you're here.
+3011|...Wait, huh...? Oyuki...? What are you doing here...?
+3012|Oh... Well, you see... Um...
+3013|Bah, what do the little details matter?
+3014|And you are...?
+3015|Um... You see, this is... the Mountain God who used to protect our village.
+3016|Huh...? The Mountain God...? Then it's this guy's fault that everything's...
+3017|Ah... Um, listen! There's a good reason for all of this...
+3018|......Time to go. We're in a hurry, aren't we?
+3019|Why would the Mountain God take away his protection...? And Oyuki, too...
+3020|The village is a wreck, but take it easy while you're here.
+3021|Welcome to {x03}Shirayuki Village{x01}.
+3022|It may look like this now, but we'll do our best to rebuild it.
+3023|Welcome to {x03}Shirayuki Village{x01}! Take it easy while you're here!!
+3024|Who're you, mister? The shrine? It's just up ahead!
+3025|I wonder where Oyuki went...
+3026|Why's the village such a mess? Did something happen...?
+3027|They say the Mountain God's gonna help us!
+3028|That kid doesn't look like a god, but he really is one! Isn't that awesome?!
+3029|Look, look! Isn't the village super pretty now? I helped, too!
+3030|I've not seen your faces before.
+3031|My word... You've come from outside?
+3032|You saved young Moano...? Well, that explains it.
+3033|But even if you did save Moano, don't you dare get in the way of the festival.
+3034|Even if you did save Moano, don't you dare get in the way of the festival.
+3035|It may be for our protection, but I hate to send off a girl so young...
+3036|I never dreamed that it would come to this...
+3037|The Mountain God himself is lending us a hand... Oh, bless him, bless him...!
+3038|I did wonder what would become of us, but I'm glad the village is whole again.
+3039|You came! Oh, I know! Please use this, if you like!

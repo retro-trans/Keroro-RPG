@@ -1,0 +1,80 @@
+5200|What, changed your mind?
+5201|Well then, there's a little something I'd like to ask of you.
+5202|Will you hear me out?
+5203|Truth is, my sales have been slipping lately...
+5204|That girl's shop, the one across the way? It's stolen every last one of my customers.
+5205|Could you go scout it out for me, and see what it's got that mine hasn't?
+5206|I'll make it worth your while, of course. I'm counting on you.
+5207|Go and scout out that girl's shop across the way. I'm counting on you.
+5208|Well? How was that girl's shop?
+5209|Huh? The service was really polite? What about the prices and the quality...?
+5210|I see, I see... That's a big help. Thanks.
+5211|Oh, that's right. Here's what I promised you. Take it.
+5212|I'd better work hard so I don't lose out to that girl's shop.
+5213|...Oh, it's you lot! Thanks to you...
+5214|...my sales are going up, bit by bit. I'm grateful.
+5215|...Oh, it's you lot! How have you been lately?
+5216|I see... It must be tough, but you hang in there.
+5217|Welcome! My wares are the finest under heaven!
+5218|Hey there, mister! How about buying some flowers?
+5219|Even you must have a sweetheart or two, right?
+5220|(Natsumi...)
+5221|Come on, now! Be brave! Go for it!
+5222|N-No... I'm in a hurry right now. I'll pass.
+5223|I see... Well, maybe next time, then!
+5224|Got {v1} x4? I'll give you 4,500 gold for the lot.
+5225|Got {v1} x4? I'll buy the lot for 5,400 gold.
+5226|4 Luxury Pelts
+5227|4 Super Alloys
+5228|Got 4,500 gold!
+5229|Got 5,400 gold!
+5230|Under adjustment
+5231|Welcome to the arena!
+5232|...is what I'd like to say, but there's no tournament on right now.
+5233|So come back in a little while, okay?
+5234|Welcome to the arena! We hope you'll all take part!
+5235|......Wait, huh...? Why hasn't that guy changed his clothes?
+5236|Hey! What do you think you're doing? Go and get changed!
+5237|Mm... Blast. I was still in this attire...
+5238|Oh, come on... What are you acting all cool for? All you ever do is sleep!
+5239|Hold, hold. Do not be hasty. I shall go and change at once.
+5240|Sheesh... He's always asleep, but put him in that getup and he's suddenly all business...
+5241|Before he goes on about his "shinobi activities," I wish he'd get his act together...
+5242|Boss... I got changed... Zzz...
+5243|Right! Then let's get fired up and get to wo... Hey! Wake up!
+5244|Come to think of it... you and me are on the same level, huh, boss?
+5245|Wh-What's this, all of a sudden? Cut it out... Y-You're making me blush.
+5246|Zzz... Zzz...
+5247|...You were talking in your sleep?! No sleeping! Do your job!
+5248|Zzz...
+5249|Sheesh, not again! Hey! Wake up! No sleeping on the job!
+5250|...Yaaawn... Yes, sir...
+5251|Right now... I'm sorry to say... the arena isn't holding a tournament...
+5252|Please come back in a little while... Yaaawn... Zzz...
+5253|Zzz... Yes, sir... I'm awake... Zzz...
+5254|Zzz... Yes, sir... Boss... You're too loud... Zzz...
+5255|The arena... is having a tournament... Please take part... Zzz...
+5256|Zzz... The arena's... having a tournament... so join in, or whatever... Yaaawn...
+5257|Ohh... It has been some time. I see you have trained a great deal.
+5258|You, above all others, are worthy to be called {v1}.
+5259|Got the Code Name {v1}!
+5260|Continue to hone yourselves.
+5261|A weapon, or a Guardian...? Which one's better, I wonder...
+5262|I wanna join in, too! All right! Guess I'll go give it a shot!
+5263|............
+5264|..................
+5265|........................
+5266|....................................
+5267|...I'll give you this, so go somewhere else. Leave me alone.
+5268|Today's the day! I'm gonna wiiiiiin, no matter what!!
+5269|Judge people by their looks, and you'll get hurt. Watch yourself.
+5270|I mustn't run away. I mustn't run away. I mustn't run away. I mustn't run away.
+5271|My dad told me not to come home until I'd conquered the ranks, but...
+5272|There's no way I can do it...
+5273|I mustn't run away. I mustn't run away. I mustn't run away. I mustn't run away...
+5274|These arena fights are rather entertaining, aren't they?
+5275|...Don't talk to me, scum.
+5276|Welcome to the arena.
+5277|I'm terribly sorry. There is no tournament at the moment.
+5278|We look forward to your next visit.
+5279|Welcome to the arena. Oh? I don't believe I've seen you before.

@@ -1,0 +1,80 @@
+4560|Wooow...! It's so big! The sea is so, so big!
+4561|That's so cool! I wanna take the helm, too!
+4562|Wooow...! I can't see my town at all!
+4563|Are you travelers too? Hee hee, so are we.
+4564|Are you on a trip too? I'm traveling with my girlfriend.
+4565|That couple over there... I'm so jealous... I want a girlfriend too...
+4566|Uncle, do you know how to make sandwiches?
+4567|The other day, someone I do business with gave me a recipe.
+4568|It was so good that I'm going to teach it to you, too, Uncle!
+4569|A recipe on its own isn't much, is it? So here, take this too!
+4570|Just bread and eggs, and you're done. Isn't it nice how simple it is?
+4571|...Or should I say, easy as pie?
+4572|When you get to the {x03}Town of Joy{x01}, please tell the Captain I'll wait for his repayment.
+4573|Everyone, you're just the people I wanted to see! ...Or should I say, perfect timing?
+4574|Miss Moana, is there something you need from us, sir?
+4575|Yes! There's something I'd like you to help me with, Uncle.
+4576|I'd like you to take this package to the bartender at the tavern in the {x03}Town of Joy{x01}.
+4577|I can't leave the ship right now because of work...
+4578|Of course we don't mind, sir.
+4579|If it's a favor for you, Miss Moana, we'll gladly help out, sir!
+4580|Thank you, Uncle! Then it's all in your hands!
+4581|Uncle, please take the package to the bartender at the tavern in the {x03}Town of Joy{x01}.
+4582|Uncle, how's it going with that package?
+4583|Looks like it got there safely. Thank you so much!
+4584|Uncle, it isn't much, but please take this.
+4585|...Or should I say, payment on delivery?
+4586|Got 2,000 gold!
+4587|Uncle, if anything else comes up, I'll be counting on you.
+4588|Good day, everyone.
+4589|You can walk around as you like, as long as you're on the ship.
+4590|We may be a merchant ship, but we've still got to take good care of the cannons.
+4591|Do you know about {x06}Formation{x01}?
+4592|If you set a Formation in the Strategy menu...
+4593|...you can decide where characters stand when a battle starts.
+4594|Characters set to fight on Auto will try as best they can...
+4595|...to keep to that Formation while they fight.
+4596|Welcome!
+4597|Every man's dream, right here... Care to buy one?
+4598|Moana brought these in herself. Take a good, long look!
+4599|Yay! Yay! It's a ship!
+4600|I'm sorry my child's making such a racket.
+4601|Are you off shopping too?
+4602|We're on our way to visit a few different towns and do some shopping.
+4603|She even runs the ship as a regular passenger service...
+4604|Moana has a truly generous heart.
+4605|Yo. You off to do business somewhere, too?
+4606|Hey, hey, don't be so cold. It's not like we're business rivals...
+4607|Urp... I've got a big business meeting coming up, and... Ugh...
+4608|Mister, why are you green? You're weeeird!
+4609|Mister, why do you have a tail? You're weeeird!
+4610|Eek...! Wh-What...? Mister, your face is scary...
+4611|You smell like curry...
+4612|I thought someone just spoke to me... Maybe I imagined it?
+4613|Ugh... Aren't we there yet...? This is why I hate traveling by ship...
+4614|Honestly... That husband of mine is such a slob...
+4615|Hey there. Are you all doing any {x06}Cooking{x01}?
+4616|Cooking is good. Cooking nourishes the heart and the belly.
+4617|It's the highest achievement of the culture mankind created. Don't you think so?
+4618|...So that being said, let me teach you all about Cooking.
+4619|Listen up. Dishes come in three main types.
+4620|Each type has its own main effect.
+4621|For example, main dishes can restore HP...
+4622|...or raise your stats for a set number of battles.
+4623|Desserts can do things like fill the BR Gauge...
+4624|...and curries can make a character's stats...
+4625|...grow permanently.
+4626|So from now on, cook, cook, and cook some more...
+4627|...and let's fill the world with happiness! Good luck, comrade!
+4628|What's this? You lost? This is a dead end.
+4629|Hm? If you're after Big Sis Moana, she's in the {x03}City of Water{x01}.
+4630|Hm? If you're after Big Sis Moana, she's in the captain's cabin.
+4631|It's 50 gold a night. Would you like to stay?
+4632|The ship was rocking something awful last night. Were you all right?
+4633|Huh? You didn't notice? You must've been exhausted...
+4634|But you're looking good now. Off you go, then!
+4635|I can't let you stay for free, sorry.
+4636|Oh my. Well, do come again.
+4637|Wow! What a beautiful city!
+4638|This is the {x03}City of Water{x01}. It's a really lovely place.
+4639|There are canals running all over, so it's very handy for sea merchants.

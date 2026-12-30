@@ -1,0 +1,80 @@
+240|Hmm... Then I suppose I'll tag along. It's been a good while since I came down the mountain.
+241|No use hanging around up here now that the protection's gone, anyhow.
+242|Gero? What is this place? It's awfully gloomy, sir.
+243|This is the {x03}Eternal Valley{x01}. It's dark here even at noon.
+244|That keeps people away, so it's a perfect place for ninja to live.
+245|Please use this to light the way.
+246|Received the {v1}!
+247|{x03}Shinobi Village{x01} lies beyond this valley. Let's hurry on!
+248|...L ...t's ... st ...rt ... a ... g ...ild ......... ACHOO!
+249|Gero? I thought I heard a sneeze from somewhere just now...
+250|Let's check whether anyone's here, sir.
+251|... Th ...re's ... str ...wb ...rry ... c ...ke ...... b ...t ...
+252|Tama? Strawberry cake?! Wh-Where is it?
+253|I'm gonna search this room!
+254|M ......... st ...r .................. p ...p ...l ......
+255|......Is somebody there?
+256|......I don't sense anyone. Where did that voice come from...?
+257|I'd better search every corner of this room, just in case.
+258|...... C ...l ........................ n .................. l ......
+259|Kuuu ku ku ku. Looks like somebody's here.
+260|Seems this room's worth a little look.
+261|A ......... l ......... b ...... a ......... n ............
+262|I hear someone talking. I shall search every corner of this room.
+263|So you're the new chief?!
+264|Indeed. I am he who has newly become chief...
+265|This isn't what you promised!!
+266|Eek!
+267|You promised you only wanted the Sacred Treasure, and there'd be no rampaging!
+268|How could you do something so awful?! I'll never forgive you!!
+269|Eek! Eeeeeek! B-But! It was the previous chief who made that promise...
+270|No ifs, ands, buts or coconuts! Give back the Sacred Treasure! Now! This instant!!
+271|Eeek!!
+272|My, my, do we have guests? Welcome, welcome!
+273|Aah! Lady Alea! You're just in time!
+274|Th-These people are after the Sacred Treasure! They've come to take it back!
+275|My, my, how dreadful for you.
+276|...Huh? No, I mean, these people, the Sacred Treasure...
+277|No, I mean, please drive them off! They'll take the Sacred Treasure back at this rate!
+278|Oh, is that what you meant? You should have said so sooner...
+279|She seems like the boss, but she sure throws you off your stride, sir.
+280|{x09}{x09}Heh... But in battle, the first strike wins! You're mi...
+281|What the...?! Why'd a washbasin suddenly fall from the ceiling?!
+282|My, my, it seems a falling washbasin trap just happened to be set right there.
+283|What is this?! There's more than one?!
+284|My, my, it seems three more washbasin traps just happened to be set right there.
+285|Like hell they "just happened" to be!!
+286|Hmm... Seems that girl has the power to bend luck however she pleases.
+287|No telling what might happen. This could be trouble...
+288|In that case, please give them a hand, O Mountain God!
+289|The Keroro Platoon can't back down from someone who's merely lucky, sir!
+290|That's Mr. Sergeant for you! You're so cool!
+291|Keroro Platoon, chaaarge!
+292|My, my. It appears I have lost.
+293|Don't you "It appears I have lost" us, sir!
+294|Prepare yourself, woman! You're not walking away from this!
+295|My, my, it seems a gust of wind just happened to blow by. Oh, dear meee...
+296|Lady Alea! Please wait! Don't leave me here!
+297|You're not getting away! Give back the Sacred Treasure!!
+298|Eek! I was only led astray by that woman's power over luck!
+299|I'm sorry! You can have the Sacred Treasure back! Here, take it!
+300|Got the {v1}, one of the three pieces of legendary gear!
+301|So this is legendary gear! I'm gonna try it on!
+302|Tamama equipped the {v1}!
+303|H-Hey, did anybody else hear creepy music just now?
+304|I looked into it, and it seems if somebody who's a bad match puts that on...
+305|...they get cursed. Wonder what'll happen to you? Ku ku kuuu.
+306|You have to tell me that stuff BEFORE I put it on, Kururu!
+307|Sergeant Major Kururu, you knew and kept quiet on purpose just now, didn't you?
+308|What a hopeless fellow. Here, let me lift that curse for you.
+309|Ah... Sorry, sorry. Seems I've gone and cursed you even worse.
+310|Whaaat?! Hey, you! What the heck are you doing, PUNK?!
+311|Just my little joke. You're a fun one to tease.
+312|There, that ought to do it.
+313|The curse on Tamama was lifted!
+314|Well now, I'm about worn out. Let's all head home, folks.
+315|Who the hell are you? You've got some nerve, barging all the way in here!
+316|Just who do you think I am?! I'm the boss of the bandits that run these parts!
+317|So you're the ones tormenting the {x03}Fishing Village{x01}, sir!
+318|I shall bring you to justice!
+319|I give! I give! I surrender! We won't attack the {x03}Fishing Village{x01} no more!

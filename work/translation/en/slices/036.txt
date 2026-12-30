@@ -1,0 +1,80 @@
+2880|You may just end up meeting the other two as well.
+2881|Then let's go and find that legendary gear, sir!
+2882|Oh, Uncle!
+2883|Why, Miss Moano! Did you forget something?
+2884|This is your first time in this village, isn't it?
+2885|So I thought I'd show you around!
+2886|...Or should I say, right this way?
+2887|Take the tour
+2888|Turn it down
+2889|No, that's all right, sir. You're in the middle of work, too, Miss Moano.
+2890|I'd feel bad making you do that.
+2891|Uncle... You'd think of me like that...
+2892|Thank you so much! Well then, Uncle, I'll be going now.
+2893|Ooh! That's very kind of you! Yes, please do, sir!
+2894|Nufuuu! That womaaan... How long is she gonna hang all over MY Mr. Sergeant...?!
+2895|Then first, Uncle, let's go to the {x06}Grade Shop{x01}.
+2896|The place with the sign that says {x06}G{x01} is the {x06}Grade Shop{x01}!
+2897|So this is the shrine where the Sacred Treasure is kept.
+2898|Ah! That is Lady Koyuki! Hello there! Lady Koyuki!
+2899|Huh? A kappa?
+2900|I am no kappa. It is I, Dororo, Lady Koyuki!
+2901|Koyuki? Then you've got the wrong person. My name is Oyuki.
+2902|Lady Oyuki... is it? Please forgive my mistake.
+2903|And yet, you are so like Lady Koyuki that even I cannot tell you apart...
+2904|Yet another lookalike has appeared, sir.
+2905|Tomorrow at the festival, I'm going to become the Mountain God's bride...
+2906|...so I'm about to offer a prayer at this shrine.
+2907|Oh? The bride of the Mountain God?
+2908|Yes. I'll be the bride of the Mountain God, who protects our village's Sacred Treasure.
+2909|Once I marry him, though, I can never come back to the village again.
+2910|You can never come back...? That, I cannot let pass.
+2911|I do not know what this Mountain God is, but that makes you no better than a sacrifice.
+2912|That's right... But I'm prepared for all of that.
+2913|Without a bride, we'll lose the Mountain God's protection.
+2914|And then the ones who are after the Sacred Treasure will come to this village and...
+2915|No, but... Captain, we cannot turn a blind eye to this!
+2916|Gero... But there might be some deep reason behind it...
+2917|Tomorrow's festival is the pride of our village.
+2918|Why don't you stay at the inn tonight and see it for yourselves?
+2919|No... Please wait a moment!
+2920|Dororo, I know how you feel, but why not calm down and think this over?
+2921|That's right. For today, let's just stay at the inn, sir.
+2922|Lady Oyuki...
+2923|Oh? You're the ones from...
+2924|Lady Oyuki! We have come to save you!
+2925|To save me? What do you mean?
+2926|If you become the Mountain God's bride, you can never come back, is that not so?
+2927|We of the Keroro Platoon cannot turn a blind eye to that sort of thing, sir!
+2928|Run away with us!
+2929|......What a bunch of busybodies...
+2930|Gero? Did you say something?
+2931|N-No! I'm happy you feel that way, but...
+2932|As one of the people of this village, I'm going to become the Mountain God's bride.
+2933|Please don't get in my way. I'm going to the Mountain God.
+2934|Does that girl really not want to be saved?
+2935|I bet she just has a strong sense of duty. What do we do?
+2936|We go after her, of course! At the very least, let us hear her reasons!
+2937|I figured you'd say that.
+2938|They say the Mountain God is on the {x03}No-Return Snow Path{x01}, northwest of this village.
+2939|Let us go at once!
+2940|The door is shut tight.
+2941|Gero gero gero... Let's call it a day and rest at the inn, sir.
+2942|I'm all tired out for today. Let's have a nice long rest at the inn!
+2943|We'd better call it a day and rest at the inn.
+2944|Kuru... Kachoo...! Yeah, I think we'd better rest at the inn, huh...?
+2945|Let us rest at the inn for today.
+2946|What am I going to do...?
+2947|What is the matter, Lady Oyuki? Is something troubling you?
+2948|You don't look so good. Are you hungry?
+2949|Dororo! And everyone else, too! What brings you here today?
+2950|Never mind us. Lady Oyuki, is something the matter?
+2951|Yeah...
+2952|We're working on rebuilding the village, but we just don't have enough materials...
+2953|I'd like to go and get some, but I can't leave my post...
+2954|We've finished rebuilding the village, but...
+2955|There are still some places that need to be reinforced.
+2956|But I've just run out of the materials I need to do it...
+2957|I'd love to go and get some...
+2958|...but I really can't leave this place right now.
+2959|In that case, leave it to us.

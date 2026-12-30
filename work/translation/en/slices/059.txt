@@ -1,0 +1,80 @@
+4720|Welcome! If something catches your eye, just give me a shout.
+4721|Saaay, I couldn't help overhearing just now...
+4722|You're going to go sell that old lady over there on some goods, right?
+4723|Then could you recommend my shop's stuff, toooo?
+4724|One thing or two things, what's the difference? ♪
+4725|Well, I'm counting on you!
+4726|Hey there, welcome. Take your time.
+4727|...is what I'd like to say, but we're closed for today. Sorry.
+4728|Eating a meal with a view of the sea... Nothing beats it! ♪
+4729|I've got...KeroCards...
+4730|L-Let's have a 3 vs 3 K-KeroCard battle...!
+4731|I...see...
+4732|You don't have...any KeroCards...
+4733|I...lost... It's not fair...
+4734|I...won...! P-Please...play with me...again...!
+4735|Hey, did you know you can switch your {x06}Control Mode{x01}?
+4736|In the top menu or in battle, press the SELECT Button...
+4737|...and you can switch Control Modes.
+4738|Of course, everyone but the character the player is controlling...
+4739|...is set to Auto.
+4740|Try out all sorts of settings and find the Control Mode you like best.
+4741|Yo, you there! Are you getting the most out of the {x06}Battle Camera{x01}?
+4742|What's that face? It says, "What's a Battle Camera?"
+4743|Then allow the great me to teach you!
+4744|When the battle menu is open, press the R Button...
+4745|...and you can switch the Battle Camera.
+4746|The Battle Camera's modes are {x06}Target{x01}, {x06}Enemy{x01}, {x06}Party{x01} and {x06}All{x01}.
+4747|That makes four kinds.
+4748|Target centers the view on your character and the targeted foe.
+4749|Enemy shows your character and all of the foes.
+4750|Party shows every one of your allies...
+4751|...and All shows every single character.
+4752|There are a fair few of them, but give each one a try...
+4753|...and find the one that suits you best.
+4754|Got {v1} x6? I'll give you 4,200 gold for the lot.
+4755|Got {v1} x4? I'll buy the lot for 4,600 gold.
+4756|6 Black Notebooks
+4757|4 Wrestling Pants
+4758|Got 4,200 gold!
+4759|Hand over {v1} x4?
+4760|Got 4,600 gold!
+4761|Uncle! You took so long! I was worried you'd gotten lost.
+4762|Gero... You were worried about us?
+4763|You look just like Miss Mois, and you're just as kind, too, Miss Moana!
+4764|I-I wasn't worried about you, Uncle! You might've broken your promise and...
+4765|...run off somewhere! I was only worried about the job!
+4766|Is that so, sir? Then there's nothing to worry about.
+4767|Indeed. We would never break a promise.
+4768|That's wonderful to hear. A merchant always keeps a promise, after all.
+4769|...Or should I say, that goes without saying?
+4770|By the way, Miss Moana, what is this job of ours...?
+4771|I'd like you to be my bodyguards, Uncle.
+4772|Lately, pirates keep showing up to go after our cargo.
+4773|P... P... PIRAAATES!!
+4774|See? Just like that.
+4775|The pirates are attacking!!
+4776|Haven't real pirates shown up?! Hey, Keroro!
+4777|Gero! Let's scout the area a bit, sir!
+4778|This well leads to the {x03}Aqueduct{x01}.
+4779|We can escape through here. Come on, Uncle, hurry!
+4780|Uncle, if you go that way, the pirates will spot you!
+4781|We can get to the {x03}Aqueduct{x01} through the well. If we go through there...
+4782|...we can come up behind the pirates! Or should I say, surprise attack?
+4783|Oh, you're the ones who were with little Moana.
+4784|Is little Moana doing well?
+4785|Good grief... Those pirates never learn...
+4786|Now then... You'll need items to make your escape, won't you?
+4787|Care to buy some?
+4788|Nothing beats a drink in this place!
+4789|Wh-Whaaat?! The pirates are attacking?!
+4790|...Well, first things first. I'll have a drink to calm my nerves.
+4791|Pant, pant!
+4792|Welcome! Trade in your Grade Points here!
+4793|Welcome. What might you be looking for?
+4794|Good of you to come. Go on, have a look around.
+4795|Welcome! Take a good, long look at my prize weapons!
+4796|Welcome. It's 100 gold a night.
+4797|Ah, good morning. How are you feeling?
+4798|Looks like you don't have enough gold.
+4799|Just so you know, I'd recommend getting some rest before you collapse.

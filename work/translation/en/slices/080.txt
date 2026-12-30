@@ -1,0 +1,80 @@
+6400|5 {v1}.
+6401|I'll be counting on you next time, too.
+6402|Yo, got another job in today.
+6403|This one looks like it'll take a bit of work again.
+6404|7 {v1}, 10 {v2}.
+6405|3 {v1}, 2 {v2}.
+6406|They want you to go and get those. Oh, and the reward is {v1}.
+6407|How about it? Want to take it?
+6408|Now that's more like it! All right! Give it your best, you guys!
+6409|7 {v1}, 10 {v2}.
+6410|3 {v1}, 2 {v2}.
+6411|Just what was ordered. Yep, yep, good quality stuff.
+6412|Here you go. Your reward: {v1}.
+6413|If another job comes in, it's yours. I can relax when it's you guys.
+6414|Oh, it's you guys. I figured you'd be showing up about now.
+6415|About this job... It looks like it'll be a bit of a backbreaker.
+6416|9 {v1}, 10 {v2}.
+6417|6 {v1}, 3 {v2}.
+6418|I knew you'd say that. All right, I'm counting on you.
+6419|...is to gather those. Should be a breeze for you guys, right?
+6420|I'm counting on you.
+6421|9 {v1}, 10 {v2}.
+6422|6 {v1}, 3 {v2}.
+6423|I knew you had it in you. You guys have real talent.
+6424|That was the last of the jobs that came in here.
+6425|Now I can help out at my big brother's inn for a while.
+6426|Thanks.
+6427|If another job comes in, I'll be counting on you.
+6428|Thanks to you, all the jobs are taken care of. I appreciate it.
+6429|Hey, you. Do you have one {v1}?
+6430|If you do, would you give it to me?
+6431|Hey, I really could use that {v1}. Couldn't you spare me one?
+6432|Hand over the {v1}?
+6433|Oh, I see... Well, it was awfully sudden. I can't blame you.
+6434|...Wait, huh? It looks like you don't have one.
+6435|You can't go offering things you don't have! Be careful from now on, okay?
+6436|Thank you! Here, take this as my thanks.
+6437|And this is a little extra.
+6438|You see, the owner of this inn taught me this recipe.
+6439|It's a secret favorite among adventurers. They say you never get tired of it.
+6440|You should all try making it, too. Bye now!
+6441|Have you been making any croquettes?
+6442|One bite, and I guarantee you'll be hooked.
+6443|A volunteer army? Not interested. I don't want to live tied down to anything.
+6444|You're not from around here, are you? First-time adventurers, maybe?
+6445|What's this? Walking into a lady's bedroom without permission is rude, you know.
+6446|Oh! Mister! Hello!
+6447|Whine, whine...
+6448|Hey there, folks. There's not much to see here, but make yourselves at home.
+6449|The volunteer army, huh... My husband's in it, too.
+6450|It's dangerous. I wish something could be done about it...
+6451|Phew, I'm so glad my husband made it home safe.
+6452|Mister, do you have any KeroCards? Let's have a 3 vs 3 battle!
+6453|Awww... And I thought I'd finally get to have a KeroCard battle...
+6454|Huh? You don't have any KeroCards, mister.
+6455|Sorry for asking you to battle...
+6456|Aww... I lost... Will you battle me again, mister?
+6457|Ehehe! I win! Thank you, mister!
+6458|Whew! I almost died a few times, but I made it back to my wife in one piece.
+6459|Welcome to the {x03}Desert Oasis{x01}. Please, take your time and rest up.
+6460|Gero!? What are you doing in front of an antlion pit, sir?
+6461|Tama? What are you doing in front of an antlion pit?
+6462|Hm? You there. What are you doing in front of an antlion pit?
+6463|Ku ku kuuu... You planning to fall into that antlion pit?
+6464|It is dangerous to stand there. Come, this way, quickly.
+6465|Mmm, I waaant {v1}...
+6466|Don't give it
+6467|Thaaanks... Heeere, take thiiis... You're a niiice one...
+6468|Youuu don't have {v1}... Go awaaay...
+6469|Stiiingy... I'm done with youuu...
+6470|You came baaack...
+6471|I waaant {v1}, {v2}, {v3}... I want 'em sooo bad...
+6472|Mmm, thaaanks... Heeere, take thiiis... You're my frieeend...
+6473|Youuu don't have {v1}, {v2}, {v3}...
+6474|Go awaaay...
+6475|You caaame... I was waaaiting...
+6476|I waaant {v1}, {v2}, {v3}...
+6477|I just gotta have 'em...
+6478|Mmm, thaaanks... Take thiiis... Best frieeend... A token of our friendshiiip...
+6479|Youuu... {v1}, {v2}, {v3}...

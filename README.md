@@ -14,8 +14,7 @@ The parts that most need a player are listed under [Status](#status).
 
 ## Play it
 
-**No patch has been released yet.** The current version is v0.1.2, and you can [build it yourself](#translate-it) from your own copy of the
-game. It covers:
+**[Download v0.8.0](https://github.com/retro-trans/Keroro-RPG/releases/tag/v0.8.0)**, the first public release. It covers:
 
 - All dialogue and choices: 8,110 unique lines.
 - 4,211 names, descriptions, guidebook pages, cards, tutorials, movie subtitles and system messages.
@@ -26,11 +25,18 @@ The copyright line on the title screen and the calligraphy on some walls stay in
 
 ### Apply
 
-When the patch is released, it will go on this game image:
+Open [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), choose **Automatic**, and click **Refresh catalog**.
+Select your Japanese `.nds`, choose **Latest**, and click **Patch**.
+
+To patch by hand, use Delta Patcher or xdelta3 and keep checksum verification on.
 
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| Nintendo DS | Japanese release (BKKJ) | Unpacked, untrimmed `.nds` image | not released yet |
+| Nintendo DS | Japanese release (BKKJ) | Unpacked, untrimmed `.nds` image | [`Keroro-RPG-English-v0.8.0.xdelta`](https://github.com/retro-trans/Keroro-RPG/releases/download/v0.8.0/Keroro-RPG-English-v0.8.0.xdelta) |
+
+```sh
+xdelta3 -d -s "Keroro RPG (Japan).nds" Keroro-RPG-English-v0.8.0.xdelta "Keroro RPG (English v0.8.0).nds"
+```
 
 Your `.nds` must match these values:
 
@@ -41,10 +47,10 @@ Your `.nds` must match these values:
 | MD5 | `b338551b3bf67384be956ca2ae45927e` |
 | SHA-256 | `c0a3c1713f2f569a50bc3e502ca8daab9f897d7fdf05f7c5667588df44e257f4` |
 
-The finished v0.1.2 image has the SHA-1 `cc8b3973067689d1fedcfd4dbe1d4662884996e0`.
+The finished v0.8.0 image is the same size and has the SHA-1 `cc8b3973067689d1fedcfd4dbe1d4662884996e0`.
 
-**Start the patched game from a cold boot.** Save states from another build keep the old program in memory. In-game saves carried over from
-v0.1.1 to v0.1.2. Saves from the Japanese version have not been tested.
+**Start the patched game from a cold boot.** Save states from another build keep the old program in memory. Saves from the Japanese
+version have not been tested, so back yours up first.
 
 The patch has only been run in melonDS, not on a real DS. See [docs/hardware_notes.md](docs/hardware_notes.md).
 
@@ -75,12 +81,12 @@ py -3.11 tools/slices.py make         # write the Japanese lines to work/source/
 #   edit the English in work/translation/en/slices and work/translation/en/parts
 py -3.11 tools/slices.py merge        # collect the dialogue
 py -3.11 tools/mkparts.py             # collect everything else
-py -3.11 tools/build.py 0.1.2         # build the game in work/output
-py -3.11 tools/debug.py check work/output/Keroro_RPG_EN_v0.1.2.nds    # read every line back and compare
-py -3.11 tools/verify.py work/output/Keroro_RPG_EN_v0.1.2.nds         # check the file layout
+py -3.11 tools/build.py 0.8.0         # build the game in work/output
+py -3.11 tools/debug.py check work/output/Keroro_RPG_EN_v0.8.0.nds    # read every line back and compare
+py -3.11 tools/verify.py work/output/Keroro_RPG_EN_v0.8.0.nds         # check the file layout
 ```
 
-With nothing edited, this gives exactly the v0.1.2 image above. The whole run takes about a minute.
+With nothing edited, this gives exactly the v0.8.0 image above. The whole run takes about a minute.
 
 ## What is here
 

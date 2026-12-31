@@ -1,4 +1,6 @@
-# Coverage, v0.1.2
+# Coverage, v0.8.0
+
+v0.8.0 is the same game image as v0.1.2, so tests of v0.1.2 apply to it.
 
 ## Translation
 | Source | Records | Done |

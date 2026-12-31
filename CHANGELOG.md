@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.0 (2026-12-31)
+First public release. The game is byte for byte the same as 0.1.2; only the version number and the documentation changed.
+
+Patch: `Keroro-RPG-English-v0.8.0.xdelta` for the Japanese ROM with SHA1 472c01377a112bf459f16771d563c02f0700c4c4.
+Patched ROM SHA1: cc8b3973067689d1fedcfd4dbe1d4662884996e0
+
 ## 0.1.2 (2026-12-30)
 Fixes from a playtest of the opening hours. Bug numbers are those of the playtest notes.
 
